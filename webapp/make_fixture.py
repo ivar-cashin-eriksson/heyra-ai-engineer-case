@@ -1,10 +1,10 @@
 """Build `fixtures/weeks/*.json`: hand-picked sample weeks of mains for the web app.
 
-VIBED: this is demo scaffolding, not the planning engine. The dishes are chosen
-by hand; everything else (product ids, diet class, allergen flags, cost, kcal) is
+AI-generated demo scaffolding (see webapp/README.md), not the planning engine.
+The dishes are chosen by hand; everything else (product ids, diet class, allergen flags, cost, kcal) is
 looked up in the catalogue, so the fixtures only contain real products.
 
-Run from the repo root:  uv run python vibed/make_fixture.py
+Run from the repo root:  uv run python webapp/make_fixture.py
 """
 
 from __future__ import annotations

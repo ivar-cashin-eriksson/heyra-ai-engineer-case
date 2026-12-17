@@ -143,7 +143,7 @@ function ErrorState({ message, onRetry }: { message: string; onRetry: () => void
         <h2 className="font-medium">The week couldn't be planned</h2>
         <p className="mt-1 text-sm text-muted-foreground">{message}</p>
         <p className="mt-1 text-sm text-muted-foreground">
-          Is the API running? Start it with <code className="rounded bg-muted px-1">uv run uvicorn vibed.api:app --port 8010</code>.
+          Is the API running? Start it with <code className="rounded bg-muted px-1">uv run uvicorn webapp.api:app --port 8010</code>.
         </p>
       </div>
       <Button variant="outline" onClick={onRetry}>

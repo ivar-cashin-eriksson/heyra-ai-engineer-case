@@ -3,7 +3,7 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// The API (`uv run uvicorn vibed.api:app --port 8010`) runs separately. Requests to /api go
+// The API (`uv run uvicorn webapp.api:app --port 8010`) runs separately. Requests to /api go
 // to it, so the browser sees one origin and the API needs no CORS.
 const proxy = {
   '/api': {

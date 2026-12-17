@@ -1,11 +1,11 @@
 """Thin HTTP layer for the web app.
 
-VIBED: for now `POST /plan` returns the next sample week from `fixtures/weeks/`
+AI-generated glue (see webapp/README.md). For now `POST /plan` returns the next sample week from `fixtures/weeks/`
 after a short pause, so the page has a loading state and each click shows a
 different week. When the planning engine exists, this endpoint calls it instead
 and the page needs no change.
 
-Run from the repo root:  uv run uvicorn vibed.api:app --port 8010 --reload
+Run from the repo root:  uv run uvicorn webapp.api:app --port 8010 --reload
 """
 
 from __future__ import annotations

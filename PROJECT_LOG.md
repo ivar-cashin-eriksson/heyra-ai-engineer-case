@@ -101,3 +101,14 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - TheMealDB gives no serving counts. Servings are estimated so a portion lands near 700 kcal and under about 650 g. Portions range from 391 to 829 kcal. Because of this, calories per dish are partly a result of our own target.
 - Frying fat is capped at 15 g per portion.
 - The meat track needs meat or fish as the *protein*, not just in a sauce. This settles the open question above.
+
+## 2026-12-17: Renamed `vibed/` to `webapp/`
+
+`vibed/` suggested that only that folder was AI-written, but everything is, given the time. The real line is between code I haven't looked at and code I've steered:
+
+- `webapp/frontend/`: vibed, not reviewed.
+- `webapp/api.py`, `webapp/make_fixture.py`: vibed glue.
+- `engine/`: the back end. Still mainly AI-written, but where my design opinions went.
+
+`webapp/README.md` spells this out. The API now runs as `uv run uvicorn webapp.api:app --port 8010`.
+
