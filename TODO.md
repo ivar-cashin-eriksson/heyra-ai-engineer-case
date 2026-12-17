@@ -2,7 +2,7 @@
 
 ## Open
 
-- [ ] **Decide what happens when the check finds a broken wish.** For now it's only flagged. The check's findings could go back to the picker for one more try, at the price of one or two more calls.
+- [ ] **Claude misses wishes that can be met.** Twice it left out fish on Friday for a Muslim-friendly week, although at least 6 fish or seafood dishes have no pork or alcohol. For now it's only flagged. Options: send the check's findings back to the picker for one retry, or have Claude mark which recipes fit each wish and let code work out what's possible per day.
 - [ ] **Add the catalogue audit to the repo.** Put the data-audit scripts (currently only in a temporary folder) into `scripts/audit_catalogue.py`, with a short findings note. Waiting until we've decided how it fits the project.
 - [ ] **Ask Heyra about the missing "caveats" section.** The schema says cost is "synthesized, see caveats", but the brief has no caveats section.
 - [ ] **Look over `data/allergen_corrections.csv`.** Claude wrote it from general food knowledge: 192 added flags on 176 products. Start with the reasons that say "usually". Not covered: sausages, which often contain wheat, and wrong *extra* flags (Corn Tortillas and rice noodles as gluten, Butternut Squash and Butter Beans as dairy).

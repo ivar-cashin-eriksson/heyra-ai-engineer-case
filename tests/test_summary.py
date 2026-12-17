@@ -33,11 +33,14 @@ def test_broken_wishes_are_shown_and_text_is_escaped(plan):
             problems=[{"day": "Monday", "track": "meat", "explanation": "Has bacon <script>"}],
         ),
         WishCheck(wish="Soup on Friday", problems=[]),
+        WishCheck(wish="Halal", problems=[], cannot_confirm="Check the meat."),
     ]
     html = summary_html(plan)
     assert "No &lt;b&gt;pork&lt;/b&gt;: not met." in html
     assert "Monday, meat: Has bacon" in html
     assert "Soup on Friday: met" in html
+    assert "Halal: can't confirm." in html
+    assert "Halal: met" not in html
     assert "<script>" not in html
 
 

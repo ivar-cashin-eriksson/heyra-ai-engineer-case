@@ -53,10 +53,18 @@ export interface WishProblem {
   explanation: string
 }
 
-/** One of the canteen's wishes. No problems means Claude found it met. */
+/** One of the canteen's wishes, as Claude checked it. */
 export interface WishCheck {
   wish: string
   problems: WishProblem[]
+  /** What the catalogue can't tell about it, such as whether meat is halal. Empty if nothing. */
+  cannot_confirm: string
+}
+
+/** Wishes that can't be met together, and the question that would settle it. */
+export interface Conflict {
+  wishes: string[]
+  question: string
 }
 
 export interface WeekPlan {
@@ -77,29 +85,36 @@ export const imageUrl = (path: string) => `/api${path}`
 
 /**
  * Why a plan didn't come back. `planner`: the engine refused, with a message for
- * the user. `server`: the API failed or isn't running.
+ * the user. `server`: the API failed or isn't running. `conflict`: the wishes contradict
+ * each other, so nothing was planned.
  */
 export class PlanFailure extends Error {
-  readonly kind: 'planner' | 'server'
-  constructor(kind: 'planner' | 'server', message: string) {
+  readonly kind: 'planner' | 'server' | 'conflict'
+  readonly conflicts: Conflict[]
+  constructor(kind: 'planner' | 'server' | 'conflict', message: string, conflicts: Conflict[] = []) {
     super(message)
     this.kind = kind
+    this.conflicts = conflicts
   }
 }
 
 export const MAX_WISHES = 500
 
 /** With `useLlm`, Claude picks the recipes, which costs money. Otherwise they are random. */
-export async function generatePlan(useLlm: boolean, wishes: string): Promise<WeekPlan> {
+export async function generatePlan(useLlm: boolean, wishes: string, planAnyway = false): Promise<WeekPlan> {
   let res: Response
   try {
     res = await fetch('/api/plan', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(useLlm ? { use_llm: true, wishes } : { use_llm: false }),
+      body: JSON.stringify(useLlm ? { use_llm: true, wishes, plan_anyway: planAnyway } : { use_llm: false }),
     })
   } catch {
     throw new PlanFailure('server', "Couldn't reach the planner.")
+  }
+  if (res.status === 409) {
+    const body: { detail: Conflict[] } = await res.json()
+    throw new PlanFailure('conflict', 'These wishes contradict each other.', body.detail)
   }
   if (res.status === 422) {
     const body = await res.json().catch(() => null)

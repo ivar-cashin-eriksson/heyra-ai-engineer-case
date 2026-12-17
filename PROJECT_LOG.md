@@ -169,3 +169,13 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - One click is now 3 calls, at most 5.
 - **Real run with Haiku 5.5**, same wishes as before ("No pork all week, and fish on Friday."): 8 seconds, about $0.003. The salmon was on Friday this time. The picker still chose Beef Bourguignon, although bacon was in the ingredients it saw. The check caught it and flagged that dish.
 - Takeaway: a separate check found what the picker missed, in this one run. That's a single example, not a measured hit rate.
+
+## 2026-12-17: Contradicting wishes, and wishes we can't confirm
+
+Ivar asked for "a completely muslim friendly plan with fish on friday and pork on monday". The week came back with "Muslim friendly: met", although the catalogue doesn't say whether meat is halal, and the contradiction only showed after a full plan.
+
+- **Contradictions** (`engine/llm_wishes.py`): a short first call looks for wishes that no menu could meet. If it finds any, nothing is planned and the page asks the canteen to choose. "Plan anyway" skips this, in case Claude is wrong.
+- **"Can't confirm"** is a third result next to met and not met. It says what the chef has to check.
+- One click is now 4 calls, at most 6. With contradicting wishes it's 1.
+- **Real run with Haiku 5.5**, same request: the contradiction was caught in 3 seconds, for about $0.0001. With "Plan anyway", Muslim friendly became "can't confirm" (halal slaughter, stocks, rennet, alcohol) and the whole run cost about $0.004.
+- **Still wrong:** the picker left out fish on Friday again, with Beef stroganoff instead. The check flagged it.

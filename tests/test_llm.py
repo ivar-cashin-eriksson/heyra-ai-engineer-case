@@ -6,10 +6,11 @@ from types import SimpleNamespace
 import pytest
 from fastapi.testclient import TestClient
 
-from engine import llm_review
+from engine import llm_review, llm_wishes
 from engine.build_library import load_products
 from engine.llm_pick import MAX_TRIES, pick_with_llm, write_prompt
 from engine.llm_review import review_week
+from engine.llm_wishes import find_conflicts
 from engine.plan import DAYS, PlanError, find_options, load_library, make_dish, make_plan
 from webapp.api import app
 
@@ -18,15 +19,18 @@ class FakeClient:
     """Gives each kind of call its prepared answers in turn and remembers what it was asked."""
 
     def __init__(self, stop_reason="end_turn", **answers):
-        self.answers = {kind: list(texts) for kind, texts in answers.items()}
+        no_conflicts = {"wishes": ['{"contradictions": []}']}
+        self.answers = {kind: list(texts) for kind, texts in (no_conflicts | answers).items()}
         self.stop_reason = stop_reason
-        self.calls = {"meat": [], "veggie": [], "review": []}
+        self.calls = {"wishes": [], "meat": [], "veggie": [], "review": []}
         self.messages = SimpleNamespace(create=self.create)
 
     def create(self, **request):
         prompt = request["messages"][0]["content"]
         if request["system"] == llm_review.SYSTEM:
             kind = "review"
+        elif request["system"] == llm_wishes.SYSTEM:
+            kind = "wishes"
         else:
             kind = "meat" if "the meat track" in prompt else "veggie"
         self.calls[kind].append({**request, "messages": list(request["messages"])})
@@ -139,8 +143,9 @@ def test_the_prompt_shows_the_description_and_every_ingredient(options, products
 
 REVIEW = {
     "wishes": [
-        {"wish": "No pork", "problems": [{"day": "Thursday", "track": "meat", "explanation": "Has bacon."}]},
-        {"wish": "Fish on Friday", "problems": []},
+        {"wish": "No pork", "problems": [{"day": "Thursday", "track": "meat", "explanation": "Has bacon."}], "cannot_confirm": ""},
+        {"wish": "Halal", "problems": [], "cannot_confirm": "Check that the meat is halal."},
+        {"wish": "Fish on Friday", "problems": [], "cannot_confirm": ""},
     ]
 }
 
@@ -148,7 +153,7 @@ REVIEW = {
 def test_the_review_sees_every_ingredient_and_returns_the_problems(plan):
     client = FakeClient(review=[json.dumps(REVIEW)])
     checks = review_week(plan, "No pork, fish on Friday", client)
-    assert [len(c.problems) for c in checks] == [1, 0]
+    assert [c.status for c in checks] == ["not met", "can't confirm", "met"]
     prompt = client.calls["review"][0]["messages"][0]["content"]
     assert "No pork, fish on Friday" in prompt
     for day in plan.days:
@@ -195,7 +200,7 @@ def test_no_wishes_means_no_paid_check(monkeypatch, good):
     client = FakeClient(**answers(good))
     plan = post_plan(monkeypatch, client, "  ")
     assert plan["wish_checks"] is None
-    assert client.calls["review"] == []
+    assert client.calls["review"] == client.calls["wishes"] == []
 
 
 @pytest.mark.parametrize("answer", ["nonsense", '{"wishes": []}', '{"wishes": [{"wish": "x"}]}'])
@@ -204,3 +209,29 @@ def test_a_failed_check_keeps_the_week_and_says_so(monkeypatch, good, answer):
     assert len(plan["days"]) == 5
     assert plan["wish_checks"] is None
     assert "not checked against your wishes" in plan["note"]
+
+
+CONFLICT = {"wishes": ["Muslim friendly", "Pork on Monday"], "question": "Which one matters more?"}
+
+
+def test_contradicting_wishes_stop_before_the_expensive_calls(monkeypatch, good):
+    client = FakeClient(**answers(good, wishes=[json.dumps({"contradictions": [CONFLICT]})]))
+    monkeypatch.setattr("engine.llm.anthropic.Anthropic", lambda **_: client)
+    response = TestClient(app).post("/plan", json={"use_llm": True, "wishes": "Muslim friendly, pork on Monday"})
+    assert response.status_code == 409
+    assert response.json()["detail"] == [CONFLICT]
+    assert client.calls["meat"] == client.calls["veggie"] == client.calls["review"] == []
+
+
+def test_the_canteen_can_plan_anyway(monkeypatch, good):
+    client = FakeClient(**answers(good, review=[json.dumps(REVIEW)]))
+    monkeypatch.setattr("engine.llm.anthropic.Anthropic", lambda **_: client)
+    body = {"use_llm": True, "wishes": "Muslim friendly, pork on Monday", "plan_anyway": True}
+    response = TestClient(app).post("/plan", json=body)
+    assert response.status_code == 200
+    assert response.json()["wish_checks"] == REVIEW["wishes"]
+    assert client.calls["wishes"] == []
+
+
+def test_an_unreadable_answer_about_contradictions_does_not_stop_the_week():
+    assert find_conflicts("No pork", FakeClient(wishes=["nonsense"])) == []

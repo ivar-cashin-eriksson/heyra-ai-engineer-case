@@ -22,6 +22,7 @@ from pydantic import BaseModel, Field
 from engine.build_library import RECIPES, ROOT, load_products
 from engine.llm_pick import pick_with_llm
 from engine.llm_review import review_week
+from engine.llm_wishes import find_conflicts
 from engine.plan import PlanError, WeekPlan, find_options, load_library, make_plan, pick_random
 from engine.summary import summary_html
 
@@ -35,6 +36,7 @@ app.mount("/images", StaticFiles(directory=RECIPES / "images"), name="images")
 class PlanRequest(BaseModel):
     use_llm: bool = False
     wishes: str = Field(default="", max_length=500)
+    plan_anyway: bool = False  # even if the wishes contradict each other
 
 
 @app.get("/health")
@@ -49,6 +51,8 @@ def plan(request: PlanRequest = PlanRequest()) -> WeekPlan:
     try:
         options = find_options(load_library(), products)
         if request.use_llm:
+            if wishes and not request.plan_anyway and (conflicts := find_conflicts(wishes)):
+                raise HTTPException(status_code=409, detail=[c.model_dump() for c in conflicts])
             week = make_plan(pick_with_llm(options, products, wishes), products, source="llm")
             return check_wishes(week, wishes) if wishes else week
     except PlanError as e:

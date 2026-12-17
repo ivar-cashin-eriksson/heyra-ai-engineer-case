@@ -48,8 +48,13 @@ def wishes_section(plan: WeekPlan) -> str:
         return f"<p>{escape(plan.note)}</p>" if plan.note else ""
     rows = []
     for check in plan.wish_checks:
-        if not check.problems:
+        if check.status == "met":
             rows.append(f"<li>{escape(check.wish)}: met</li>")
+        if check.cannot_confirm:
+            rows.append(
+                f'<li class="warn"><b>{escape(check.wish)}: can\'t confirm.</b> '
+                f"{escape(check.cannot_confirm)}</li>"
+            )
         for p in check.problems:
             where = p.day if p.track == "both" else f"{p.day}, {p.track}"
             rows.append(

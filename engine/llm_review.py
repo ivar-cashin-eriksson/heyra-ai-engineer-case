@@ -24,7 +24,12 @@ dish's name doesn't say so.
 fish on Friday, is met when either of that day's dishes has it. The vegetarian dish never has to \
 contain meat or fish.
 - For a problem that isn't about a single dish, use "Whole week" as the day or "both" as the track.
-- Leave the problems empty when the wish is met.
+- Leave the problems empty when no dish breaks the wish.
+- The menu only tells you the products, calories, cost, and whether a dish contains gluten, nuts \
+or dairy. Some wishes depend on more than that: halal and kosher depend on how the meat was \
+slaughtered, for example, and other allergens or where a product comes from aren't listed. Never \
+call such a wish met. Say in cannot_confirm, in one short sentence, what the chef has to check. \
+Do this even if you also list problems. Otherwise leave cannot_confirm empty.
 - The explanation is one short sentence for the chef, naming the ingredient or day that is wrong."""
 
 PROBLEM = object_schema(
@@ -34,7 +39,13 @@ PROBLEM = object_schema(
         "explanation": {"type": "string"},
     }
 )
-WISH = object_schema({"wish": {"type": "string"}, "problems": {"type": "array", "items": PROBLEM}})
+WISH = object_schema(
+    {
+        "wish": {"type": "string"},
+        "problems": {"type": "array", "items": PROBLEM},
+        "cannot_confirm": {"type": "string"},
+    }
+)
 SCHEMA = object_schema({"wishes": {"type": "array", "items": WISH}})
 ANSWER = TypeAdapter(dict[str, list[WishCheck]])
 
@@ -42,7 +53,7 @@ ANSWER = TypeAdapter(dict[str, list[WishCheck]])
 def review_week(
     plan: WeekPlan, wishes: str, client: anthropic.Anthropic | None = None
 ) -> list[WishCheck]:
-    """Each wish with the dishes that break it."""
+    """Each wish with the dishes that break it, and what the menu can't tell about it."""
     response = ask(
         client or make_client(),
         SYSTEM,

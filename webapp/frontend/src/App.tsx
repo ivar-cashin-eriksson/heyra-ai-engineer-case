@@ -4,6 +4,7 @@ import {
   ChefHat,
   ChevronDown,
   CircleCheck,
+  CircleHelp,
   Download,
   Drumstick,
   Euro,
@@ -39,6 +40,7 @@ import {
   MAX_WISHES,
   PlanFailure,
   type Allergen,
+  type Conflict,
   type Dish,
   type Track,
   type WeekPlan,
@@ -63,6 +65,7 @@ type State =
   | { kind: 'loading'; useLlm: boolean }
   | { kind: 'ready'; plan: WeekPlan }
   | { kind: 'error'; message: string; failure: PlanFailure['kind']; useLlm: boolean }
+  | { kind: 'conflict'; conflicts: Conflict[] }
 
 export function App() {
   const [state, setState] = useState<State>({ kind: 'idle' })
@@ -70,13 +73,17 @@ export function App() {
   // Claude costs money, so it's off again on every page load.
   const [llmOn, setLlmOn] = useState(false)
 
-  async function generate(useLlm: boolean) {
+  async function generate(useLlm: boolean, planAnyway = false) {
     setState({ kind: 'loading', useLlm })
     try {
-      const plan = await generatePlan(useLlm, wishes)
+      const plan = await generatePlan(useLlm, wishes, planAnyway)
       setState({ kind: 'ready', plan })
       toast.success('Week planned', { description: '10 mains across both tracks.' })
     } catch (e) {
+      if (e instanceof PlanFailure && e.kind === 'conflict') {
+        setState({ kind: 'conflict', conflicts: e.conflicts })
+        return
+      }
       const failure = e instanceof PlanFailure ? e.kind : 'server'
       const message = e instanceof Error ? e.message : String(e)
       setState({ kind: 'error', message, failure, useLlm })
@@ -120,6 +127,9 @@ export function App() {
 
           {state.kind === 'idle' && <EmptyState />}
           {state.kind === 'loading' && <PlanSkeleton />}
+          {state.kind === 'conflict' && (
+            <ConflictState conflicts={state.conflicts} onPlanAnyway={llmOn ? () => generate(true, true) : undefined} />
+          )}
           {state.kind === 'error' && (
             <ErrorState
               message={state.message}
@@ -210,6 +220,34 @@ function EmptyState() {
   )
 }
 
+function ConflictState({ conflicts, onPlanAnyway }: { conflicts: Conflict[]; onPlanAnyway?: () => void }) {
+  return (
+    <div role="alert" className="flex flex-wrap items-start gap-3 rounded-xl border border-amber-200 bg-amber-50 p-5">
+      <TriangleAlert className="mt-0.5 size-5 shrink-0 text-amber-600" aria-hidden />
+      <div className="min-w-60 flex-1">
+        <h2 className="font-medium">No menu can meet all these wishes</h2>
+        <ul className="mt-2 space-y-3 text-sm">
+          {conflicts.map((c, n) => (
+            <li key={n}>
+              <p className="text-muted-foreground">{c.wishes.map((w) => `"${w}"`).join(' and ')}</p>
+              <p className="mt-0.5">{c.question}</p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-3 text-sm text-muted-foreground">
+          Change your wishes above and generate again. Nothing has been planned yet.
+        </p>
+      </div>
+      {onPlanAnyway && (
+        <Button variant="outline" onClick={onPlanAnyway}>
+          <Sparkles aria-hidden />
+          Plan anyway
+        </Button>
+      )}
+    </div>
+  )
+}
+
 function ErrorState({
   message,
   failure,
@@ -295,6 +333,14 @@ function DownloadButton({ plan }: { plan: WeekPlan }) {
   )
 }
 
+function wishStatus(check: WishCheck) {
+  if (check.problems.length > 0)
+    return { status: 'not met', icon: TriangleAlert, iconTint: 'text-amber-600', textTint: 'text-amber-800' }
+  if (check.cannot_confirm)
+    return { status: "can't confirm", icon: CircleHelp, iconTint: 'text-sky-600', textTint: 'text-sky-800' }
+  return { status: 'met', icon: CircleCheck, iconTint: 'text-emerald-600', textTint: 'text-muted-foreground' }
+}
+
 function WishChecks({ checks }: { checks: WishCheck[] }) {
   return (
     <section aria-label="Wishes" className="mb-4 rounded-xl border bg-card p-4 text-sm">
@@ -303,20 +349,20 @@ function WishChecks({ checks }: { checks: WishCheck[] }) {
       </h2>
       <ul className="mt-2 space-y-1.5">
         {checks.map((check, n) => {
-          const met = check.problems.length === 0
-          const Icon = met ? CircleCheck : TriangleAlert
+          const { status, icon: Icon, iconTint, textTint } = wishStatus(check)
           return (
             <li key={n} className="flex items-start gap-2">
-              <Icon className={cn('mt-0.5 size-4 shrink-0', met ? 'text-emerald-600' : 'text-amber-600')} aria-hidden />
+              <Icon className={cn('mt-0.5 size-4 shrink-0', iconTint)} aria-hidden />
               <div>
                 {check.wish}
-                <span className={met ? 'text-muted-foreground' : 'text-amber-800'}> · {met ? 'met' : 'not met'}</span>
+                <span className={textTint}> · {status}</span>
                 {check.problems.map((p, i) => (
                   <p key={i} className="text-muted-foreground">
                     {p.day}
                     {p.track !== 'both' && `, ${p.track}`}: {p.explanation}
                   </p>
                 ))}
+                {check.cannot_confirm && <p className="text-muted-foreground">To check: {check.cannot_confirm}</p>}
               </div>
             </li>
           )

@@ -75,10 +75,17 @@ class WishProblem(BaseModel):
 
 
 class WishCheck(BaseModel):
-    """One of the canteen's wishes and what breaks it. No problems means it is met."""
+    """One of the canteen's wishes, what breaks it, and what our data can't tell about it."""
 
     wish: str
     problems: list[WishProblem]
+    cannot_confirm: str = ""  # what somebody has to check, such as whether the meat is halal
+
+    @property
+    def status(self) -> Literal["met", "not met", "can't confirm"]:
+        if self.problems:
+            return "not met"
+        return "can't confirm" if self.cannot_confirm else "met"
 
 
 class WeekPlan(BaseModel):
