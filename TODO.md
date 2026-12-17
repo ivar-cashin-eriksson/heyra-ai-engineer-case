@@ -2,9 +2,11 @@
 
 ## Open
 
+- [ ] **Weekly summary to hand to the chef.** Required by the brief. The page shows the numbers in its "Week" row, but there's nothing to download or print.
+- [ ] **Claude gets wishes wrong and says it got them right.** Asked for no pork and fish on Friday, it put the salmon on Monday and picked a dish with bacon (see `PROJECT_LOG.md`). Ideas: have it answer per weekday instead of in a list, and show it every meat product in a dish, not just the main ones.
 - [ ] **Add the catalogue audit to the repo.** Put the data-audit scripts (currently only in a temporary folder) into `scripts/audit_catalogue.py`, with a short findings note. Waiting until we've decided how it fits the project.
 - [ ] **Ask Heyra about the missing "caveats" section.** The schema says cost is "synthesized, see caveats", but the brief has no caveats section.
-- [ ] **Handle the wrong allergen flags.** The catalogue's dairy, gluten and nut flags are wrong for dozens of products (see `PROJECT_LOG.md`, 2026-12-17). Plan: a correction layer that only ever *adds* flags, based on name keywords and a short manual override list.
+- [ ] **Look over `data/allergen_corrections.csv`.** Claude wrote it from general food knowledge: 192 added flags on 176 products. Start with the reasons that say "usually". Not covered: sausages, which often contain wheat, and wrong *extra* flags (Corn Tortillas and rice noodles as gluten, Butternut Squash and Butter Beans as dairy).
 - [ ] **Confirm how the track rules are read (state it in the presentation, or ask Heyra).** Read literally, the brief would ban rice or vegetables from a meat dish. Our reading, based on "meat track = meat, veggie track = no meat": the veggie track may contain no `meat` products, and the meat track must contain at least one. Open question: should the meat dish's *protein* have to be `meat`? Otherwise a veggie dish with a dash of fish sauce or Worcestershire would count as a meat dish.
 - [ ] **Decide how to treat fish and seafood.** They're classed `meat`, so they can only go on the meat track. Probably fine, but say so in the presentation.
 - [ ] **Decide on missing allergens.** There's no egg, soy, fish or shellfish column. Either derive them or state it as a limitation in the summary.
@@ -15,6 +17,5 @@
 
 ## Later
 
-- [ ] **Try the LLM pick for real.** It's built and tested with a stand-in client only. Switch on "Use Claude" on the page; check with Ivar first, credits are limited.
 - [ ] **Measure how alike two dishes are** (embeddings weighted by role) and reject near-duplicates in code. For now only the prompt asks for variety.
 - [ ] Give Heyra repo access (the repo is private) by end of day before the interview.

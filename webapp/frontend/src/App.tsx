@@ -353,7 +353,7 @@ function AllergenIcons({ allergens, small = false }: { allergens: Allergen[]; sm
   if (allergens.length === 0) {
     if (small) return null
     return (
-      <Stat icon={ShieldCheck} hint="No gluten, nuts or dairy flagged in the catalogue">
+      <Stat icon={ShieldCheck} hint="No gluten, nuts or dairy flagged for these products">
         None flagged
       </Stat>
     )

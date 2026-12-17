@@ -12,6 +12,6 @@ the time available. The difference is how much I steered and reviewed it:
 | `make_fixture.py` | Vibed glue, no longer used by the API. Builds `fixtures/weeks/*.json` (three weeks) from hand-picked dishes. Product ids, cost, kcal and allergen flags are looked up in the catalogue, so every product is real. |
 | `../engine/` (outside this folder) | **The back end.** Still mainly AI-written given the time, but this is where my design opinions and decisions went. |
 
-The allergen icons show the catalogue's flags as they are. Several are wrong (for
-example Tikka Masala Sauce and Hollandaise Sauce have no dairy flag, and Corn
-Tortillas are flagged gluten); correcting them belongs to the engine, not the UI.
+The allergen icons show the catalogue's flags plus the missing ones added by
+`data/allergen_corrections.csv`. Wrong extra flags are left in (Corn Tortillas are
+flagged gluten, for example), because a needless warning does less harm.

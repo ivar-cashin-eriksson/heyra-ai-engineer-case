@@ -19,6 +19,7 @@ from engine.measures import Sizes, to_grams
 
 ROOT = Path(__file__).resolve().parent.parent
 RECIPES = ROOT / "data" / "recipes"
+CORRECTIONS = ROOT / "data" / "allergen_corrections.csv"
 
 # TheMealDB doesn't say how many a recipe serves, so pick the number of servings
 # that brings a portion closest to this energy without making it heavier than this.
@@ -49,10 +50,29 @@ def load_sides() -> dict[int, dict]:
 
 
 def load_products() -> dict[int, dict]:
+    """The catalogue by product id, with its missing allergen flags filled in."""
     con = duckdb.connect(str(ROOT / "data" / "products.duckdb"), read_only=True)
     cursor = con.execute("SELECT * FROM products")
     columns = [c[0] for c in cursor.description]
-    return {row[0]: dict(zip(columns, row)) for row in cursor.fetchall()}
+    products = {row[0]: dict(zip(columns, row)) for row in cursor.fetchall()}
+    with CORRECTIONS.open(encoding="utf-8") as f:
+        add_missing_allergens(products, list(csv.DictReader(f)))
+    return products
+
+
+def add_missing_allergens(products: dict[int, dict], corrections: list[dict]) -> None:
+    """Switch on the flags the catalogue left out, in memory only.
+
+    Corrections can add a flag but never remove one: a needless warning is a nuisance, a
+    missing one can make somebody ill. A row that doesn't fit the catalogue is an error,
+    because skipping it would silently lose a warning.
+    """
+    for row in corrections:
+        product = products.get(int(row["product_id"]))
+        flag = f"allergen_{row['allergen']}"
+        if product is None or product["product_name"] != row["product_name"] or flag not in product:
+            raise ValueError(f"{CORRECTIONS.name} doesn't match the catalogue: {row}")
+        product[flag] = 1
 
 
 def build(

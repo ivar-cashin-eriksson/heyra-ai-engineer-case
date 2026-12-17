@@ -1,0 +1,193 @@
+product_id,product_name,allergen,reason
+524,Freekeh,gluten,is a kind of wheat
+525,Whole Grain Freekeh,gluten,is a kind of wheat
+526,Kamut Berries,gluten,is a kind of wheat
+527,Whole Grain Kamut Berries,gluten,is a kind of wheat
+889,Atta Flour,gluten,is a kind of wheat
+890,Organic Atta Flour,gluten,is a kind of wheat
+927,Italian 00 Flour,gluten,is a kind of wheat
+928,Organic Italian 00 Flour,gluten,is a kind of wheat
+925,Pastry Flour,gluten,is a kind of wheat
+926,Organic Pastry Flour,gluten,is a kind of wheat
+530,Triticale,gluten,is a wheat and rye cross
+531,Whole Grain Triticale,gluten,is a wheat and rye cross
+540,Instant Oats,gluten,oats count as a gluten cereal in EU allergen rules
+541,Whole Grain Instant Oats,gluten,oats count as a gluten cereal in EU allergen rules
+480,Quick Oats,gluten,oats count as a gluten cereal in EU allergen rules
+481,Whole Grain Quick Oats,gluten,oats count as a gluten cereal in EU allergen rules
+476,Rolled Oats,gluten,oats count as a gluten cereal in EU allergen rules
+477,Whole Grain Rolled Oats,gluten,oats count as a gluten cereal in EU allergen rules
+478,Steel-cut Oats,gluten,oats count as a gluten cereal in EU allergen rules
+479,Whole Grain Steel-cut Oats,gluten,oats count as a gluten cereal in EU allergen rules
+542,Oat Bran,gluten,oats count as a gluten cereal in EU allergen rules
+543,Whole Grain Oat Bran,gluten,oats count as a gluten cereal in EU allergen rules
+873,Oat Flour,gluten,oats count as a gluten cereal in EU allergen rules
+874,Organic Oat Flour,gluten,oats count as a gluten cereal in EU allergen rules
+3075,Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3076,Unsweetened Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3077,Barista Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3129,Chai-spiced Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3130,Unsweetened Chai-spiced Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3131,Barista Chai-spiced Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3132,Chocolate Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3133,Unsweetened Chocolate Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+3134,Barista Chocolate Oat Milk,gluten,oats count as a gluten cereal in EU allergen rules
+2097,Oat Yogurt,gluten,oats count as a gluten cereal in EU allergen rules
+2098,Low-fat Oat Yogurt,gluten,oats count as a gluten cereal in EU allergen rules
+2099,Full-fat Oat Yogurt,gluten,oats count as a gluten cereal in EU allergen rules
+1577,Three-grain Tempeh,gluten,made with barley
+1578,Organic Three-grain Tempeh,gluten,made with barley
+2784,Bechamel Sauce,gluten,thickened with wheat flour
+2785,Reduced-sodium Bechamel Sauce,gluten,thickened with wheat flour
+2890,Veloute Sauce,gluten,thickened with wheat flour
+2891,Reduced-sodium Veloute Sauce,gluten,thickened with wheat flour
+2892,Espagnole Sauce,gluten,thickened with wheat flour
+2893,Reduced-sodium Espagnole Sauce,gluten,thickened with wheat flour
+2816,Demi-glace,gluten,thickened with wheat flour
+2817,Reduced-sodium Demi-glace,gluten,thickened with wheat flour
+2900,Bordelaise Sauce,gluten,thickened with wheat flour
+2901,Reduced-sodium Bordelaise Sauce,gluten,thickened with wheat flour
+2888,Mornay Sauce,gluten,thickened with wheat flour
+2889,Reduced-sodium Mornay Sauce,gluten,thickened with wheat flour
+2894,Gravy,gluten,thickened with wheat flour
+2895,Reduced-sodium Gravy,gluten,thickened with wheat flour
+2896,Vegetable Gravy,gluten,thickened with wheat flour
+2897,Reduced-sodium Vegetable Gravy,gluten,thickened with wheat flour
+2814,Brown Sauce,gluten,thickened with wheat flour
+2815,Reduced-sodium Brown Sauce,gluten,thickened with wheat flour
+2830,Cream of Mushroom Sauce,gluten,thickened with wheat flour
+2831,Reduced-sodium Cream of Mushroom Sauce,gluten,thickened with wheat flour
+2796,Teriyaki Sauce,gluten,"made with soy sauce, which contains wheat"
+2797,Reduced-sodium Teriyaki Sauce,gluten,"made with soy sauce, which contains wheat"
+2798,Hoisin Sauce,gluten,"made with soy sauce, which contains wheat"
+2799,Reduced-sodium Hoisin Sauce,gluten,"made with soy sauce, which contains wheat"
+2856,Kecap Manis,gluten,"made with soy sauce, which contains wheat"
+2857,Reduced-sodium Kecap Manis,gluten,"made with soy sauce, which contains wheat"
+2707,Ponzu Sauce,gluten,"made with soy sauce, which contains wheat"
+1545,Marinated Tofu,gluten,"made with soy sauce, which contains wheat"
+1546,Organic Marinated Tofu,gluten,"made with soy sauce, which contains wheat"
+1571,Five-spice Tofu,gluten,"made with soy sauce, which contains wheat"
+1572,Organic Five-spice Tofu,gluten,"made with soy sauce, which contains wheat"
+2800,Oyster Sauce,gluten,usually thickened with wheat flour
+2801,Reduced-sodium Oyster Sauce,gluten,usually thickened with wheat flour
+2700,Doubanjiang,gluten,fermented with wheat
+2702,Sweet Bean Sauce,gluten,fermented with wheat
+2836,Shaoxing Wine,gluten,fermented with wheat
+2837,Reduced-sodium Shaoxing Wine,gluten,fermented with wheat
+2842,Chinkiang Vinegar,gluten,fermented with wheat
+2843,Reduced-sodium Chinkiang Vinegar,gluten,fermented with wheat
+2681,Gochujang,gluten,usually made with wheat
+2699,Ssamjang,gluten,usually made with wheat
+2852,Black Bean Garlic Sauce,gluten,usually made with wheat
+2853,Reduced-sodium Black Bean Garlic Sauce,gluten,usually made with wheat
+2850,Mapo Sauce,gluten,usually made with wheat
+2851,Reduced-sodium Mapo Sauce,gluten,usually made with wheat
+2804,Worcestershire Sauce,gluten,made with malt vinegar from barley
+2805,Reduced-sodium Worcestershire Sauce,gluten,made with malt vinegar from barley
+2766,Branston Pickle,gluten,made with malt vinegar from barley
+2727,Muhammara,gluten,made with breadcrumbs
+2450,Asafoetida,gluten,usually cut with wheat flour
+2451,Ground Asafoetida,gluten,usually cut with wheat flour
+2452,Hing Powder,gluten,usually cut with wheat flour
+2453,Ground Hing Powder,gluten,usually cut with wheat flour
+1391,Surimi,gluten,bound with wheat starch
+1392,Fresh Surimi,gluten,bound with wheat starch
+2668,Pesto,nuts,made with pine nuts or cashews
+2669,Vegan Pesto,nuts,made with pine nuts or cashews
+2874,Romesco Sauce,nuts,made with almonds or hazelnuts
+2875,Reduced-sodium Romesco Sauce,nuts,made with almonds or hazelnuts
+2727,Muhammara,nuts,made with walnuts
+2732,Cevizli Biber,nuts,made with walnuts
+2502,Dukkah,nuts,made with hazelnuts or almonds
+2503,Ground Dukkah,nuts,made with hazelnuts or almonds
+2880,Korma Sauce,nuts,made with cashews or almonds
+2881,Reduced-sodium Korma Sauce,nuts,made with cashews or almonds
+2878,Butter Chicken Sauce,nuts,usually made with cashews
+2879,Reduced-sodium Butter Chicken Sauce,nuts,usually made with cashews
+2721,Mole Poblano Paste,nuts,made with almonds and peanuts
+2550,Suya Spice,nuts,made with peanuts
+2551,Ground Suya Spice,nuts,made with peanuts
+1614,Goat Milk,dairy,goat dairy
+1615,Organic Goat Milk,dairy,goat dairy
+1616,Pasteurised Goat Milk,dairy,goat dairy
+1689,Goat Cheese,dairy,goat dairy
+1690,Sliced Goat Cheese,dairy,goat dairy
+1691,Grated Goat Cheese,dairy,goat dairy
+1692,Aged Goat Cheese,dairy,goat dairy
+1693,Sliced Aged Goat Cheese,dairy,goat dairy
+1694,Grated Aged Goat Cheese,dairy,goat dairy
+2004,Goat Brie,dairy,goat dairy
+2005,Sliced Goat Brie,dairy,goat dairy
+2006,Grated Goat Brie,dairy,goat dairy
+2186,Goat Butter,dairy,goat dairy
+2187,Organic Goat Butter,dairy,goat dairy
+2061,Goat Milk Yogurt,dairy,goat dairy
+2062,Low-fat Goat Milk Yogurt,dairy,goat dairy
+2063,Full-fat Goat Milk Yogurt,dairy,goat dairy
+2166,European-style Butter,dairy,butter
+2167,Organic European-style Butter,dairy,butter
+2052,Peach Yogurt,dairy,milk yogurt
+2053,Low-fat Peach Yogurt,dairy,milk yogurt
+2054,Full-fat Peach Yogurt,dairy,milk yogurt
+2886,Hollandaise Sauce,dairy,made with butter
+2887,Reduced-sodium Hollandaise Sauce,dairy,made with butter
+765,Brioche,dairy,made with butter
+766,Gluten-free Brioche,dairy,made with butter
+2890,Veloute Sauce,dairy,made with butter
+2891,Reduced-sodium Veloute Sauce,dairy,made with butter
+2892,Espagnole Sauce,dairy,made with butter
+2893,Reduced-sodium Espagnole Sauce,dairy,made with butter
+2816,Demi-glace,dairy,made with butter
+2817,Reduced-sodium Demi-glace,dairy,made with butter
+2900,Bordelaise Sauce,dairy,made with butter
+2901,Reduced-sodium Bordelaise Sauce,dairy,made with butter
+2784,Bechamel Sauce,dairy,made with milk or cream
+2785,Reduced-sodium Bechamel Sauce,dairy,made with milk or cream
+2788,Vodka Sauce,dairy,made with milk or cream
+2789,Reduced-sodium Vodka Sauce,dairy,made with milk or cream
+2876,Tikka Masala Sauce,dairy,made with milk or cream
+2877,Reduced-sodium Tikka Masala Sauce,dairy,made with milk or cream
+2880,Korma Sauce,dairy,made with milk or cream
+2881,Reduced-sodium Korma Sauce,dairy,made with milk or cream
+2902,Sauce Diane,dairy,made with milk or cream
+2903,Reduced-sodium Sauce Diane,dairy,made with milk or cream
+1478,Boudin Blanc,dairy,made with milk or cream
+1479,Smoked Boudin Blanc,dairy,made with milk or cream
+2756,Crema Mexicana,dairy,made with milk or cream
+2884,Saag Sauce,dairy,usually made with cream
+2885,Reduced-sodium Saag Sauce,dairy,usually made with cream
+2786,Alfredo Sauce,dairy,made with cheese
+2787,Reduced-sodium Alfredo Sauce,dairy,made with cheese
+2888,Mornay Sauce,dairy,made with cheese
+2889,Reduced-sodium Mornay Sauce,dairy,made with cheese
+2868,Carbonara Sauce,dairy,made with cheese
+2869,Reduced-sodium Carbonara Sauce,dairy,made with cheese
+2668,Pesto,dairy,made with cheese
+2749,Caesar Dressing,dairy,made with cheese
+2755,Spinach Artichoke Dip,dairy,made with cheese
+717,Spinach Ricotta Ravioli,dairy,made with cheese
+718,Gluten-free Spinach Ricotta Ravioli,dairy,made with cheese
+655,Ravioli,dairy,usually filled with cheese
+656,Gluten-free Ravioli,dairy,usually filled with cheese
+657,Tortellini,dairy,usually filled with cheese
+658,Gluten-free Tortellini,dairy,usually filled with cheese
+719,Meat Tortellini,dairy,usually filled with cheese
+720,Gluten-free Meat Tortellini,dairy,usually filled with cheese
+715,Pumpkin Ravioli,dairy,usually filled with cheese
+716,Gluten-free Pumpkin Ravioli,dairy,usually filled with cheese
+2759,Cucumber Raita,dairy,made with yogurt or buttermilk
+2758,Mint Raita,dairy,made with yogurt or buttermilk
+2757,Raita,dairy,made with yogurt or buttermilk
+2730,Tzatziki,dairy,made with yogurt or buttermilk
+2747,Ranch Dressing,dairy,made with yogurt or buttermilk
+2754,French Onion Dip,dairy,made with sour cream
+771,Naan,dairy,dough made with yogurt or milk
+772,Gluten-free Naan,dairy,dough made with yogurt or milk
+813,Garlic Naan,dairy,dough made with yogurt or milk
+814,Gluten-free Garlic Naan,dairy,dough made with yogurt or milk
+807,Kulcha,dairy,dough made with yogurt or milk
+808,Gluten-free Kulcha,dairy,dough made with yogurt or milk
+801,Bhatura,dairy,dough made with yogurt or milk
+802,Gluten-free Bhatura,dairy,dough made with yogurt or milk
+831,Taftan Bread,dairy,dough made with yogurt or milk
+832,Gluten-free Taftan Bread,dairy,dough made with yogurt or milk

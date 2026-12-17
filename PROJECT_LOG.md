@@ -146,3 +146,17 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - The page has a box for the canteen's wishes, a "Use Claude" switch, a "Generate" button for Claude's week and a "Random recipes" button.
 - **The switch replaces `LLM_ENABLED`.** It's off on every page load, and "Generate" can't be clicked until it's on. The API also picks at random unless a request sets `use_llm`.
 - Checked in a browser against a stand-in for Claude. Still not tried against the real API.
+
+## 2026-12-17: Allergen corrections
+
+- `data/allergen_corrections.csv` lists 192 missing flags on 176 products (93 gluten, 84 dairy, 15 nuts), each with a reason. Claude wrote it from general food knowledge; it hasn't been reviewed.
+- `load_products()` applies it in memory, so every total, the page and the prompt use it. The database is unchanged.
+- **Corrections only add flags.** A row that doesn't match the catalogue stops the planner, because skipping it would silently lose a warning.
+- One cause of the errors: the flags look like they come from matching letters inside names. "Goat" contains "oat" and "European" contains "pea", so both were treated as plant-based and have no dairy flag.
+- Effect: 3 of the 91 usable dishes gained a flag.
+
+## 2026-12-17: First real Claude runs
+
+- Ivar ran it from the page and it worked. Claude Code then made one run with Haiku 5.5: 3 seconds, 5,767 tokens in and 158 out, under $0.001. The ids were valid on the first try.
+- Wishes: "No pork all week, and fish on Friday." **Both were broken, and Claude's reason said both were met.** The salmon was on Monday, and Thursday's Beef Bourguignon contains bacon, which the prompt doesn't list because it only shows a dish's main products.
+- Takeaway: code guarantees the structure, but nothing checks the wishes yet, and the model's own explanation can't be trusted as a check.
