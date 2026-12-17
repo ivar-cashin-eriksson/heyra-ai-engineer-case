@@ -1,8 +1,8 @@
-"""Build `fixtures/week_plan.json`: a hand-picked week of mains for the web app.
+"""Build `fixtures/weeks/*.json`: hand-picked sample weeks of mains for the web app.
 
 VIBED: this is demo scaffolding, not the planning engine. The dishes are chosen
 by hand; everything else (product ids, diet class, allergen flags, cost, kcal) is
-looked up in the catalogue, so the fixture only contains real products.
+looked up in the catalogue, so the fixtures only contain real products.
 
 Run from the repo root:  uv run python vibed/make_fixture.py
 """
@@ -17,12 +17,12 @@ import duckdb
 
 ROOT = Path(__file__).resolve().parent.parent
 DB = ROOT / "data" / "products.duckdb"
-OUT = ROOT / "fixtures" / "week_plan.json"
+OUT_DIR = ROOT / "fixtures" / "weeks"
 
 # (product name, grams per portion, role)
 Ingredient = tuple[str, float, str]
 
-WEEK: list[dict] = [
+WEEK_1: list[dict] = [
     {
         "day": "Monday",
         "meat": {
@@ -156,6 +156,221 @@ WEEK: list[dict] = [
     },
 ]
 
+
+WEEK_2: list[dict] = [
+    {
+        "day": "Monday",
+        "meat": {
+            "name": "Beef stew with mashed potatoes",
+            "description": "Slow-braised beef with carrot and celery in a rich stock, over mash.",
+            "ingredients": [
+                ("Beef Stew Meat", 150, "protein"),
+                ("Potatoes", 200, "carb"),
+                ("Carrots", 60, "vegetable"),
+                ("Celery", 30, "vegetable"),
+                ("Onions", 30, "vegetable"),
+                ("Beef Stock", 150, "sauce"),
+            ],
+        },
+        "veggie": {
+            "name": "Shakshuka with chickpeas and pita",
+            "description": "Eggs baked in spiced tomato and pepper sauce with chickpeas and feta.",
+            "ingredients": [
+                ("Chicken Eggs", 120, "protein"),
+                ("Chickpeas", 60, "protein"),
+                ("Pita Bread", 80, "carb"),
+                ("Tomato Sauce", 150, "sauce"),
+                ("Red Bell Peppers", 60, "vegetable"),
+                ("Onions", 30, "vegetable"),
+                ("Feta", 20, "other"),
+            ],
+        },
+    },
+    {
+        "day": "Tuesday",
+        "meat": {
+            "name": "Teriyaki chicken rice bowl",
+            "description": "Glazed chicken breast on sushi rice with bok choy, carrot and spring onion.",
+            "ingredients": [
+                ("Chicken Breast", 150, "protein"),
+                ("Sushi Rice", 80, "carb"),
+                ("Bok Choy", 80, "vegetable"),
+                ("Carrots", 40, "vegetable"),
+                ("Spring Onions", 10, "vegetable"),
+                ("Teriyaki Sauce", 40, "sauce"),
+            ],
+        },
+        "veggie": {
+            "name": "Lentil bolognese with penne",
+            "description": "Green lentils simmered in tomato with carrot and celery, topped with parmesan.",
+            "ingredients": [
+                ("Penne", 100, "carb"),
+                ("Green Lentils", 80, "protein"),
+                ("Tomato Sauce", 120, "sauce"),
+                ("Carrots", 30, "vegetable"),
+                ("Celery", 30, "vegetable"),
+                ("Onions", 30, "vegetable"),
+                ("Parmigiano Reggiano", 10, "other"),
+            ],
+        },
+    },
+    {
+        "day": "Wednesday",
+        "meat": {
+            "name": "Creamy chicken and mushroom tagliatelle",
+            "description": "Tagliatelle with chicken, mushrooms and spinach in a light cream sauce.",
+            "ingredients": [
+                ("Tagliatelle", 100, "carb"),
+                ("Chicken Breast", 120, "protein"),
+                ("Cremini Mushrooms", 80, "vegetable"),
+                ("Spinach", 40, "vegetable"),
+                ("Single Cream", 50, "sauce"),
+                ("Parmigiano Reggiano", 10, "other"),
+            ],
+        },
+        "veggie": {
+            "name": "Paneer tikka masala with basmati rice",
+            "description": "Paneer, cauliflower and peas in tikka masala sauce, with basmati rice.",
+            "ingredients": [
+                ("Paneer", 100, "protein"),
+                ("Basmati Rice", 80, "carb"),
+                ("Tikka Masala Sauce", 100, "sauce"),
+                ("Cauliflower", 80, "vegetable"),
+                ("Green Peas", 40, "vegetable"),
+            ],
+        },
+    },
+    {
+        "day": "Thursday",
+        "meat": {
+            "name": "Baked cod with potatoes, peas and tartar sauce",
+            "description": "Oven-baked cod fillet with boiled potatoes, garden peas and tartar sauce.",
+            "ingredients": [
+                ("Cod Fillet", 150, "protein"),
+                ("Potatoes", 200, "carb"),
+                ("Green Peas", 80, "vegetable"),
+                ("Tartar Sauce", 30, "sauce"),
+            ],
+        },
+        "veggie": {
+            "name": "Chickpea and sweet potato quinoa bowl",
+            "description": "Roast sweet potato, chickpeas and kale over quinoa with tahini dressing.",
+            "ingredients": [
+                ("Chickpeas", 120, "protein"),
+                ("Quinoa", 70, "carb"),
+                ("Sweet Potatoes", 100, "vegetable"),
+                ("Kale", 50, "vegetable"),
+                ("Tahini Sauce", 30, "sauce"),
+            ],
+        },
+    },
+    {
+        "day": "Friday",
+        "meat": {
+            "name": "Pulled pork tacos",
+            "description": "BBQ pulled pork shoulder in corn tortillas with black beans, cabbage and pico de gallo.",
+            "ingredients": [
+                ("Pork Shoulder", 140, "protein"),
+                ("Corn Tortillas", 90, "carb"),
+                ("Black Beans", 50, "protein"),
+                ("Cabbage", 60, "vegetable"),
+                ("Pico de Gallo", 50, "sauce"),
+                ("BBQ Sauce", 30, "sauce"),
+            ],
+        },
+        "veggie": {
+            "name": "Mushroom and butter bean stroganoff with rice",
+            "description": "Portobello mushrooms and butter beans in a crème fraîche sauce, with rice.",
+            "ingredients": [
+                ("Portobello Mushrooms", 150, "vegetable"),
+                ("Butter Beans", 80, "protein"),
+                ("White Rice", 80, "carb"),
+                ("Onions", 40, "vegetable"),
+                ("Creme Fraiche", 50, "sauce"),
+                ("Vegetable Stock", 100, "sauce"),
+            ],
+        },
+    },
+]
+
+
+def paired(day: str, shared: list[Ingredient], meat: dict, veggie: dict) -> dict:
+    """A day where both tracks share their base, vegetables and sauce; only the protein differs."""
+    return {
+        "day": day,
+        "meat": {**meat, "ingredients": [meat.pop("protein"), *shared]},
+        "veggie": {**veggie, "ingredients": [veggie.pop("protein"), *shared]},
+    }
+
+
+WEEK_3: list[dict] = [
+    paired(
+        "Monday",
+        [("Basmati Rice", 80, "carb"), ("Coconut Curry Sauce", 100, "sauce"),
+         ("Spinach", 50, "vegetable"), ("Onions", 30, "vegetable")],
+        {"name": "Chicken and spinach coconut curry",
+         "description": "Chicken thighs in coconut curry sauce with spinach, over basmati rice.",
+         "protein": ("Chicken Thighs", 140, "protein")},
+        {"name": "Chickpea and spinach coconut curry",
+         "description": "Chickpeas in coconut curry sauce with spinach, over basmati rice.",
+         "protein": ("Chickpeas", 120, "protein")},
+    ),
+    paired(
+        "Tuesday",
+        [("Egg Noodles", 90, "carb"), ("Broccoli", 80, "vegetable"),
+         ("Carrots", 40, "vegetable"), ("Hoisin Sauce", 40, "sauce")],
+        {"name": "Hoisin beef noodles",
+         "description": "Seared flank steak tossed with egg noodles, broccoli and carrot in hoisin.",
+         "protein": ("Beef Flank Steak", 120, "protein")},
+        {"name": "Hoisin tofu noodles",
+         "description": "Crispy tofu tossed with egg noodles, broccoli and carrot in hoisin.",
+         "protein": ("Firm Tofu", 140, "protein")},
+    ),
+    paired(
+        "Wednesday",
+        [("Penne", 100, "carb"), ("Marinara Sauce", 120, "sauce"), ("Zucchini", 60, "vegetable")],
+        {"name": "Penne with pork meatballs in marinara",
+         "description": "Pork meatballs and courgette in marinara sauce with penne.",
+         "protein": ("Ground Pork", 120, "protein")},
+        {"name": "Penne with white beans and mozzarella in marinara",
+         "description": "Cannellini beans and courgette in marinara with penne and melted mozzarella.",
+         "protein": ("Cannellini Beans", 100, "protein")},
+    ),
+    paired(
+        "Thursday",
+        [("Corn Tortillas", 90, "carb"), ("Salsa", 50, "sauce"),
+         ("Lettuce", 30, "vegetable"), ("Avocados", 40, "vegetable")],
+        {"name": "Turkey tacos",
+         "description": "Spiced ground turkey in corn tortillas with lettuce, avocado and salsa.",
+         "protein": ("Ground Turkey", 120, "protein")},
+        {"name": "Black bean tacos",
+         "description": "Spiced black beans in corn tortillas with lettuce, avocado and salsa.",
+         "protein": ("Black Beans", 120, "protein")},
+    ),
+    paired(
+        "Friday",
+        [("Potatoes", 200, "carb"), ("Green Beans", 80, "vegetable"), ("Carrots", 60, "vegetable")],
+        {"name": "Roast lamb with potatoes and green beans",
+         "description": "Roast leg of lamb with roast potatoes, carrots and green beans.",
+         "protein": ("Lamb Leg", 140, "protein")},
+        {"name": "Grilled halloumi with potatoes and green beans",
+         "description": "Grilled halloumi with roast potatoes, carrots and green beans.",
+         "protein": ("Halloumi", 100, "protein")},
+    ),
+]
+# The veggie Wednesday gets its mozzarella on top of the shared components.
+WEEK_3[2]["veggie"]["ingredients"].append(("Mozzarella", 40, "other"))
+
+WEEKS = [
+    {"week_of": "2026-12-21", "note": None, "days": WEEK_1},
+    {"week_of": "2026-12-28", "note": None, "days": WEEK_2},
+    {
+        "week_of": "2027-01-04",
+        "note": "Shared prep: each day's two dishes share their base, vegetables and sauce; only the protein differs.",
+        "days": WEEK_3,
+    },
+]
+
 ALLERGENS = ("gluten", "nuts", "dairy")
 
 
@@ -216,28 +431,37 @@ def build_dish(con, track: str, spec: dict) -> dict:
     }
 
 
-def main() -> None:
-    con = duckdb.connect(str(DB), read_only=True)
-    plan = {
-        "week_of": "2026-12-21",
+def build_week(con, week: dict) -> dict:
+    return {
+        "week_of": week["week_of"],
         "generated_at": date.today().isoformat(),
         "source": "fixture",
+        "note": week["note"],
         "days": [
             {
                 "day": d["day"],
                 "meat": build_dish(con, "meat", d["meat"]),
                 "veggie": build_dish(con, "veggie", d["veggie"]),
             }
-            for d in WEEK
+            for d in week["days"]
         ],
     }
-    OUT.parent.mkdir(exist_ok=True)
-    OUT.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    for d in plan["days"]:
-        for t in ("meat", "veggie"):
-            x = d[t]
-            print(f"{d['day']:<9} {t:<6} {x['kcal']:>5} kcal  €{x['cost_eur']:<5} {x['allergens']}  {x['name']}")
-    print(f"Wrote {OUT.relative_to(ROOT)}")
+
+
+def main() -> None:
+    con = duckdb.connect(str(DB), read_only=True)
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    for old in OUT_DIR.glob("*.json"):
+        old.unlink()
+    for week in WEEKS:
+        plan = build_week(con, week)
+        out = OUT_DIR / f"{plan['week_of']}.json"
+        out.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"\n{out.relative_to(ROOT)}")
+        for d in plan["days"]:
+            for t in ("meat", "veggie"):
+                x = d[t]
+                print(f"  {d['day']:<9} {t:<6} {x['kcal']:>5} kcal  €{x['cost_eur']:<5} {x['allergens']}  {x['name']}")
 
 
 if __name__ == "__main__":

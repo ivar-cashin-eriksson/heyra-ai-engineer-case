@@ -6,6 +6,7 @@ import {
   Drumstick,
   Euro,
   Flame,
+  Layers,
   Leaf,
   Loader2,
   Milk,
@@ -105,7 +106,7 @@ export function App() {
           {state.kind === 'ready' && (
             <>
               <PlanMeta plan={state.plan} />
-              <PlanTable plan={state.plan} />
+              <PlanTable key={state.plan.week_of} plan={state.plan} />
             </>
           )}
         </main>
@@ -164,6 +165,12 @@ function PlanMeta({ plan }: { plan: WeekPlan }) {
       {plan.source === 'fixture' && (
         <span className="rounded-full bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-800 ring-1 ring-amber-200">
           Sample week (fixture)
+        </span>
+      )}
+      {plan.note && (
+        <span className="flex basis-full items-center gap-1.5 text-foreground">
+          <Layers className="size-4 text-primary" aria-hidden />
+          {plan.note}
         </span>
       )}
     </div>
@@ -246,8 +253,9 @@ function Stat({ icon: Icon, children, hint }: { icon: LucideIcon; children: Reac
   )
 }
 
-function AllergenIcons({ allergens }: { allergens: Allergen[] }) {
+function AllergenIcons({ allergens, small = false }: { allergens: Allergen[]; small?: boolean }) {
   if (allergens.length === 0) {
+    if (small) return null
     return (
       <Stat icon={ShieldCheck} hint="No gluten, nuts or dairy flagged in the catalogue">
         None flagged
@@ -262,10 +270,13 @@ function AllergenIcons({ allergens }: { allergens: Allergen[] }) {
           <Tooltip key={a}>
             <TooltipTrigger asChild>
               <span
-                className="flex size-6 items-center justify-center rounded-md bg-amber-50 text-amber-700 ring-1 ring-amber-200"
+                className={cn(
+                  'flex items-center justify-center rounded-md bg-amber-50 text-amber-700 ring-1 ring-amber-200',
+                  small ? 'size-5' : 'size-6',
+                )}
                 aria-label={`Contains ${label.toLowerCase()}`}
               >
-                <Icon className="size-3.5" aria-hidden />
+                <Icon className={small ? 'size-3' : 'size-3.5'} aria-hidden />
               </span>
             </TooltipTrigger>
             <TooltipContent>Contains {label.toLowerCase()}</TooltipContent>
@@ -306,6 +317,9 @@ function DishCell({ dish }: { dish: Dish }) {
             <li key={i.product_id} className="flex items-center gap-2 px-3 py-1.5">
               <span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{i.grams} g</span>
               <span className="flex-1">{i.product_name}</span>
+              <span className="flex w-16 justify-end">
+                <AllergenIcons allergens={i.allergens} small />
+              </span>
               <span className="text-muted-foreground">{i.role}</span>
               <span className="w-14 text-right font-mono text-[11px] text-muted-foreground">#{i.product_id}</span>
             </li>

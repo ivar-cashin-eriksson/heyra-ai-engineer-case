@@ -18,10 +18,10 @@ uv run uvicorn vibed.api:app --port 8010
 cd vibed/frontend && npm run dev          # http://localhost:5180
 ```
 
-To rebuild the sample week: `uv run python vibed/make_fixture.py`.
+To rebuild the sample weeks: `uv run python vibed/make_fixture.py`.
 
 ## Layout
 
 - `case/`: the case brief. `data/`: the product catalogue.
 - `vibed/`: AI-generated demo code (web app, API, fixture builder). See `vibed/README.md`.
-- `fixtures/week_plan.json`: a sample week, built from real catalogue products.
+- `fixtures/weeks/`: sample weeks built from real catalogue products. Each click on "Generate" shows the next one.

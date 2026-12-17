@@ -69,3 +69,10 @@ Built in `vibed/`, using the same stack as my unapply project (React, Vite, Tail
 - Runs on ports 8010 (API) and 5180 (web) so it doesn't clash with unapply.
 
 More flag errors turned up while building the fixture: Tikka Masala Sauce and Hollandaise Sauce have no dairy flag, and Teriyaki Sauce has no gluten flag. The page shows the catalogue's flags as they are.
+
+## 2026-12-17: More sample weeks, allergens per product
+
+- The product list under each dish now shows each product's allergen icons, so you can see which product a dish's allergen comes from.
+- There are now three sample weeks in `fixtures/weeks/` (one file per week), and "Generate" cycles through them.
+- The third week tries out an idea: each day's meat and veggie dish share the carb, vegetables and sauce, and only the protein differs (chicken curry and chickpea curry, for example). Less extra work for the chefs. Added to `TODO.md` as something to consider for the engine.
+- Another flag error: Corn Tortillas are flagged gluten (corn has none).

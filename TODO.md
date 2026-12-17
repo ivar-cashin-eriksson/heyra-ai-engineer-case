@@ -10,7 +10,8 @@
 - [ ] **Decide on missing allergens.** There's no egg, soy, fish or shellfish column. Either derive them or state it as a limitation in the summary.
 
 - [ ] **Send Heyra repo access and the deck.** The brief asks for both by end of day before the interview (Thu 17 Dec). The interview is Fri 18 Dec, 10:00, at Heyra's office, with Hendrik and Jonas.
-- [ ] **Agree the week-plan JSON shape.** The web app reads the shape in `fixtures/week_plan.json` (it was vibed). Change it now if the engine should return something else.
+- [ ] **Consider keeping each day's meat and veggie dish similar, so the chefs don't have loads of extra work.** Two unrelated dishes a day means two sets of prep. If both tracks share the carb, vegetables and sauce and only swap the protein, it's one base plus two proteins. Options: a hard rule, or a soft preference (score how many components the pair shares). The third sample week (`fixtures/weeks/2027-01-04.json`) shows what it looks like. Trade-off: less variety for veggie eaters, and it couples the tracks, so "swap this dish" may have to swap both.
+- [ ] **Agree the week-plan JSON shape.** The web app reads the shape in `fixtures/weeks/*.json` (it was vibed). Change it now if the engine should return something else.
 
 ## Later
 

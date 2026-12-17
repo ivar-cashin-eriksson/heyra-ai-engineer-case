@@ -1,0 +1,808 @@
+{
+  "week_of": "2026-12-28",
+  "generated_at": "2026-12-17",
+  "source": "fixture",
+  "note": null,
+  "days": [
+    {
+      "day": "Monday",
+      "meat": {
+        "track": "meat",
+        "name": "Beef stew with mashed potatoes",
+        "description": "Slow-braised beef with carrot and celery in a rich stock, over mash.",
+        "ingredients": [
+          {
+            "product_id": 952,
+            "product_name": "Beef Stew Meat",
+            "ingredient_group": "meat",
+            "dietary_class": "meat",
+            "role": "protein",
+            "grams": 150,
+            "cost_eur": 4.125,
+            "kcal": 374.1,
+            "allergens": []
+          },
+          {
+            "product_id": 55,
+            "product_name": "Potatoes",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 200,
+            "cost_eur": 0.7,
+            "kcal": 171.6,
+            "allergens": []
+          },
+          {
+            "product_id": 1,
+            "product_name": "Carrots",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 60,
+            "cost_eur": 0.102,
+            "kcal": 22.4,
+            "allergens": []
+          },
+          {
+            "product_id": 75,
+            "product_name": "Celery",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 30,
+            "cost_eur": 0.06,
+            "kcal": 5.4,
+            "allergens": []
+          },
+          {
+            "product_id": 41,
+            "product_name": "Onions",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 30,
+            "cost_eur": 0.033,
+            "kcal": 14.7,
+            "allergens": []
+          },
+          {
+            "product_id": 2824,
+            "product_name": "Beef Stock",
+            "ingredient_group": "sauces",
+            "dietary_class": "meat",
+            "role": "sauce",
+            "grams": 150,
+            "cost_eur": 1.11,
+            "kcal": 27.6,
+            "allergens": []
+          }
+        ],
+        "portion_grams": 620,
+        "cost_eur": 6.13,
+        "kcal": 616,
+        "allergens": []
+      },
+      "veggie": {
+        "track": "veggie",
+        "name": "Shakshuka with chickpeas and pita",
+        "description": "Eggs baked in spiced tomato and pepper sauce with chickpeas and feta.",
+        "ingredients": [
+          {
+            "product_id": 1492,
+            "product_name": "Chicken Eggs",
+            "ingredient_group": "eggs",
+            "dietary_class": "vegetarian",
+            "role": "protein",
+            "grams": 120,
+            "cost_eur": 0.516,
+            "kcal": 183.1,
+            "allergens": []
+          },
+          {
+            "product_id": 392,
+            "product_name": "Chickpeas",
+            "ingredient_group": "legumes",
+            "dietary_class": "vegan",
+            "role": "protein",
+            "grams": 60,
+            "cost_eur": 0.498,
+            "kcal": 97.0,
+            "allergens": []
+          },
+          {
+            "product_id": 769,
+            "product_name": "Pita Bread",
+            "ingredient_group": "breads",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 80,
+            "cost_eur": 0.592,
+            "kcal": 225.6,
+            "allergens": [
+              "gluten"
+            ]
+          },
+          {
+            "product_id": 2776,
+            "product_name": "Tomato Sauce",
+            "ingredient_group": "sauces",
+            "dietary_class": "vegan",
+            "role": "sauce",
+            "grams": 150,
+            "cost_eur": 1.08,
+            "kcal": 88.7,
+            "allergens": []
+          },
+          {
+            "product_id": 31,
+            "product_name": "Red Bell Peppers",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 60,
+            "cost_eur": 0.324,
+            "kcal": 21.5,
+            "allergens": []
+          },
+          {
+            "product_id": 41,
+            "product_name": "Onions",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 30,
+            "cost_eur": 0.033,
+            "kcal": 14.7,
+            "allergens": []
+          },
+          {
+            "product_id": 1683,
+            "product_name": "Feta",
+            "ingredient_group": "cheeses",
+            "dietary_class": "vegetarian",
+            "role": "other",
+            "grams": 20,
+            "cost_eur": 0.47,
+            "kcal": 55.4,
+            "allergens": [
+              "dairy"
+            ]
+          }
+        ],
+        "portion_grams": 520,
+        "cost_eur": 3.51,
+        "kcal": 686,
+        "allergens": [
+          "gluten",
+          "dairy"
+        ]
+      }
+    },
+    {
+      "day": "Tuesday",
+      "meat": {
+        "track": "meat",
+        "name": "Teriyaki chicken rice bowl",
+        "description": "Glazed chicken breast on sushi rice with bok choy, carrot and spring onion.",
+        "ingredients": [
+          {
+            "product_id": 1102,
+            "product_name": "Chicken Breast",
+            "ingredient_group": "poultry",
+            "dietary_class": "meat",
+            "role": "protein",
+            "grams": 150,
+            "cost_eur": 2.205,
+            "kcal": 274.4,
+            "allergens": []
+          },
+          {
+            "product_id": 567,
+            "product_name": "Sushi Rice",
+            "ingredient_group": "rices",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 80,
+            "cost_eur": 0.168,
+            "kcal": 287.4,
+            "allergens": []
+          },
+          {
+            "product_id": 21,
+            "product_name": "Bok Choy",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 80,
+            "cost_eur": 0.424,
+            "kcal": 15.9,
+            "allergens": []
+          },
+          {
+            "product_id": 1,
+            "product_name": "Carrots",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 40,
+            "cost_eur": 0.068,
+            "kcal": 15.0,
+            "allergens": []
+          },
+          {
+            "product_id": 53,
+            "product_name": "Spring Onions",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 10,
+            "cost_eur": 0.015,
+            "kcal": 3.0,
+            "allergens": []
+          },
+          {
+            "product_id": 2796,
+            "product_name": "Teriyaki Sauce",
+            "ingredient_group": "sauces",
+            "dietary_class": "vegan",
+            "role": "sauce",
+            "grams": 40,
+            "cost_eur": 0.368,
+            "kcal": 50.6,
+            "allergens": []
+          }
+        ],
+        "portion_grams": 400,
+        "cost_eur": 3.25,
+        "kcal": 646,
+        "allergens": []
+      },
+      "veggie": {
+        "track": "veggie",
+        "name": "Lentil bolognese with penne",
+        "description": "Green lentils simmered in tomato with carrot and celery, topped with parmesan.",
+        "ingredients": [
+          {
+            "product_id": 629,
+            "product_name": "Penne",
+            "ingredient_group": "pastas",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 100,
+            "cost_eur": 0.5,
+            "kcal": 358.1,
+            "allergens": [
+              "gluten"
+            ]
+          },
+          {
+            "product_id": 396,
+            "product_name": "Green Lentils",
+            "ingredient_group": "legumes",
+            "dietary_class": "vegan",
+            "role": "protein",
+            "grams": 80,
+            "cost_eur": 0.272,
+            "kcal": 109.4,
+            "allergens": []
+          },
+          {
+            "product_id": 2776,
+            "product_name": "Tomato Sauce",
+            "ingredient_group": "sauces",
+            "dietary_class": "vegan",
+            "role": "sauce",
+            "grams": 120,
+            "cost_eur": 0.864,
+            "kcal": 70.9,
+            "allergens": []
+          },
+          {
+            "product_id": 1,
+            "product_name": "Carrots",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 30,
+            "cost_eur": 0.051,
+            "kcal": 11.2,
+            "allergens": []
+          },
+          {
+            "product_id": 75,
+            "product_name": "Celery",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 30,
+            "cost_eur": 0.06,
+            "kcal": 5.4,
+            "allergens": []
+          },
+          {
+            "product_id": 41,
+            "product_name": "Onions",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 30,
+            "cost_eur": 0.033,
+            "kcal": 14.7,
+            "allergens": []
+          },
+          {
+            "product_id": 1674,
+            "product_name": "Parmigiano Reggiano",
+            "ingredient_group": "cheeses",
+            "dietary_class": "vegetarian",
+            "role": "other",
+            "grams": 10,
+            "cost_eur": 0.238,
+            "kcal": 38.6,
+            "allergens": [
+              "dairy"
+            ]
+          }
+        ],
+        "portion_grams": 400,
+        "cost_eur": 2.02,
+        "kcal": 608,
+        "allergens": [
+          "gluten",
+          "dairy"
+        ]
+      }
+    },
+    {
+      "day": "Wednesday",
+      "meat": {
+        "track": "meat",
+        "name": "Creamy chicken and mushroom tagliatelle",
+        "description": "Tagliatelle with chicken, mushrooms and spinach in a light cream sauce.",
+        "ingredients": [
+          {
+            "product_id": 639,
+            "product_name": "Tagliatelle",
+            "ingredient_group": "pastas",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 100,
+            "cost_eur": 0.57,
+            "kcal": 374.4,
+            "allergens": [
+              "gluten"
+            ]
+          },
+          {
+            "product_id": 1102,
+            "product_name": "Chicken Breast",
+            "ingredient_group": "poultry",
+            "dietary_class": "meat",
+            "role": "protein",
+            "grams": 120,
+            "cost_eur": 1.764,
+            "kcal": 219.5,
+            "allergens": []
+          },
+          {
+            "product_id": 2982,
+            "product_name": "Cremini Mushrooms",
+            "ingredient_group": "mushrooms",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 80,
+            "cost_eur": 0.688,
+            "kcal": 26.6,
+            "allergens": []
+          },
+          {
+            "product_id": 7,
+            "product_name": "Spinach",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 40,
+            "cost_eur": 0.148,
+            "kcal": 9.1,
+            "allergens": []
+          },
+          {
+            "product_id": 2146,
+            "product_name": "Single Cream",
+            "ingredient_group": "creams and butters",
+            "dietary_class": "vegetarian",
+            "role": "sauce",
+            "grams": 50,
+            "cost_eur": 0.28,
+            "kcal": 90.5,
+            "allergens": [
+              "dairy"
+            ]
+          },
+          {
+            "product_id": 1674,
+            "product_name": "Parmigiano Reggiano",
+            "ingredient_group": "cheeses",
+            "dietary_class": "vegetarian",
+            "role": "other",
+            "grams": 10,
+            "cost_eur": 0.238,
+            "kcal": 38.6,
+            "allergens": [
+              "dairy"
+            ]
+          }
+        ],
+        "portion_grams": 400,
+        "cost_eur": 3.69,
+        "kcal": 759,
+        "allergens": [
+          "gluten",
+          "dairy"
+        ]
+      },
+      "veggie": {
+        "track": "veggie",
+        "name": "Paneer tikka masala with basmati rice",
+        "description": "Paneer, cauliflower and peas in tikka masala sauce, with basmati rice.",
+        "ingredients": [
+          {
+            "product_id": 1758,
+            "product_name": "Paneer",
+            "ingredient_group": "cheeses",
+            "dietary_class": "vegetarian",
+            "role": "protein",
+            "grams": 100,
+            "cost_eur": 1.45,
+            "kcal": 299.9,
+            "allergens": [
+              "dairy"
+            ]
+          },
+          {
+            "product_id": 558,
+            "product_name": "Basmati Rice",
+            "ingredient_group": "rices",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 80,
+            "cost_eur": 0.24,
+            "kcal": 282.0,
+            "allergens": []
+          },
+          {
+            "product_id": 2876,
+            "product_name": "Tikka Masala Sauce",
+            "ingredient_group": "sauces",
+            "dietary_class": "vegetarian",
+            "role": "sauce",
+            "grams": 100,
+            "cost_eur": 0.55,
+            "kcal": 131.3,
+            "allergens": []
+          },
+          {
+            "product_id": 5,
+            "product_name": "Cauliflower",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 80,
+            "cost_eur": 0.408,
+            "kcal": 23.6,
+            "allergens": []
+          },
+          {
+            "product_id": 458,
+            "product_name": "Green Peas",
+            "ingredient_group": "legumes",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 40,
+            "cost_eur": 0.296,
+            "kcal": 34.6,
+            "allergens": []
+          }
+        ],
+        "portion_grams": 400,
+        "cost_eur": 2.94,
+        "kcal": 771,
+        "allergens": [
+          "dairy"
+        ]
+      }
+    },
+    {
+      "day": "Thursday",
+      "meat": {
+        "track": "meat",
+        "name": "Baked cod with potatoes, peas and tartar sauce",
+        "description": "Oven-baked cod fillet with boiled potatoes, garden peas and tartar sauce.",
+        "ingredients": [
+          {
+            "product_id": 1225,
+            "product_name": "Cod Fillet",
+            "ingredient_group": "fish",
+            "dietary_class": "meat",
+            "role": "protein",
+            "grams": 150,
+            "cost_eur": 3.345,
+            "kcal": 145.5,
+            "allergens": []
+          },
+          {
+            "product_id": 55,
+            "product_name": "Potatoes",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 200,
+            "cost_eur": 0.7,
+            "kcal": 171.6,
+            "allergens": []
+          },
+          {
+            "product_id": 458,
+            "product_name": "Green Peas",
+            "ingredient_group": "legumes",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 80,
+            "cost_eur": 0.592,
+            "kcal": 69.2,
+            "allergens": []
+          },
+          {
+            "product_id": 2751,
+            "product_name": "Tartar Sauce",
+            "ingredient_group": "condiments",
+            "dietary_class": "vegetarian",
+            "role": "sauce",
+            "grams": 30,
+            "cost_eur": 0.339,
+            "kcal": 125.0,
+            "allergens": []
+          }
+        ],
+        "portion_grams": 460,
+        "cost_eur": 4.98,
+        "kcal": 511,
+        "allergens": []
+      },
+      "veggie": {
+        "track": "veggie",
+        "name": "Chickpea and sweet potato quinoa bowl",
+        "description": "Roast sweet potato, chickpeas and kale over quinoa with tahini dressing.",
+        "ingredients": [
+          {
+            "product_id": 392,
+            "product_name": "Chickpeas",
+            "ingredient_group": "legumes",
+            "dietary_class": "vegan",
+            "role": "protein",
+            "grams": 120,
+            "cost_eur": 0.996,
+            "kcal": 193.9,
+            "allergens": []
+          },
+          {
+            "product_id": 482,
+            "product_name": "Quinoa",
+            "ingredient_group": "grains",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 70,
+            "cost_eur": 0.406,
+            "kcal": 259.4,
+            "allergens": []
+          },
+          {
+            "product_id": 57,
+            "product_name": "Sweet Potatoes",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 100,
+            "cost_eur": 0.43,
+            "kcal": 85.5,
+            "allergens": []
+          },
+          {
+            "product_id": 9,
+            "product_name": "Kale",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 50,
+            "cost_eur": 0.07,
+            "kcal": 22.6,
+            "allergens": []
+          },
+          {
+            "product_id": 2671,
+            "product_name": "Tahini Sauce",
+            "ingredient_group": "condiments",
+            "dietary_class": "vegan",
+            "role": "sauce",
+            "grams": 30,
+            "cost_eur": 0.36,
+            "kcal": 166.9,
+            "allergens": []
+          }
+        ],
+        "portion_grams": 370,
+        "cost_eur": 2.26,
+        "kcal": 728,
+        "allergens": []
+      }
+    },
+    {
+      "day": "Friday",
+      "meat": {
+        "track": "meat",
+        "name": "Pulled pork tacos",
+        "description": "BBQ pulled pork shoulder in corn tortillas with black beans, cabbage and pico de gallo.",
+        "ingredients": [
+          {
+            "product_id": 979,
+            "product_name": "Pork Shoulder",
+            "ingredient_group": "meat",
+            "dietary_class": "meat",
+            "role": "protein",
+            "grams": 140,
+            "cost_eur": 2.03,
+            "kcal": 424.2,
+            "allergens": []
+          },
+          {
+            "product_id": 775,
+            "product_name": "Corn Tortillas",
+            "ingredient_group": "breads",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 90,
+            "cost_eur": 0.522,
+            "kcal": 222.7,
+            "allergens": [
+              "gluten"
+            ]
+          },
+          {
+            "product_id": 402,
+            "product_name": "Black Beans",
+            "ingredient_group": "legumes",
+            "dietary_class": "vegan",
+            "role": "protein",
+            "grams": 50,
+            "cost_eur": 0.39,
+            "kcal": 73.0,
+            "allergens": []
+          },
+          {
+            "product_id": 17,
+            "product_name": "Cabbage",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 60,
+            "cost_eur": 0.324,
+            "kcal": 19.0,
+            "allergens": []
+          },
+          {
+            "product_id": 2720,
+            "product_name": "Pico de Gallo",
+            "ingredient_group": "condiments",
+            "dietary_class": "vegan",
+            "role": "sauce",
+            "grams": 50,
+            "cost_eur": 0.595,
+            "kcal": 16.2,
+            "allergens": []
+          },
+          {
+            "product_id": 2806,
+            "product_name": "BBQ Sauce",
+            "ingredient_group": "sauces",
+            "dietary_class": "vegan",
+            "role": "sauce",
+            "grams": 30,
+            "cost_eur": 0.153,
+            "kcal": 57.1,
+            "allergens": []
+          }
+        ],
+        "portion_grams": 420,
+        "cost_eur": 4.01,
+        "kcal": 812,
+        "allergens": [
+          "gluten"
+        ]
+      },
+      "veggie": {
+        "track": "veggie",
+        "name": "Mushroom and butter bean stroganoff with rice",
+        "description": "Portobello mushrooms and butter beans in a crème fraîche sauce, with rice.",
+        "ingredients": [
+          {
+            "product_id": 2985,
+            "product_name": "Portobello Mushrooms",
+            "ingredient_group": "mushrooms",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 150,
+            "cost_eur": 1.035,
+            "kcal": 52.4,
+            "allergens": []
+          },
+          {
+            "product_id": 430,
+            "product_name": "Butter Beans",
+            "ingredient_group": "legumes",
+            "dietary_class": "vegan",
+            "role": "protein",
+            "grams": 80,
+            "cost_eur": 0.32,
+            "kcal": 99.6,
+            "allergens": [
+              "dairy"
+            ]
+          },
+          {
+            "product_id": 552,
+            "product_name": "White Rice",
+            "ingredient_group": "rices",
+            "dietary_class": "vegan",
+            "role": "carb",
+            "grams": 80,
+            "cost_eur": 0.28,
+            "kcal": 285.2,
+            "allergens": []
+          },
+          {
+            "product_id": 41,
+            "product_name": "Onions",
+            "ingredient_group": "vegetables",
+            "dietary_class": "vegan",
+            "role": "vegetable",
+            "grams": 40,
+            "cost_eur": 0.044,
+            "kcal": 19.6,
+            "allergens": []
+          },
+          {
+            "product_id": 2152,
+            "product_name": "Creme Fraiche",
+            "ingredient_group": "creams and butters",
+            "dietary_class": "vegetarian",
+            "role": "sauce",
+            "grams": 50,
+            "cost_eur": 0.485,
+            "kcal": 159.2,
+            "allergens": [
+              "dairy"
+            ]
+          },
+          {
+            "product_id": 2820,
+            "product_name": "Vegetable Stock",
+            "ingredient_group": "sauces",
+            "dietary_class": "vegan",
+            "role": "sauce",
+            "grams": 100,
+            "cost_eur": 0.49,
+            "kcal": 14.4,
+            "allergens": []
+          }
+        ],
+        "portion_grams": 500,
+        "cost_eur": 2.65,
+        "kcal": 630,
+        "allergens": [
+          "dairy"
+        ]
+      }
+    }
+  ]
+}

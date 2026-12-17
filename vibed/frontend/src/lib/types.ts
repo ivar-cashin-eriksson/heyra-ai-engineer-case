@@ -1,4 +1,4 @@
-/** The week plan as `POST /api/plan` returns it (see fixtures/week_plan.json). */
+/** The week plan as `POST /api/plan` returns it (see fixtures/weeks/). */
 
 export type Track = 'meat' | 'veggie'
 export type Allergen = 'gluten' | 'nuts' | 'dairy'
@@ -37,6 +37,8 @@ export interface WeekPlan {
   week_of: string
   generated_at: string
   source: string
+  /** Optional remark about the week as a whole, shown above the table. */
+  note?: string | null
   days: Day[]
 }
 
