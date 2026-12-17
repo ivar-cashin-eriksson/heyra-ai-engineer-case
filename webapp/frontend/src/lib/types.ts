@@ -1,4 +1,7 @@
-/** The week plan as `POST /api/plan` returns it (see fixtures/weeks/). */
+/**
+ * The week plan as `POST /api/plan` returns it. The models are in engine/plan.py.
+ * Fields marked optional are missing from the old sample weeks in fixtures/weeks/.
+ */
 
 export type Track = 'meat' | 'veggie'
 export type Allergen = 'gluten' | 'nuts' | 'dairy'
@@ -14,17 +17,28 @@ export interface Ingredient {
   cost_eur: number
   kcal: number
   allergens: Allergen[]
+  /** What the recipe calls it; null for a side the planner added. */
+  recipe_ingredient?: string | null
+  match?: 'match' | 'substitute' | 'side'
 }
 
 export interface Dish {
+  recipe_id?: number
   track: Track
   name: string
   description: string
+  /** A path on the API, such as /images/53053.jpg. */
+  image?: string
+  category?: string
+  area?: string | null
+  source_url?: string
   ingredients: Ingredient[]
   portion_grams: number
   cost_eur: number
   kcal: number
   allergens: Allergen[]
+  /** Recipe ingredients the catalogue can't supply, such as wine. */
+  not_in_catalogue?: string[]
 }
 
 export interface Day {
@@ -44,11 +58,36 @@ export interface WeekPlan {
 
 export const ALLERGENS: Allergen[] = ['gluten', 'nuts', 'dairy']
 
+/** Where a photo path from the API is served from, through the dev server's proxy. */
+export const imageUrl = (path: string) => `/api${path}`
+
+/**
+ * Why a plan didn't come back. `planner`: the engine refused, with a message for
+ * the user. `server`: the API failed or isn't running.
+ */
+export class PlanFailure extends Error {
+  readonly kind: 'planner' | 'server'
+  constructor(kind: 'planner' | 'server', message: string) {
+    super(message)
+    this.kind = kind
+  }
+}
+
 export async function generatePlan(): Promise<WeekPlan> {
-  const res = await fetch('/api/plan', { method: 'POST' })
+  let res: Response
+  try {
+    res = await fetch('/api/plan', { method: 'POST' })
+  } catch {
+    throw new PlanFailure('server', "Couldn't reach the planner.")
+  }
+  if (res.status === 422) {
+    const body = await res.json().catch(() => null)
+    const detail = typeof body?.detail === 'string' ? body.detail : 'The planner could not fill the week.'
+    throw new PlanFailure('planner', detail)
+  }
   if (!res.ok) {
-    const detail = await res.text().catch(() => '')
-    throw new Error(`The planner answered ${res.status}${detail ? `: ${detail.slice(0, 200)}` : ''}`)
+    const text = await res.text().catch(() => '')
+    throw new PlanFailure('server', `The planner answered ${res.status}${text ? `: ${text.slice(0, 200)}` : ''}`)
   }
   return res.json()
 }

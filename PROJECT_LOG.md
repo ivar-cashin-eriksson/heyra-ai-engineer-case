@@ -122,3 +122,13 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - The JSON keeps the shape the web app already reads, and adds the recipe id, photo, cuisine, source link, the recipe's own name for each ingredient, whether the product is a match, a substitute or an added side, and ingredients the catalogue lacks (wine).
 - Stock is checked on each request. If a track can't be filled, the API answers 422 with a message saying which one and how many dishes are possible.
 - Veggie recipes without a protein are skipped for now (41 of 50 left).
+
+## 2026-12-17: Recipe photos in the web app
+
+- `main` now includes the `vibed/` to `webapp/` rename. The `investigation` branch is retired.
+- On `feat/recipe-images-ui` (branched from `feat/planner`, because the photos come from the planner's API), the page now shows the planner's real output:
+  - A photo for each dish, its category and cuisine, and a link to the original recipe.
+  - In the product list: which products stand in for a recipe ingredient ("Tomato Sauce · for tomato puree"), and which are sides the planner added.
+  - Recipe ingredients the catalogue can't supply.
+- Errors are clearer. When the planner can't fill a week (422), the page shows its message. If the API is down, the page says how to start it.
+

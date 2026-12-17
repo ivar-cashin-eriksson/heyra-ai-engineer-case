@@ -5,7 +5,9 @@ import {
   ChevronDown,
   Drumstick,
   Euro,
+  ExternalLink,
   Flame,
+  Info,
   Layers,
   Leaf,
   Loader2,
@@ -24,7 +26,16 @@ import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Toaster } from '@/components/ui/sonner'
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
-import { ALLERGENS, generatePlan, type Allergen, type Dish, type Track, type WeekPlan } from '@/lib/types'
+import {
+  ALLERGENS,
+  generatePlan,
+  imageUrl,
+  PlanFailure,
+  type Allergen,
+  type Dish,
+  type Track,
+  type WeekPlan,
+} from '@/lib/types'
 import { cn } from '@/lib/utils'
 
 const TRACKS: Record<Track, { label: string; icon: LucideIcon; tint: string }> = {
@@ -43,7 +54,7 @@ type State =
   | { kind: 'idle' }
   | { kind: 'loading'; previous?: WeekPlan }
   | { kind: 'ready'; plan: WeekPlan }
-  | { kind: 'error'; message: string }
+  | { kind: 'error'; message: string; failure: PlanFailure['kind'] }
 
 export function App() {
   const [state, setState] = useState<State>({ kind: 'idle' })
@@ -55,8 +66,9 @@ export function App() {
       setState({ kind: 'ready', plan })
       toast.success('Week planned', { description: '10 mains across both tracks.' })
     } catch (e) {
+      const failure = e instanceof PlanFailure ? e.kind : 'server'
       const message = e instanceof Error ? e.message : String(e)
-      setState({ kind: 'error', message })
+      setState({ kind: 'error', message, failure })
     }
   }
 
@@ -102,11 +114,11 @@ export function App() {
 
           {state.kind === 'idle' && <EmptyState onGenerate={generate} />}
           {state.kind === 'loading' && <PlanSkeleton />}
-          {state.kind === 'error' && <ErrorState message={state.message} onRetry={generate} />}
+          {state.kind === 'error' && <ErrorState message={state.message} failure={state.failure} onRetry={generate} />}
           {state.kind === 'ready' && (
             <>
               <PlanMeta plan={state.plan} />
-              <PlanTable key={state.plan.week_of} plan={state.plan} />
+              <PlanTable key={state.plan.generated_at} plan={state.plan} />
             </>
           )}
         </main>
@@ -135,16 +147,29 @@ function EmptyState({ onGenerate }: { onGenerate: () => void }) {
   )
 }
 
-function ErrorState({ message, onRetry }: { message: string; onRetry: () => void }) {
+function ErrorState({
+  message,
+  failure,
+  onRetry,
+}: {
+  message: string
+  failure: PlanFailure['kind']
+  onRetry: () => void
+}) {
   return (
     <div role="alert" className="flex items-start gap-3 rounded-xl border border-destructive/30 bg-destructive/5 p-5">
       <TriangleAlert className="mt-0.5 size-5 shrink-0 text-destructive" aria-hidden />
       <div className="flex-1">
-        <h2 className="font-medium">The week couldn't be planned</h2>
+        <h2 className="font-medium">
+          {failure === 'planner' ? "The planner couldn't fill the week" : "The week couldn't be planned"}
+        </h2>
         <p className="mt-1 text-sm text-muted-foreground">{message}</p>
-        <p className="mt-1 text-sm text-muted-foreground">
-          Is the API running? Start it with <code className="rounded bg-muted px-1">uv run uvicorn webapp.api:app --port 8010</code>.
-        </p>
+        {failure === 'server' && (
+          <p className="mt-1 text-sm text-muted-foreground">
+            Is the API running? Start it with{' '}
+            <code className="rounded bg-muted px-1">uv run uvicorn webapp.api:app --port 8010</code>.
+          </p>
+        )}
       </div>
       <Button variant="outline" onClick={onRetry}>
         <RotateCw aria-hidden />
@@ -165,6 +190,11 @@ function PlanMeta({ plan }: { plan: WeekPlan }) {
       {plan.source === 'fixture' && (
         <span className="rounded-full bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-800 ring-1 ring-amber-200">
           Sample week (fixture)
+        </span>
+      )}
+      {plan.source === 'random' && (
+        <span className="rounded-full bg-sky-50 px-2 py-0.5 text-xs font-medium text-sky-800 ring-1 ring-sky-200">
+          Random picks from the recipe library
         </span>
       )}
       {plan.note && (
@@ -289,10 +319,40 @@ function AllergenIcons({ allergens, small = false }: { allergens: Allergen[]; sm
 
 function DishCell({ dish }: { dish: Dish }) {
   const [open, setOpen] = useState(false)
+  const origin = [dish.category, dish.area].filter(Boolean).join(' · ')
+  const missing = dish.not_in_catalogue ?? []
   return (
     <div>
-      <div className="font-medium leading-snug">{dish.name}</div>
-      <p className="mt-0.5 text-muted-foreground">{dish.description}</p>
+      <div className="flex gap-3">
+        {dish.image && (
+          <img
+            src={imageUrl(dish.image)}
+            alt=""
+            loading="lazy"
+            className="size-20 shrink-0 rounded-lg bg-muted object-cover ring-1 ring-foreground/10"
+          />
+        )}
+        <div className="min-w-0 flex-1">
+          <div className="font-medium leading-snug">{dish.name}</div>
+          {(origin || dish.source_url) && (
+            <div className="mt-0.5 flex flex-wrap items-center gap-x-2 text-xs text-muted-foreground">
+              {origin && <span>{origin}</span>}
+              {dish.source_url && (
+                <a
+                  href={dish.source_url}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-0.5 rounded underline-offset-2 outline-none hover:text-foreground hover:underline focus-visible:ring-3 focus-visible:ring-ring/50"
+                >
+                  Recipe
+                  <ExternalLink className="size-3" aria-hidden />
+                </a>
+              )}
+            </div>
+          )}
+          <p className="mt-1 text-muted-foreground">{dish.description}</p>
+        </div>
+      </div>
       <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5">
         <Stat icon={Flame} hint="Energy per portion">
           {dish.kcal} kcal
@@ -312,19 +372,37 @@ function DishCell({ dish }: { dish: Dish }) {
         </button>
       </div>
       {open && (
-        <ul className="mt-2.5 divide-y rounded-lg bg-muted/50 text-xs">
-          {dish.ingredients.map((i) => (
-            <li key={i.product_id} className="flex items-center gap-2 px-3 py-1.5">
-              <span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{i.grams} g</span>
-              <span className="flex-1">{i.product_name}</span>
-              <span className="flex w-16 justify-end">
-                <AllergenIcons allergens={i.allergens} small />
-              </span>
-              <span className="text-muted-foreground">{i.role}</span>
-              <span className="w-14 text-right font-mono text-[11px] text-muted-foreground">#{i.product_id}</span>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-2.5 rounded-lg bg-muted/50 text-xs">
+          <ul className="divide-y">
+            {dish.ingredients.map((i, n) => (
+              <li key={`${i.product_id}-${n}`} className="flex items-center gap-2 px-3 py-1.5">
+                <span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{Math.round(i.grams)} g</span>
+                <span className="min-w-0 flex-1">
+                  {i.product_name}
+                  {i.match === 'substitute' && i.recipe_ingredient && (
+                    <span className="text-muted-foreground"> · for {i.recipe_ingredient.toLowerCase()}</span>
+                  )}
+                  {i.match === 'side' && (
+                    <span className="ml-1.5 rounded bg-sky-50 px-1 py-px text-[10px] text-sky-700 ring-1 ring-sky-200">
+                      added side
+                    </span>
+                  )}
+                </span>
+                <span className="flex w-16 justify-end">
+                  <AllergenIcons allergens={i.allergens} small />
+                </span>
+                <span className="text-muted-foreground">{i.role}</span>
+                <span className="w-14 text-right font-mono text-[11px] text-muted-foreground">#{i.product_id}</span>
+              </li>
+            ))}
+          </ul>
+          {missing.length > 0 && (
+            <p className="flex items-start gap-1.5 border-t px-3 py-1.5 text-muted-foreground">
+              <Info className="mt-px size-3.5 shrink-0" aria-hidden />
+              Not in the catalogue, left out: {missing.join(', ').toLowerCase()}
+            </p>
+          )}
+        </div>
       )}
     </div>
   )

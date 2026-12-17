@@ -13,7 +13,6 @@
 - [ ] **Consider keeping each day's meat and veggie dish similar, so the chefs don't have loads of extra work.** Two unrelated dishes a day means two sets of prep. If both tracks share the carb, vegetables and sauce and only swap the protein, it's one base plus two proteins. Options: a hard rule, or a soft preference (score how many components the pair shares). The third sample week (`fixtures/weeks/2027-01-04.json`) shows what it looks like. Trade-off: less variety for veggie eaters, and it couples the tracks, so "swap this dish" may have to swap both.
 - [ ] **Look over the ingredient map.** Claude wrote `data/recipes/ingredient_map.csv`. Start with the 35 rows marked `substitute` (tomato puree is Tomato Sauce, all vinegars are Rice Vinegar).
 - [ ] **Decide what to do with veggie recipes without a protein.** 9 of the 50 have none (ratatouille, squash linguine). They're marked in `missing_roles`. For now the planner skips them (`usable` in `engine/plan.py`), which leaves 41. Confirm or change.
-- [ ] **Show recipe photos in the web app.** Each dish from `POST /plan` has an `image` path such as `/images/53053.jpg`, served by the API (so `/api/images/53053.jpg` from the page).
 
 ## Later
 
