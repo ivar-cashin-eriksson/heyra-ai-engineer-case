@@ -2,7 +2,7 @@
 
 ## Open
 
-- [ ] **Try the second try for real.** Built and tested with a stand-in only. Request to use: Muslim-friendly week with fish on Friday, which Claude missed twice although at least 6 dishes fit. Ask Ivar before the run.
+- [ ] **The wish check can be wrong too.** It called "fish on Friday" met for a Thai Green Curry with chicken, whose only fish is fish sauce. So the second try never started, and that step still hasn't run against real Claude. First thing to try: tell the check that a sauce or stock doesn't make it a fish dish.
 - [ ] **Let code work out what's possible.** Claude would mark which recipes fit each wish, and code would combine that per day. Then an impossible wish is proven, not guessed, and a possible one can't be missed. For the "what I'd improve" slide.
 - [ ] **Add the catalogue audit to the repo.** Put the data-audit scripts (currently only in a temporary folder) into `scripts/audit_catalogue.py`, with a short findings note. Waiting until we've decided how it fits the project.
 - [ ] **Ask Heyra about the missing "caveats" section.** The schema says cost is "synthesized, see caveats", but the brief has no caveats section.

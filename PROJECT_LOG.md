@@ -187,3 +187,10 @@ Ivar asked for "a completely muslim friendly plan with fish on friday and pork o
 - If wishes contradict each other and the canteen plans anyway, religion, allergies and diet come first.
 - One click is 4 calls when all wishes are met, usually 6 or 7 when one is broken, and never more than 11.
 - Not tried against the real API yet.
+
+## 2026-12-17: Last real run, and the merge to main
+
+- Request: "I want a completely muslim friendly plan with fish on friday", on Haiku 5.5. 14 seconds, about $0.004, no errors, no pork or alcohol products in the week.
+- **The check was wrong this time.** Friday's meat dish was Thai Green Curry, a chicken dish whose only fish is fish sauce, and the check called "fish on Friday" met. Because nothing was flagged, the second try didn't start.
+- Across the real runs, the check caught bacon in a Beef Bourguignon and two missing fish dishes, and missed this one. Good enough to warn, not good enough to trust.
+- `feat/wishes-ui` is merged into `main`.
