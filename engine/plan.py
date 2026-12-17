@@ -68,11 +68,25 @@ class Day(BaseModel):
     veggie: Dish
 
 
+class WishProblem(BaseModel):
+    day: Literal["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Whole week"]
+    track: Literal["meat", "veggie", "both"]
+    explanation: str
+
+
+class WishCheck(BaseModel):
+    """One of the canteen's wishes and what breaks it. No problems means it is met."""
+
+    wish: str
+    problems: list[WishProblem]
+
+
 class WeekPlan(BaseModel):
     week_of: date
     generated_at: datetime
     source: str
     note: str | None = None
+    wish_checks: list[WishCheck] | None = None  # None when nothing was checked
     days: list[Day] = Field(min_length=5, max_length=5)
 
 

@@ -160,3 +160,12 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - Ivar ran it from the page and it worked. Claude Code then made one run with Haiku 5.5: 3 seconds, 5,767 tokens in and 158 out, under $0.001. The ids were valid on the first try.
 - Wishes: "No pork all week, and fish on Friday." **Both were broken, and Claude's reason said both were met.** The salmon was on Monday, and Thursday's Beef Bourguignon contains bacon, which the prompt doesn't list because it only shows a dish's main products.
 - Takeaway: code guarantees the structure, but nothing checks the wishes yet, and the model's own explanation can't be trusted as a check.
+
+## 2026-12-17: One call per track, a separate wish check, and the chef's summary
+
+- **Picking** (`engine/llm_pick.py`) is now one call per track, run side by side. Each sees only its own track's recipes, with the description and every ingredient, and answers with an id for each weekday by name.
+- **Checking** (`engine/llm_review.py`) is a separate last call. It splits the request into wishes and lists the dishes that break each one. The page shows the list and flags the dishes. It never changes the week, and it's skipped when there are no wishes. If it fails, the week is still returned and marked as not checked.
+- **Summary** (`engine/summary.py`): "Download summary" saves a printable page with cost, allergens and calories per track, the wish check, and the products for each dish.
+- One click is now 3 calls, at most 5.
+- **Real run with Haiku 5.5**, same wishes as before ("No pork all week, and fish on Friday."): 8 seconds, about $0.003. The salmon was on Friday this time. The picker still chose Beef Bourguignon, although bacon was in the ingredients it saw. The check caught it and flagged that dish.
+- Takeaway: a separate check found what the picker missed, in this one run. That's a single example, not a measured hit rate.

@@ -47,12 +47,26 @@ export interface Day {
   veggie: Dish
 }
 
+export interface WishProblem {
+  day: string
+  track: Track | 'both'
+  explanation: string
+}
+
+/** One of the canteen's wishes. No problems means Claude found it met. */
+export interface WishCheck {
+  wish: string
+  problems: WishProblem[]
+}
+
 export interface WeekPlan {
   week_of: string
   generated_at: string
   source: string
   /** Optional remark about the week as a whole, shown above the table. */
   note?: string | null
+  /** Missing when nothing was checked: random weeks, or no wishes. */
+  wish_checks?: WishCheck[] | null
   days: Day[]
 }
 
@@ -97,4 +111,20 @@ export async function generatePlan(useLlm: boolean, wishes: string): Promise<Wee
     throw new PlanFailure('server', `The planner answered ${res.status}${text ? `: ${text.slice(0, 200)}` : ''}`)
   }
   return res.json()
+}
+
+/** Saves the week as a printable page for the chef. */
+export async function downloadSummary(plan: WeekPlan): Promise<void> {
+  const res = await fetch('/api/summary', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(plan),
+  })
+  if (!res.ok) throw new Error(`The planner answered ${res.status}`)
+  const url = URL.createObjectURL(await res.blob())
+  const link = document.createElement('a')
+  link.href = url
+  link.download = `lunch-menu-${plan.week_of}.html`
+  link.click()
+  URL.revokeObjectURL(url)
 }

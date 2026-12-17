@@ -2,8 +2,7 @@
 
 ## Open
 
-- [ ] **Weekly summary to hand to the chef.** Required by the brief. The page shows the numbers in its "Week" row, but there's nothing to download or print.
-- [ ] **Claude gets wishes wrong and says it got them right.** Asked for no pork and fish on Friday, it put the salmon on Monday and picked a dish with bacon (see `PROJECT_LOG.md`). Ideas: have it answer per weekday instead of in a list, and show it every meat product in a dish, not just the main ones.
+- [ ] **Decide what happens when the check finds a broken wish.** For now it's only flagged. The check's findings could go back to the picker for one more try, at the price of one or two more calls.
 - [ ] **Add the catalogue audit to the repo.** Put the data-audit scripts (currently only in a temporary folder) into `scripts/audit_catalogue.py`, with a short findings note. Waiting until we've decided how it fits the project.
 - [ ] **Ask Heyra about the missing "caveats" section.** The schema says cost is "synthesized, see caveats", but the brief has no caveats section.
 - [ ] **Look over `data/allergen_corrections.csv`.** Claude wrote it from general food knowledge: 192 added flags on 176 products. Start with the reasons that say "usually". Not covered: sausages, which often contain wheat, and wrong *extra* flags (Corn Tortillas and rice noodles as gluten, Butternut Squash and Butter Beans as dairy).

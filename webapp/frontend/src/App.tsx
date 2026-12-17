@@ -3,6 +3,8 @@ import {
   CalendarDays,
   ChefHat,
   ChevronDown,
+  CircleCheck,
+  Download,
   Drumstick,
   Euro,
   ExternalLink,
@@ -31,6 +33,7 @@ import { Textarea } from '@/components/ui/textarea'
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
 import {
   ALLERGENS,
+  downloadSummary,
   generatePlan,
   imageUrl,
   MAX_WISHES,
@@ -39,6 +42,7 @@ import {
   type Dish,
   type Track,
   type WeekPlan,
+  type WishCheck,
 } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
@@ -127,6 +131,7 @@ export function App() {
           {state.kind === 'ready' && (
             <>
               <PlanMeta plan={state.plan} />
+              {state.plan.wish_checks && <WishChecks checks={state.plan.wish_checks} />}
               <PlanTable key={state.plan.generated_at} plan={state.plan} />
             </>
           )}
@@ -263,6 +268,7 @@ function PlanMeta({ plan }: { plan: WeekPlan }) {
           Picked by Claude from the recipe library
         </span>
       )}
+      <DownloadButton plan={plan} />
       {plan.note && (
         <span className="flex basis-full items-center gap-1.5 text-foreground">
           <Layers className="size-4 text-primary" aria-hidden />
@@ -270,6 +276,62 @@ function PlanMeta({ plan }: { plan: WeekPlan }) {
         </span>
       )}
     </div>
+  )
+}
+
+function DownloadButton({ plan }: { plan: WeekPlan }) {
+  async function download() {
+    try {
+      await downloadSummary(plan)
+    } catch (e) {
+      toast.error("The summary couldn't be downloaded", { description: e instanceof Error ? e.message : undefined })
+    }
+  }
+  return (
+    <Button variant="outline" className="ml-auto" onClick={download}>
+      <Download aria-hidden />
+      Download summary
+    </Button>
+  )
+}
+
+function WishChecks({ checks }: { checks: WishCheck[] }) {
+  return (
+    <section aria-label="Wishes" className="mb-4 rounded-xl border bg-card p-4 text-sm">
+      <h2 className="font-medium">
+        Your wishes <span className="font-normal text-muted-foreground">· checked by Claude, so it can miss things</span>
+      </h2>
+      <ul className="mt-2 space-y-1.5">
+        {checks.map((check, n) => {
+          const met = check.problems.length === 0
+          const Icon = met ? CircleCheck : TriangleAlert
+          return (
+            <li key={n} className="flex items-start gap-2">
+              <Icon className={cn('mt-0.5 size-4 shrink-0', met ? 'text-emerald-600' : 'text-amber-600')} aria-hidden />
+              <div>
+                {check.wish}
+                <span className={met ? 'text-muted-foreground' : 'text-amber-800'}> · {met ? 'met' : 'not met'}</span>
+                {check.problems.map((p, i) => (
+                  <p key={i} className="text-muted-foreground">
+                    {p.day}
+                    {p.track !== 'both' && `, ${p.track}`}: {p.explanation}
+                  </p>
+                ))}
+              </div>
+            </li>
+          )
+        })}
+      </ul>
+    </section>
+  )
+}
+
+/** What the check found wrong with one dish. Week-wide problems only show in the list above the table. */
+function dishProblems(plan: WeekPlan, day: string, track: Track) {
+  return (plan.wish_checks ?? []).flatMap((check) =>
+    check.problems
+      .filter((p) => p.day === day && (p.track === track || p.track === 'both'))
+      .map((p) => ({ wish: check.wish, explanation: p.explanation })),
   )
 }
 
@@ -309,10 +371,10 @@ function PlanTable({ plan }: { plan: WeekPlan }) {
                 {d.day}
               </th>
               <td className="px-5 py-4">
-                <DishCell dish={d.meat} />
+                <DishCell dish={d.meat} problems={dishProblems(plan, d.day, 'meat')} />
               </td>
               <td className="border-l px-5 py-4">
-                <DishCell dish={d.veggie} />
+                <DishCell dish={d.veggie} problems={dishProblems(plan, d.day, 'veggie')} />
               </td>
             </tr>
           ))}
@@ -386,7 +448,7 @@ function AllergenIcons({ allergens, small = false }: { allergens: Allergen[]; sm
 /** Whole grams for normal amounts; one decimal for pinches, so 0.1 g doesn't show as 0 g. */
 const formatGrams = (g: number) => (g >= 10 ? String(Math.round(g)) : String(Math.round(g * 10) / 10))
 
-function DishCell({ dish }: { dish: Dish }) {
+function DishCell({ dish, problems }: { dish: Dish; problems: { wish: string; explanation: string }[] }) {
   const [open, setOpen] = useState(false)
   const origin = [dish.category, dish.area].filter(Boolean).join(' · ')
   const missing = dish.not_in_catalogue ?? []
@@ -422,6 +484,17 @@ function DishCell({ dish }: { dish: Dish }) {
           <p className="mt-1 text-muted-foreground">{dish.description}</p>
         </div>
       </div>
+      {problems.map((p, n) => (
+        <p
+          key={n}
+          className="mt-2.5 flex items-start gap-1.5 rounded-lg bg-amber-50 px-2.5 py-1.5 text-xs text-amber-900 ring-1 ring-amber-200"
+        >
+          <TriangleAlert className="mt-px size-3.5 shrink-0" aria-hidden />
+          <span>
+            <span className="font-medium">Doesn't fit "{p.wish}".</span> {p.explanation}
+          </span>
+        </p>
+      ))}
       <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5">
         <Stat icon={Flame} hint="Energy per portion">
           {dish.kcal} kcal
