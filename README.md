@@ -1,10 +1,27 @@
 # Heyra AI Engineer Case: Canteen Menu Planning Engine
 
-Proof of concept that plans a week of canteen mains (Mon–Fri, meat + vegetarian track) grounded in a product catalogue.
-
-- `case/` – the case brief (`CASE.md`, `CASE.pdf`)
-- `data/` – product catalogue (`products.duckdb`, `products.csv`)
-
 ## Setup
 
-_TBD_
+Needs [uv](https://docs.astral.sh/uv/) and Node.js 20+.
+
+```bash
+uv sync                                   # Python dependencies
+cd vibed/frontend && npm install && cd -  # web app dependencies
+```
+
+## Run the web app
+
+In two terminals, from the repo root:
+
+```bash
+uv run uvicorn vibed.api:app --port 8010
+cd vibed/frontend && npm run dev          # http://localhost:5180
+```
+
+To rebuild the sample week: `uv run python vibed/make_fixture.py`.
+
+## Layout
+
+- `case/`: the case brief. `data/`: the product catalogue.
+- `vibed/`: AI-generated demo code (web app, API, fixture builder). See `vibed/README.md`.
+- `fixtures/week_plan.json`: a sample week, built from real catalogue products.

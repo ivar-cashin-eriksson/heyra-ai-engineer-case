@@ -54,3 +54,18 @@ The brief says the meat track "uses `dietary_class = 'meat'`" and the veggie tra
 - Meat track: at least one product must be `meat`. Every other product may be any class.
 
 **Open question:** should the meat dish's *protein* have to be `meat`? Otherwise a meat-sauced vegetable dish (fish sauce, Worcestershire) would pass. Added to `TODO.md`.
+
+## 2026-12-17: Vibed web app with a sample week
+
+Interview confirmed by email: Fri 18 Dec, 10:00, at Heyra's office, 60 minutes. Hendrik said there's no need to put in the full 4 hours.
+
+**Decision:** keep a visible line between what I build myself and what's AI-generated. Everything AI-generated goes in `vibed/`, explained in `vibed/README.md`.
+
+Built in `vibed/`, using the same stack as my unapply project (React, Vite, Tailwind, shadcn/ui, lucide icons; FastAPI with uv):
+
+- `make_fixture.py` builds `fixtures/week_plan.json` from 10 hand-picked dishes. Every product is looked up by exact name in the catalogue, and the script checks the track rule (meat dish has a `meat` product, veggie dish has none).
+- `api.py`: `POST /plan` returns the fixture after a short pause.
+- `frontend/`: one page with a "Generate meals" button, then the week as a table (days × tracks). It shows kcal, cost and allergen icons per dish, the products behind each dish, and weekly totals per track.
+- Runs on ports 8010 (API) and 5180 (web) so it doesn't clash with unapply.
+
+More flag errors turned up while building the fixture: Tikka Masala Sauce and Hollandaise Sauce have no dairy flag, and Teriyaki Sauce has no gluten flag. The page shows the catalogue's flags as they are.

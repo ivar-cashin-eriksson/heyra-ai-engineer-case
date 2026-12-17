@@ -1,0 +1,13 @@
+[project]
+name = "heyra-canteen-planner"
+version = "0.1.0"
+description = "Proof of concept: plan a week of canteen mains from a product catalogue."
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.1",
+    "fastapi>=0.115",
+    "uvicorn>=0.30",
+]
+
+[tool.uv]
+package = false

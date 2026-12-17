@@ -1,0 +1,368 @@
+import { useState } from 'react'
+import {
+  CalendarDays,
+  ChefHat,
+  ChevronDown,
+  Drumstick,
+  Euro,
+  Flame,
+  Leaf,
+  Loader2,
+  Milk,
+  Nut,
+  RotateCw,
+  ShieldCheck,
+  Sparkles,
+  TriangleAlert,
+  Wheat,
+  type LucideIcon,
+} from 'lucide-react'
+import { toast } from 'sonner'
+
+import { Button } from '@/components/ui/button'
+import { Skeleton } from '@/components/ui/skeleton'
+import { Toaster } from '@/components/ui/sonner'
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
+import { ALLERGENS, generatePlan, type Allergen, type Dish, type Track, type WeekPlan } from '@/lib/types'
+import { cn } from '@/lib/utils'
+
+const TRACKS: Record<Track, { label: string; icon: LucideIcon; tint: string }> = {
+  meat: { label: 'Meat track', icon: Drumstick, tint: 'bg-rose-50 text-rose-700 ring-rose-200' },
+  veggie: { label: 'Vegetarian track', icon: Leaf, tint: 'bg-emerald-50 text-emerald-700 ring-emerald-200' },
+}
+
+const ALLERGEN_ICONS: Record<Allergen, { icon: LucideIcon; label: string }> = {
+  gluten: { icon: Wheat, label: 'Gluten' },
+  nuts: { icon: Nut, label: 'Nuts' },
+  dairy: { icon: Milk, label: 'Dairy' },
+}
+
+
+type State =
+  | { kind: 'idle' }
+  | { kind: 'loading'; previous?: WeekPlan }
+  | { kind: 'ready'; plan: WeekPlan }
+  | { kind: 'error'; message: string }
+
+export function App() {
+  const [state, setState] = useState<State>({ kind: 'idle' })
+
+  async function generate() {
+    setState((s) => ({ kind: 'loading', previous: s.kind === 'ready' ? s.plan : undefined }))
+    try {
+      const plan = await generatePlan()
+      setState({ kind: 'ready', plan })
+      toast.success('Week planned', { description: '10 mains across both tracks.' })
+    } catch (e) {
+      const message = e instanceof Error ? e.message : String(e)
+      setState({ kind: 'error', message })
+    }
+  }
+
+  const loading = state.kind === 'loading'
+
+  return (
+    <TooltipProvider>
+      <div className="min-h-svh">
+        <header className="sticky top-0 z-40 border-b bg-background/80 backdrop-blur">
+          <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-6">
+            <div className="flex items-center gap-2 font-semibold tracking-tight">
+              <span
+                aria-hidden
+                className="flex size-7 items-center justify-center rounded-lg bg-primary text-primary-foreground"
+              >
+                <ChefHat className="size-4" />
+              </span>
+              Canteen planner
+              <span className="font-normal text-muted-foreground">weekly mains</span>
+            </div>
+          </div>
+        </header>
+
+        <main className="mx-auto max-w-6xl px-6 py-10">
+          <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <h1 className="text-2xl font-semibold tracking-tight">This week's mains</h1>
+              <p className="mt-1 text-muted-foreground">
+                Five days, two tracks. Every dish is built from products in the catalogue.
+              </p>
+            </div>
+            <Button size="lg" onClick={generate} disabled={loading}>
+              {loading ? (
+                <Loader2 className="animate-spin" aria-hidden />
+              ) : state.kind === 'ready' ? (
+                <RotateCw aria-hidden />
+              ) : (
+                <Sparkles aria-hidden />
+              )}
+              {loading ? 'Planning…' : state.kind === 'ready' ? 'Generate again' : 'Generate meals'}
+            </Button>
+          </div>
+
+          {state.kind === 'idle' && <EmptyState onGenerate={generate} />}
+          {state.kind === 'loading' && <PlanSkeleton />}
+          {state.kind === 'error' && <ErrorState message={state.message} onRetry={generate} />}
+          {state.kind === 'ready' && (
+            <>
+              <PlanMeta plan={state.plan} />
+              <PlanTable plan={state.plan} />
+            </>
+          )}
+        </main>
+        <Toaster position="bottom-right" richColors closeButton />
+      </div>
+    </TooltipProvider>
+  )
+}
+
+function EmptyState({ onGenerate }: { onGenerate: () => void }) {
+  return (
+    <div className="flex flex-col items-center rounded-xl border border-dashed bg-card px-6 py-16 text-center">
+      <span className="flex size-12 items-center justify-center rounded-full bg-accent text-accent-foreground">
+        <CalendarDays className="size-6" aria-hidden />
+      </span>
+      <h2 className="mt-4 font-medium">No week planned yet</h2>
+      <p className="mt-1 max-w-sm text-sm text-muted-foreground">
+        Generate a week to get a meat and a vegetarian main for each weekday, with cost, calories
+        and allergens per portion.
+      </p>
+      <Button className="mt-6" variant="outline" onClick={onGenerate}>
+        <Sparkles aria-hidden />
+        Generate meals
+      </Button>
+    </div>
+  )
+}
+
+function ErrorState({ message, onRetry }: { message: string; onRetry: () => void }) {
+  return (
+    <div role="alert" className="flex items-start gap-3 rounded-xl border border-destructive/30 bg-destructive/5 p-5">
+      <TriangleAlert className="mt-0.5 size-5 shrink-0 text-destructive" aria-hidden />
+      <div className="flex-1">
+        <h2 className="font-medium">The week couldn't be planned</h2>
+        <p className="mt-1 text-sm text-muted-foreground">{message}</p>
+        <p className="mt-1 text-sm text-muted-foreground">
+          Is the API running? Start it with <code className="rounded bg-muted px-1">uv run uvicorn vibed.api:app --port 8010</code>.
+        </p>
+      </div>
+      <Button variant="outline" onClick={onRetry}>
+        <RotateCw aria-hidden />
+        Try again
+      </Button>
+    </div>
+  )
+}
+
+function PlanMeta({ plan }: { plan: WeekPlan }) {
+  const weekOf = new Date(plan.week_of).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
+  return (
+    <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-muted-foreground">
+      <span className="flex items-center gap-1.5">
+        <CalendarDays className="size-4" aria-hidden />
+        Week of {weekOf}
+      </span>
+      {plan.source === 'fixture' && (
+        <span className="rounded-full bg-amber-50 px-2 py-0.5 text-xs font-medium text-amber-800 ring-1 ring-amber-200">
+          Sample week (fixture)
+        </span>
+      )}
+    </div>
+  )
+}
+
+function TrackHeading({ track }: { track: Track }) {
+  const { label, icon: Icon, tint } = TRACKS[track]
+  return (
+    <span className="flex items-center gap-2">
+      <span className={cn('flex size-6 items-center justify-center rounded-md ring-1', tint)}>
+        <Icon className="size-3.5" aria-hidden />
+      </span>
+      {label}
+    </span>
+  )
+}
+
+function PlanTable({ plan }: { plan: WeekPlan }) {
+  return (
+    <div className="overflow-x-auto rounded-xl bg-card ring-1 ring-foreground/10">
+      <table className="w-full min-w-[760px] border-collapse text-sm">
+        <thead>
+          <tr className="border-b bg-muted/40 text-left">
+            <th scope="col" className="w-32 px-5 py-3 font-medium text-muted-foreground">
+              Day
+            </th>
+            <th scope="col" className="px-5 py-3 font-medium">
+              <TrackHeading track="meat" />
+            </th>
+            <th scope="col" className="px-5 py-3 font-medium">
+              <TrackHeading track="veggie" />
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          {plan.days.map((d) => (
+            <tr key={d.day} className="border-b align-top last:border-b-0">
+              <th scope="row" className="px-5 py-4 text-left font-medium">
+                {d.day}
+              </th>
+              <td className="px-5 py-4">
+                <DishCell dish={d.meat} />
+              </td>
+              <td className="border-l px-5 py-4">
+                <DishCell dish={d.veggie} />
+              </td>
+            </tr>
+          ))}
+        </tbody>
+        <tfoot>
+          <tr className="border-t bg-muted/40 align-top">
+            <th scope="row" className="px-5 py-4 text-left font-medium">
+              Week
+            </th>
+            <td className="px-5 py-4">
+              <TrackTotals dishes={plan.days.map((d) => d.meat)} />
+            </td>
+            <td className="border-l px-5 py-4">
+              <TrackTotals dishes={plan.days.map((d) => d.veggie)} />
+            </td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  )
+}
+
+function Stat({ icon: Icon, children, hint }: { icon: LucideIcon; children: React.ReactNode; hint: string }) {
+  return (
+    <Tooltip>
+      <TooltipTrigger asChild>
+        <span className="flex items-center gap-1 tabular-nums text-muted-foreground">
+          <Icon className="size-3.5" aria-hidden />
+          {children}
+        </span>
+      </TooltipTrigger>
+      <TooltipContent>{hint}</TooltipContent>
+    </Tooltip>
+  )
+}
+
+function AllergenIcons({ allergens }: { allergens: Allergen[] }) {
+  if (allergens.length === 0) {
+    return (
+      <Stat icon={ShieldCheck} hint="No gluten, nuts or dairy flagged in the catalogue">
+        None flagged
+      </Stat>
+    )
+  }
+  return (
+    <span className="flex items-center gap-1">
+      {allergens.map((a) => {
+        const { icon: Icon, label } = ALLERGEN_ICONS[a]
+        return (
+          <Tooltip key={a}>
+            <TooltipTrigger asChild>
+              <span
+                className="flex size-6 items-center justify-center rounded-md bg-amber-50 text-amber-700 ring-1 ring-amber-200"
+                aria-label={`Contains ${label.toLowerCase()}`}
+              >
+                <Icon className="size-3.5" aria-hidden />
+              </span>
+            </TooltipTrigger>
+            <TooltipContent>Contains {label.toLowerCase()}</TooltipContent>
+          </Tooltip>
+        )
+      })}
+    </span>
+  )
+}
+
+function DishCell({ dish }: { dish: Dish }) {
+  const [open, setOpen] = useState(false)
+  return (
+    <div>
+      <div className="font-medium leading-snug">{dish.name}</div>
+      <p className="mt-0.5 text-muted-foreground">{dish.description}</p>
+      <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1.5">
+        <Stat icon={Flame} hint="Energy per portion">
+          {dish.kcal} kcal
+        </Stat>
+        <Stat icon={Euro} hint="Ingredient cost per portion">
+          {dish.cost_eur.toFixed(2)}
+        </Stat>
+        <AllergenIcons allergens={dish.allergens} />
+        <button
+          type="button"
+          onClick={() => setOpen((o) => !o)}
+          aria-expanded={open}
+          className="ml-auto flex items-center gap-1 rounded-md px-1.5 py-0.5 text-xs text-muted-foreground outline-none hover:bg-muted hover:text-foreground focus-visible:ring-3 focus-visible:ring-ring/50"
+        >
+          {dish.ingredients.length} products
+          <ChevronDown className={cn('size-3.5 transition-transform', open && 'rotate-180')} aria-hidden />
+        </button>
+      </div>
+      {open && (
+        <ul className="mt-2.5 divide-y rounded-lg bg-muted/50 text-xs">
+          {dish.ingredients.map((i) => (
+            <li key={i.product_id} className="flex items-center gap-2 px-3 py-1.5">
+              <span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{i.grams} g</span>
+              <span className="flex-1">{i.product_name}</span>
+              <span className="text-muted-foreground">{i.role}</span>
+              <span className="w-14 text-right font-mono text-[11px] text-muted-foreground">#{i.product_id}</span>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}
+
+function TrackTotals({ dishes }: { dishes: Dish[] }) {
+  const cost = dishes.reduce((s, d) => s + d.cost_eur, 0)
+  const kcal = dishes.map((d) => d.kcal)
+  const avg = Math.round(kcal.reduce((s, k) => s + k, 0) / kcal.length)
+  const counts = ALLERGENS.map((a) => [a, dishes.filter((d) => d.allergens.includes(a)).length] as const).filter(
+    ([, n]) => n > 0,
+  )
+  return (
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5">
+      <Stat icon={Euro} hint="Ingredient cost for one portion of each day's dish">
+        {cost.toFixed(2)} total
+      </Stat>
+      <Stat icon={Flame} hint={`Range ${Math.min(...kcal)}–${Math.max(...kcal)} kcal`}>
+        {avg} kcal avg
+      </Stat>
+      {counts.map(([a, n]) => {
+        const { icon: Icon, label } = ALLERGEN_ICONS[a]
+        return (
+          <Stat key={a} icon={Icon} hint={`${label} in ${n} of ${dishes.length} dishes`}>
+            {n}/{dishes.length}
+          </Stat>
+        )
+      })}
+    </div>
+  )
+}
+
+function PlanSkeleton() {
+  return (
+    <div className="rounded-xl bg-card ring-1 ring-foreground/10" aria-busy="true" aria-label="Planning the week">
+      <div className="flex gap-6 border-b px-5 py-3">
+        <Skeleton className="h-5 w-16" />
+        <Skeleton className="h-5 w-32" />
+        <Skeleton className="h-5 w-36" />
+      </div>
+      {Array.from({ length: 5 }, (_, i) => (
+        <div key={i} className="grid grid-cols-[8rem_1fr_1fr] gap-6 border-b px-5 py-5 last:border-b-0">
+          <Skeleton className="h-4 w-20" />
+          {[0, 1].map((j) => (
+            <div key={j} className="space-y-2">
+              <Skeleton className="h-4 w-3/4" />
+              <Skeleton className="h-3 w-full" />
+              <Skeleton className="h-3 w-1/2" />
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+  )
+}

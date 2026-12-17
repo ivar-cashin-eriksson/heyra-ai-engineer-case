@@ -9,7 +9,10 @@
 - [ ] **Decide how to treat fish and seafood.** They're classed `meat`, so they can only go on the meat track. Probably fine, but say so in the presentation.
 - [ ] **Decide on missing allergens.** There's no egg, soy, fish or shellfish column. Either derive them or state it as a limitation in the summary.
 
+- [ ] **Send Heyra repo access and the deck.** The brief asks for both by end of day before the interview (Thu 17 Dec). The interview is Fri 18 Dec, 10:00, at Heyra's office, with Hendrik and Jonas.
+- [ ] **Agree the week-plan JSON shape.** The web app reads the shape in `fixtures/week_plan.json` (it was vibed). Change it now if the engine should return something else.
+
 ## Later
 
-- [ ] Replace the placeholder "Setup" section in `README.md` once there is code.
+- [ ] Wire `POST /plan` in `vibed/api.py` to the real engine instead of the fixture.
 - [ ] Give Heyra repo access (the repo is private) by end of day before the interview.
