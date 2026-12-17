@@ -130,3 +130,13 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - **Off by default** (`LLM_ENABLED=false`) because credits are limited. The week is then picked at random. One click makes at most two calls, each with at most 4,000 tokens of output. Tests use a stand-in client.
 - Not tried against the real API yet.
 - Decided: veggie recipes without a protein are left out for good (41 of 50 left).
+
+## 2026-12-17: Recipe photos in the web app
+
+- `main` now includes the `vibed/` to `webapp/` rename. The `investigation` branch is retired.
+- On `feat/recipe-images-ui` (branched from `feat/planner`, because the photos come from the planner's API), the page now shows the planner's real output:
+  - A photo for each dish, its category and cuisine, and a link to the original recipe.
+  - In the product list: which products stand in for a recipe ingredient ("Tomato Sauce · for tomato puree"), and which are sides the planner added.
+  - Recipe ingredients the catalogue can't supply.
+- Errors are clearer. When the planner can't fill a week (422), the page shows its message. If the API is down, the page says how to start it.
+
