@@ -76,3 +76,28 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - There are now three sample weeks in `fixtures/weeks/` (one file per week), and "Generate" cycles through them.
 - The third week tries out an idea: each day's meat and veggie dish share the carb, vegetables and sauce, and only the protein differs (chicken curry and chickpea curry, for example). Less extra work for the chefs. Added to `TODO.md` as something to consider for the engine.
 - Another flag error: Corn Tortillas are flagged gluten (corn has none).
+
+## 2026-12-17: Local recipe library (TheMealDB) mapped to the catalogue
+
+**Decision:** the LLM picks the week from a local library of real recipes. It never invents a dish, a product or an amount. Code builds the JSON from the chosen recipes.
+
+**Why TheMealDB:** small but curated, with amounts, categories and photos. The Food.com dump (about 1M rows) has amounts without units. RecipeNLG is limited to non-commercial research and education.
+
+**What's in `data/recipes/`:**
+
+- `recipes.json` and `images/`: 100 recipes (50 meat or fish, 50 veggie) with photos, downloaded by `engine/fetch_recipes.py`.
+- `ingredient_map.csv`: 344 recipe ingredients mapped to catalogue products. 304 match, 35 are the closest substitute, 5 have no product (water, three wines, cocoa). Also holds typical weights ("1 onion" = 110 g). Claude wrote the map; it needs a human look.
+- `sides.csv`: a carb for the 37 recipes that have none of their own (rice with rendang, for example).
+- `library.json`: what the planner reads. Built by `engine/build_library.py`, which leaves out any recipe that breaks a rule.
+
+**Problems found in TheMealDB:**
+
+- 14 of its 107 vegetarian or vegan recipes contain meat or fish, so the track is checked by code against the catalogue's `dietary_class`.
+- Its "Beef Mandi" lists no beef. The build check caught it.
+- Catalogue curry pastes are classed `meat`, which rules out an otherwise vegetarian Thai soup.
+
+**Assumptions:**
+
+- TheMealDB gives no serving counts. Servings are estimated so a portion lands near 700 kcal and under about 650 g. Portions range from 391 to 829 kcal. Because of this, calories per dish are partly a result of our own target.
+- Frying fat is capped at 15 g per portion.
+- The meat track needs meat or fish as the *protein*, not just in a sauce. This settles the open question above.

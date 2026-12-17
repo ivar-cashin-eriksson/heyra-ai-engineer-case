@@ -1,0 +1,345 @@
+ingredient,product_id,product_name,match,role,grams_each,grams_per_ml,grams_if_unstated
+allspice,2398,Allspice,match,other,1,0.5,0.5
+allspice berries,2554,Allspice Berries,match,other,1,0.5,0.5
+ancho chillies,2520,Dried Ancho Chiles,match,other,15,0.5,0.5
+anchovy fillet,1303,Anchovy Fillets,match,protein,4,0.75,100
+apple cider vinegar,2838,Rice Vinegar,substitute,sauce,15,1.05,15
+apples,203,Apples,match,vegetable,150,0.6,30
+apricot,260,Apricots,match,vegetable,35,0.6,30
+aubergine,37,Eggplant,match,vegetable,300,0.6,30
+avocado,97,Avocados,match,vegetable,150,0.6,30
+baby aubergine,37,Eggplant,match,vegetable,100,0.6,30
+bacon,1395,Bacon,match,protein,25,0.75,100
+bacon lardon,1395,Bacon,match,protein,25,0.75,100
+baguette,745,Baguette,match,carb,250,0.8,75
+balsamic vinegar,2838,Rice Vinegar,substitute,sauce,15,1.05,15
+basil,2558,Basil,match,other,1,0.2,3
+basil leaves,2558,Basil,match,other,1,0.2,3
+basmati rice,558,Basmati Rice,match,carb,75,0.8,75
+bay leaf,2594,Bay Leaves,match,other,0.2,0.2,3
+bay leaves,2594,Bay Leaves,match,other,0.2,0.2,3
+bean sprouts,131,Mung Bean Sprouts,match,vegetable,100,0.6,30
+beef,952,Beef Stew Meat,match,protein,150,0.75,100
+beef fillet,937,Beef Tenderloin,match,protein,150,0.75,100
+beef shin,946,Beef Chuck,substitute,protein,150,0.75,100
+beef stock,2824,Beef Stock,match,other,500,1,100
+beef stock cubes,2824,Beef Stock,match,other,500,1,100
+beetroot,68,Organic Beets,match,vegetable,100,0.6,30
+birds-eye chillies,151,Serrano Peppers,substitute,other,3,0.5,0.5
+biryani masala,2472,Biryani Masala,match,other,1,0.5,0.5
+black beans,402,Black Beans,match,protein,150,0.75,100
+black olives,100,Organic Olives,match,vegetable,4,0.6,30
+black pepper,2368,Black Pepper,match,other,1,0.5,0.5
+black pudding,1476,Boudin Noir,match,protein,150,0.75,100
+borlotti beans,414,Borlotti Beans,match,protein,150,0.75,100
+bouquet garni,2594,Bay Leaves,substitute,other,2,0.2,3
+bread,761,White Sandwich Bread,match,carb,40,0.8,75
+breadcrumbs,761,White Sandwich Bread,substitute,carb,75,.45,20
+broad beans,428,Fava Beans,match,protein,150,0.75,100
+broccoli,3,Broccoli,match,vegetable,350,0.6,30
+brown lentils,398,Brown Lentils,match,protein,150,0.75,100
+brown sugar,2914,Brown Sugar,match,other,10,0.8,2
+butter,2156,Unsalted Butter,match,other,15,0.92,5
+butter beans,430,Butter Beans,match,protein,150,0.75,100
+butternut squash,61,Butternut Squash,match,vegetable,900,0.6,30
+cabbage leaves,17,Cabbage,match,vegetable,40,0.6,30
+canned beans,409,Canned Cannellini Beans,substitute,protein,150,0.75,100
+canned tomatoes,23,Tomatoes,match,vegetable,400,0.6,30
+cannellini beans,408,Cannellini Beans,match,protein,150,0.75,100
+canola oil,2208,Canola Oil,match,other,15,0.92,5
+capers,2677,Capers,match,sauce,15,1.05,15
+caraway seed,2337,Caraway Seeds,match,other,1,0.5,0.5
+cardamom,2390,Cardamom,match,other,0.2,0.5,0.5
+carrot,1,Carrots,match,vegetable,70,0.6,30
+carrots,1,Carrots,match,vegetable,70,0.6,30
+cashew nuts,2274,Cashews,match,protein,1.5,.55,100
+cashews,2274,Cashews,match,protein,1.5,.55,100
+caster sugar,2916,Caster Sugar,match,other,10,0.8,2
+cayenne pepper,2372,Cayenne Pepper,match,other,1,0.5,0.5
+celeriac,77,Celeriac,match,vegetable,600,0.6,30
+celery,75,Celery,match,vegetable,40,0.6,30
+challots,45,Shallots,match,vegetable,30,0.6,30
+cherry tomatoes,25,Cherry Tomatoes,match,vegetable,15,0.6,30
+chestnut mushroom,2982,Cremini Mushrooms,match,vegetable,100,0.6,30
+chestnuts,2290,Chestnuts,match,vegetable,8,0.6,30
+chicken,1116,Organic Whole Chicken,match,protein,1300,0.75,100
+chicken breast,1102,Chicken Breast,match,protein,170,0.75,100
+chicken stock,2822,Chicken Stock,match,other,500,1,100
+chicken stock cube,2822,Chicken Stock,match,other,500,1,100
+chicken thighs,1105,Chicken Thighs,match,protein,110,0.75,100
+chickpeas,392,Chickpeas,match,protein,150,0.75,100
+chili powder,2374,Chili Powder,match,other,1,0.5,0.5
+chilli,151,Serrano Peppers,substitute,vegetable,12,0.6,3
+chilli flakes,2444,Crushed Red Pepper,match,other,1,0.5,0.5
+chilli powder,2374,Chili Powder,match,other,1,0.5,0.5
+chinese broccoli,111,Chinese Broccoli,match,vegetable,100,.3,30
+chinese five spice powder,2424,Chinese Five Spice,match,other,1,0.5,0.5
+chives,2592,Chives,match,other,1,0.2,3
+chopped parsley,2564,Parsley,match,other,1,0.2,3
+chopped tomatoes,23,Tomatoes,match,vegetable,400,0.6,30
+chorizo,1412,Chorizo,match,protein,150,0.75,100
+cilantro,2568,Cilantro,match,other,1,0.2,3
+cinnamon,2388,Cinnamon,match,other,3,0.5,0.5
+cinnamon stick,2388,Cinnamon,match,other,3,0.5,0.5
+clear honey,2924,Honey,match,sauce,15,1.4,5
+cloves,2392,Cloves,match,other,0.1,0.5,0.5
+cocoa,,,none,,,,
+coconut cream,3081,Coconut Milk,substitute,sauce,400,1.05,15
+coconut milk,3081,Coconut Milk,substitute,sauce,400,1.05,15
+cooked chestnut,2290,Chestnuts,match,vegetable,8,0.6,30
+coriander,2568,Cilantro,match,other,1,0.2,3
+coriander leaves,2568,Cilantro,match,other,1,0.2,3
+coriander seeds,2341,Coriander Seeds,match,other,1,0.5,0.5
+corn flour,877,Cornstarch,match,other,10,0.55,3
+corn tortillas,775,Corn Tortillas,match,carb,30,0.8,75
+cornstarch,877,Cornstarch,match,other,10,0.55,3
+cottage cheese,1746,Cottage Cheese,match,protein,150,0.75,100
+courgettes,35,Zucchini,match,vegetable,200,0.6,30
+couscous,496,Couscous,match,carb,75,0.8,75
+cranberry,245,Cranberries,match,vegetable,100,0.6,30
+cream,2148,Double Cream,match,sauce,15,1.05,15
+cream cheese,1749,Cream Cheese,match,protein,150,0.75,100
+creme fraiche,2152,Creme Fraiche,match,sauce,15,1.05,15
+cucumber,39,Cucumbers,match,vegetable,300,0.6,30
+cumin,2382,Cumin,match,other,1,0.5,0.5
+cumin seeds,2339,Cumin Seeds,match,other,1,0.5,0.5
+curry powder,2416,Curry Powder,match,other,1,0.5,0.5
+dark brown sugar,2914,Brown Sugar,match,other,10,0.8,2
+dark soy sauce,2790,Soy Sauce,match,sauce,15,1.05,15
+diced tomatoes,23,Tomatoes,match,vegetable,400,0.6,30
+dill,2588,Dill,match,other,1,0.2,3
+dill pickles,2674,Pickles,match,vegetable,60,0.6,30
+doubanjiang,2700,Doubanjiang,match,sauce,15,1.05,15
+double cream,2148,Double Cream,match,sauce,15,1.05,15
+dried apricots,260,Apricots,match,vegetable,35,0.6,30
+dried mint,2570,Mint,match,other,1,0.2,3
+dried oregano,2584,Oregano,match,other,1,0.2,3
+dried white beans,410,Navy Beans,match,protein,150,0.75,100
+dry sherry,2836,Shaoxing Wine,substitute,sauce,15,1.05,15
+dry white wine,,,none,,,,
+egg,1492,Chicken Eggs,match,protein,55,0.75,100
+egg plants,37,Eggplant,match,vegetable,300,0.6,30
+egg white,1507,Liquid Egg Whites,match,protein,33,0.75,100
+eggs,1492,Chicken Eggs,match,protein,55,0.75,100
+english mustard,2658,English Mustard,match,sauce,15,1.05,5
+extra virgin olive oil,2202,Extra Virgin Olive Oil,match,other,15,0.92,5
+falafel,392,Chickpeas,substitute,protein,17,0.75,100
+feather blade beef,946,Beef Chuck,substitute,protein,150,0.75,100
+fennel,79,Fennel Bulb,match,vegetable,250,0.6,30
+fennel bulb,79,Fennel Bulb,match,vegetable,250,0.6,30
+fennel seeds,2338,Fennel Seeds,match,other,1,0.5,0.5
+fenugreek,2448,Fenugreek,match,other,1,0.5,0.5
+fermented black beans,462,Fermented Black Beans,match,sauce,15,1.05,15
+feta,1683,Feta,match,protein,150,0.75,25
+fish sauce,2802,Fish Sauce,match,sauce,15,1.05,15
+flat rice noodles,725,Wide Rice Noodles,match,carb,75,0.8,75
+flour,851,All-purpose Flour,match,carb,10,.55,3
+floury potatoes,55,Potatoes,match,carb,170,0.8,75
+fromage frais,1752,Quark,substitute,sauce,15,1.05,15
+frozen peas,458,Green Peas,match,vegetable,100,0.6,30
+full fat yogurt,2031,Plain Yogurt,match,sauce,15,1.05,15
+garam masala,2418,Garam Masala,match,other,1,0.5,0.5
+garlic,49,Garlic,match,vegetable,4,0.6,30
+garlic clove,49,Garlic,match,vegetable,4,0.6,30
+garlic granules,2408,Garlic Granules,match,other,1,0.5,0.5
+german sausages,1422,Bratwurst,match,protein,150,0.75,100
+ghee,2162,Ghee,match,other,15,0.92,5
+ginger,51,Ginger Root,match,vegetable,5,.5,30
+ginger garlic paste,51,Ginger Root,match,vegetable,5,.5,30
+ginger paste,51,Ginger Root,match,vegetable,5,.5,30
+goats cheese,1689,Goat Cheese,match,protein,150,0.75,100
+goose fat,2270,Schmaltz,substitute,other,15,0.92,5
+greek yogurt,2034,Greek Yogurt,match,sauce,15,1.05,15
+green beans,81,Green Beans,match,vegetable,100,0.6,30
+green chilli,151,Serrano Peppers,substitute,vegetable,12,0.6,3
+green pepper,29,Bell Peppers,match,vegetable,160,0.6,30
+green red lentils,396,Green Lentils,match,protein,150,0.75,100
+ground allspice,2398,Allspice,match,other,1,0.5,0.5
+ground beef,931,Ground Beef,match,protein,150,0.75,100
+ground coriander,2384,Coriander,match,other,1,0.5,0.5
+ground cumin,2382,Cumin,match,other,1,0.5,0.5
+ground ginger,2414,Ginger Powder,match,other,1,0.5,0.5
+gruyère,1713,Gruyere,match,protein,150,0.75,100
+haricot beans,410,Navy Beans,match,protein,150,0.75,100
+harissa spice,2680,Harissa Paste,substitute,sauce,15,1.05,15
+high heat cooking oil,2226,Vegetable Oil,match,other,15,0.92,5
+hispi (sweetheart) cabbage,17,Cabbage,substitute,vegetable,500,0.6,30
+hoisin sauce,2798,Hoisin Sauce,match,sauce,15,1.05,15
+honey,2924,Honey,match,sauce,15,1.4,5
+hot beef stock,2824,Beef Stock,match,other,500,1,100
+hummus,2670,Hummus,match,protein,150,0.75,100
+italian fennel sausages,1420,Italian Sausage,match,protein,75,0.75,100
+italian seasoning,2432,Italian Seasoning,match,other,1,0.5,0.5
+jasmine rice,561,Jasmine Rice,match,carb,75,0.8,75
+jerusalem artichokes,181,Jerusalem Artichokes,match,vegetable,100,0.6,30
+juniper berries,2532,Juniper Berries,match,other,0.2,0.5,0.5
+kale,9,Kale,match,vegetable,100,0.6,30
+khus khus,2336,Poppy Seeds,match,other,1,0.5,0.5
+kidney beans,404,Kidney Beans,match,protein,150,0.75,100
+king prawns,1329,King Prawns,match,protein,20,0.75,100
+kosher salt,2364,Kosher Salt,match,other,1,1.2,0.5
+lamb,997,Lamb Shoulder,match,protein,150,0.75,100
+lamb kidney,1021,Beef Kidney,substitute,protein,60,0.75,100
+lamb leg,994,Lamb Leg,match,protein,150,0.75,100
+lard,1444,Lardo,substitute,other,15,0.92,5
+lasagne sheets,651,Lasagne Sheets,match,carb,20,0.8,75
+lean minced beef,931,Ground Beef,match,protein,150,0.75,100
+leek,47,Leeks,match,vegetable,200,0.6,30
+lemon,224,Lemons,match,vegetable,40,0.6,10
+lemon juice,224,Lemons,substitute,sauce,40,1,15
+lemons,224,Lemons,match,vegetable,40,0.6,10
+lentils,398,Brown Lentils,match,protein,150,0.75,100
+lettuce,13,Lettuce,match,vegetable,300,0.6,30
+lime,227,Limes,match,vegetable,30,0.6,10
+lime leaves,2606,Kaffir Lime Leaves,match,other,0.5,0.2,3
+linguine pasta,637,Linguine,match,carb,75,0.8,75
+macaroni,643,Macaroni,match,carb,75,.5,75
+marinated tofu,1545,Marinated Tofu,match,protein,150,0.75,100
+mascarpone,1743,Mascarpone,match,protein,150,0.75,100
+massaman curry paste,2745,Massaman Curry Paste,match,sauce,15,1.05,15
+mature cheddar,1653,Cheddar,match,protein,150,0.75,100
+milk,1599,Whole Milk,match,other,500,1,100
+minced beef,931,Ground Beef,match,protein,150,0.75,100
+minced garlic,49,Garlic,match,vegetable,4,1,30
+mint,2570,Mint,match,other,1,0.2,3
+mirin,2832,Mirin,match,sauce,15,1.05,15
+mixed peppers,29,Bell Peppers,match,vegetable,160,0.6,30
+mozzarella,1662,Mozzarella,match,protein,125,0.75,100
+mozzarella balls,1662,Mozzarella,match,protein,125,0.75,100
+muscovado sugar,2922,Muscovado Sugar,match,other,10,0.8,2
+mushrooms,2979,White Mushrooms,match,vegetable,100,0.6,30
+mustard,2658,English Mustard,match,sauce,15,1.05,5
+mustard powder,2446,Mustard Powder,match,other,1,0.5,0.5
+mustard seeds,2340,Mustard Seeds,match,other,1,0.5,0.5
+naan bread,771,Naan,match,carb,75,0.8,80
+new potatoes,55,Potatoes,match,carb,170,0.8,75
+noodles,739,Lo Mein Noodles,match,carb,75,0.8,75
+nutmeg,2394,Nutmeg,match,other,1,0.5,0.5
+oil,2226,Vegetable Oil,match,other,15,0.92,5
+olive oil,2200,Olive Oil,match,other,15,0.92,5
+onion,41,Onions,match,vegetable,110,0.6,30
+onions,41,Onions,match,vegetable,110,0.6,30
+oregano,2584,Oregano,match,other,1,0.2,3
+oyster sauce,2800,Oyster Sauce,match,sauce,15,1.05,15
+paella rice,591,Bomba Rice,match,carb,75,0.8,75
+pak choi,21,Bok Choy,match,vegetable,150,0.6,30
+paneer,1758,Paneer,match,protein,150,0.75,100
+paprika,2376,Paprika,match,other,1,0.5,0.5
+parmesan,1674,Parmigiano Reggiano,match,protein,150,.4,10
+parmesan cheese,1674,Parmigiano Reggiano,match,protein,150,.4,10
+parmigiano-reggiano,1674,Parmigiano Reggiano,match,protein,150,.4,10
+parsley,2564,Parsley,match,other,1,0.2,3
+peanut oil,2210,Peanut Oil,match,other,15,0.92,5
+peanuts,2292,Peanuts,match,protein,150,.6,100
+peas,458,Green Peas,match,vegetable,100,0.6,30
+pecorino,1677,Pecorino Romano,match,protein,150,0.75,100
+penne rigate,629,Penne,match,carb,75,0.8,75
+pepper,2368,Black Pepper,match,other,1,0.5,0.5
+peppercorns,2368,Black Pepper,match,other,0.1,0.5,0.5
+pine nuts,2328,Wild Pine Nuts,match,protein,150,.55,100
+pineapple chunks,269,Pineapples,match,vegetable,100,0.6,30
+pineapple juice,269,Pineapples,substitute,sauce,15,1,15
+pita bread,769,Pita Bread,match,carb,60,0.8,75
+pitted black olives,100,Organic Olives,match,vegetable,4,0.6,30
+plain flour,851,All-purpose Flour,match,carb,10,.55,3
+plum tomatoes,27,Plum Tomatoes,match,vegetable,60,0.6,30
+pork,970,Pork Loin,match,protein,180,0.75,100
+pork belly slices,976,Pork Belly,match,protein,150,0.75,100
+potatoes,55,Potatoes,match,carb,170,0.8,75
+prawns,1327,Tiger Prawns,match,protein,15,0.75,100
+prunes,302,Prunes,match,vegetable,100,0.6,30
+quinoa,482,Quinoa,match,carb,75,0.8,75
+raisins,299,Raisins,match,vegetable,100,0.6,30
+rapeseed oil,2206,Rapeseed Oil,match,other,15,0.92,5
+red chilli,151,Serrano Peppers,substitute,vegetable,12,0.6,3
+red chilli flakes,2444,Crushed Red Pepper,match,other,1,0.5,0.5
+red chilli powder,2374,Chili Powder,match,other,1,0.5,0.5
+red onions,43,Red Onions,match,vegetable,110,0.6,30
+red pepper,31,Red Bell Peppers,match,vegetable,160,0.6,30
+red wine,,,none,,,,
+red wine vinegar,2838,Rice Vinegar,substitute,sauce,15,1.05,15
+rice,552,White Rice,match,carb,75,0.8,75
+rice noodles,667,Rice Noodles,match,carb,75,0.8,75
+rice stick noodles,723,Pad Thai Rice Noodles,match,carb,75,0.8,75
+rice vinegar,2838,Rice Vinegar,match,sauce,15,1.05,15
+ricotta,1740,Ricotta,match,protein,150,0.75,100
+rigatoni,633,Rigatoni,match,carb,75,0.8,75
+rocket,15,Arugula,match,vegetable,100,0.6,20
+rosemary,2576,Rosemary,match,other,2,0.2,3
+saffron,2410,Saffron,match,other,1,.15,.05
+sage,2582,Sage,match,other,1,0.2,3
+sake,2834,Cooking Sake,match,sauce,15,1.05,15
+salmon,1213,Salmon Fillet,match,protein,150,0.75,100
+salsa lizano,2814,Brown Sauce,substitute,sauce,15,1.05,15
+salt,2358,Sea Salt,match,other,1,1.2,0.5
+sauerkraut,2675,Sauerkraut,match,vegetable,100,0.6,30
+sausages,1418,Pork Sausages,match,protein,75,0.75,100
+scallions,53,Spring Onions,match,vegetable,15,0.6,30
+scotch bonnet,153,Habanero Peppers,substitute,other,10,0.5,0.5
+sea salt,2358,Sea Salt,match,other,1,1.2,0.5
+semi-skimmed milk,1605,Low-fat Milk,match,other,500,1,100
+sesame seed,2335,Sesame Seeds,match,other,1,0.5,0.5
+sesame seed oil,2212,Sesame Oil,match,other,15,0.92,5
+shallots,45,Shallots,match,vegetable,30,0.6,30
+sherry vinegar,2838,Rice Vinegar,substitute,sauce,15,1.05,15
+shredded mexican cheese,1980,Queso Chihuahua,match,protein,150,.45,100
+sichuan pepper,2478,Sichuan Peppercorns,match,other,1,0.5,0.5
+sirloin steak,934,Beef Sirloin,match,protein,150,0.75,100
+smoked haddock,1227,Haddock,substitute,protein,150,0.75,100
+smoked paprika,2378,Smoked Paprika,match,other,1,0.5,0.5
+smoky paprika,2378,Smoked Paprika,match,other,1,0.5,0.5
+sour cream,2151,Organic Sour Cream,match,sauce,15,1.05,15
+soy sauce,2790,Soy Sauce,match,sauce,15,1.05,15
+soya bean,432,Edamame Beans,match,protein,150,0.75,100
+soya milk,3078,Soy Milk,match,other,500,1,100
+spaghetti,627,Spaghetti,match,carb,75,0.8,75
+spinach,7,Spinach,match,vegetable,100,0.6,30
+spring onions,53,Spring Onions,match,vegetable,15,0.6,30
+squash,61,Butternut Squash,match,vegetable,900,0.6,30
+star anise,2400,Star Anise,match,other,1,0.5,0.5
+starch,877,Cornstarch,match,other,10,0.55,3
+sugar,2912,Granulated Sugar,match,other,10,0.8,2
+sugar snap peas,83,Snap Peas,match,vegetable,100,0.6,30
+summer savoury,2650,Winter Savory,substitute,other,1,0.2,3
+sun-dried tomatoes,2679,Sundried Tomato Paste,substitute,vegetable,8,0.6,30
+sunflower oil,2204,Sunflower Oil,match,other,15,0.92,5
+sushi rice,567,Sushi Rice,match,carb,75,0.8,75
+sweet chilli sauce,2810,Sweet Chili Sauce,match,sauce,15,1.05,15
+sweet potatoes,57,Sweet Potatoes,match,carb,250,0.8,75
+sweetcorn,93,Corn,match,vegetable,100,0.6,30
+tahini,2343,Tahini,match,sauce,15,1.05,15
+tamarind paste,2697,Tamarind Concentrate,substitute,sauce,15,1.05,15
+thai fish sauce,2802,Fish Sauce,match,sauce,15,1.05,15
+thai green curry paste,2742,Green Curry Paste,match,sauce,15,1.05,15
+thyme,2578,Thyme,match,other,1,0.2,3
+tiger prawns,1327,Tiger Prawns,match,protein,15,0.75,100
+toast,761,White Sandwich Bread,match,carb,40,0.8,75
+tofu,1537,Firm Tofu,match,protein,150,0.75,100
+tomato,23,Tomatoes,match,vegetable,120,0.6,30
+tomato ketchup,2661,Ketchup,match,sauce,15,1.05,15
+tomato puree,2776,Tomato Sauce,substitute,sauce,15,1.05,15
+tomatoes,23,Tomatoes,match,vegetable,120,0.6,30
+toor dal,434,Toor Dal,match,protein,150,0.75,100
+truffle oil,2236,Truffle Oil,match,other,15,0.92,3
+tuna,1219,Tuna Steak,match,protein,150,0.75,100
+turmeric,2386,Turmeric,match,other,1,0.5,0.5
+turmeric powder,2386,Turmeric,match,other,1,0.5,0.5
+vegan butter,2226,Vegetable Oil,substitute,other,15,0.92,5
+vegetable oil,2226,Vegetable Oil,match,other,15,0.92,5
+vegetable stock,2820,Vegetable Stock,match,other,500,1,100
+vegetable stock cube,2820,Vegetable Stock,match,other,500,1,100
+vine tomatoes,23,Tomatoes,match,vegetable,100,0.6,30
+vinegar,2838,Rice Vinegar,substitute,sauce,15,1.05,15
+walnuts,2276,Walnuts,match,protein,150,0.75,100
+water,,,none,,,,
+water chestnut,124,Organic Water Chestnuts,match,vegetable,100,0.6,30
+white cabbage,17,Cabbage,match,vegetable,800,0.6,30
+white fish fillets,1225,Cod Fillet,match,protein,150,0.75,100
+white vinegar,2838,Rice Vinegar,substitute,sauce,15,1.05,15
+white wine,,,none,,,,
+wholegrain bread,759,Multigrain Bread,match,carb,50,0.8,75
+wild mushrooms,3003,Chanterelle Mushrooms,match,vegetable,100,0.6,30
+worcestershire sauce,2804,Worcestershire Sauce,match,sauce,15,1.05,15
+yellow pepper,33,Yellow Bell Peppers,match,vegetable,160,0.6,30
+yogurt,2031,Plain Yogurt,match,sauce,15,1.05,15
+zucchini,35,Zucchini,match,vegetable,200,0.6,30

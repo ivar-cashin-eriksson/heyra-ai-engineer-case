@@ -1,0 +1,5894 @@
+[
+ {
+  "id": 52904,
+  "name": "Beef Bourguignon",
+  "track": "meat",
+  "category": "Beef",
+  "area": "France",
+  "image": "images/52904.jpg",
+  "source_url": "https://www.themealdb.com/meal/52904",
+  "ingredients": [
+   {
+    "name": "Goose Fat",
+    "measure": "3 tsp"
+   },
+   {
+    "name": "Beef Shin",
+    "measure": "600g"
+   },
+   {
+    "name": "Bacon",
+    "measure": "100g"
+   },
+   {
+    "name": "Challots",
+    "measure": "350g"
+   },
+   {
+    "name": "Chestnut Mushroom",
+    "measure": "250g"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "Bouquet Garni",
+    "measure": "1"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Red Wine",
+    "measure": "750 ml"
+   },
+   {
+    "name": "Celeriac",
+    "measure": "600g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Thyme",
+    "measure": "sprigs of fresh"
+   },
+   {
+    "name": "Rosemary",
+    "measure": "sprigs of fresh"
+   },
+   {
+    "name": "Bay Leaf",
+    "measure": "2"
+   },
+   {
+    "name": "Cardamom",
+    "measure": "4"
+   }
+  ]
+ },
+ {
+  "id": 52773,
+  "name": "Honey Teriyaki Salmon",
+  "track": "meat",
+  "category": "Seafood",
+  "area": "Japanese",
+  "image": "images/52773.jpg",
+  "source_url": "https://www.themealdb.com/meal/52773",
+  "ingredients": [
+   {
+    "name": "Salmon",
+    "measure": "1 lb"
+   },
+   {
+    "name": "Olive oil",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Sake",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Sesame Seed",
+    "measure": "4 tablespoons"
+   }
+  ]
+ },
+ {
+  "id": 53053,
+  "name": "Beef Rendang",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Malaysian",
+  "image": "images/53053.jpg",
+  "source_url": "https://www.themealdb.com/meal/53053",
+  "ingredients": [
+   {
+    "name": "Beef",
+    "measure": "1lb"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "5 tbs"
+   },
+   {
+    "name": "Cinnamon Stick",
+    "measure": "1"
+   },
+   {
+    "name": "Cloves",
+    "measure": "3"
+   },
+   {
+    "name": "Star Anise",
+    "measure": "3"
+   },
+   {
+    "name": "Cardamom",
+    "measure": "3"
+   },
+   {
+    "name": "Coconut Cream",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Water",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Tamarind Paste",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Lime",
+    "measure": "6"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Challots",
+    "measure": "5"
+   }
+  ]
+ },
+ {
+  "id": 53366,
+  "name": "Beef and Broccoli Stir-Fry",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Chinese",
+  "image": "images/53366.jpg",
+  "source_url": "https://www.themealdb.com/meal/53366",
+  "ingredients": [
+   {
+    "name": "Soy Sauce",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Dry sherry",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Cornstarch",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "1/8 teaspoon"
+   },
+   {
+    "name": "Sirloin steak",
+    "measure": "1 lb"
+   },
+   {
+    "name": "Oyster Sauce",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Dry sherry",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "Broccoli",
+    "measure": "1 lb"
+   },
+   {
+    "name": "High Heat Cooking Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves minced"
+   },
+   {
+    "name": "Cornstarch",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Water",
+    "measure": "1 tablespoon"
+   }
+  ]
+ },
+ {
+  "id": 52834,
+  "name": "Beef stroganoff",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Russian",
+  "image": "images/52834.jpg",
+  "source_url": "https://www.themealdb.com/meal/52834",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "1 tbls"
+   },
+   {
+    "name": "Onions",
+    "measure": "1"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove"
+   },
+   {
+    "name": "Butter",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Mushrooms",
+    "measure": "250g"
+   },
+   {
+    "name": "Beef Fillet",
+    "measure": "500g"
+   },
+   {
+    "name": "Plain Flour",
+    "measure": "1tbsp"
+   },
+   {
+    "name": "Creme Fraiche",
+    "measure": "150g"
+   },
+   {
+    "name": "English Mustard",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Beef Stock",
+    "measure": "100ml"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Topping"
+   }
+  ]
+ },
+ {
+  "id": 52826,
+  "name": "Braised Beef Chilli",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Mexican",
+  "image": "images/52826.jpg",
+  "source_url": "https://www.themealdb.com/meal/52826",
+  "ingredients": [
+   {
+    "name": "Beef",
+    "measure": "1kg"
+   },
+   {
+    "name": "Onions",
+    "measure": "3"
+   },
+   {
+    "name": "Garlic",
+    "measure": "4 cloves"
+   },
+   {
+    "name": "Olive oil",
+    "measure": "Dash"
+   },
+   {
+    "name": "Chorizo",
+    "measure": "300g"
+   },
+   {
+    "name": "Cumin",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Allspice",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Cloves",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Cinnamon stick",
+    "measure": "1 large"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "3"
+   },
+   {
+    "name": "Oregano",
+    "measure": "2 tsp dried"
+   },
+   {
+    "name": "Ancho Chillies",
+    "measure": "2 ancho"
+   },
+   {
+    "name": "Balsamic Vinegar",
+    "measure": "3 tbsp"
+   },
+   {
+    "name": "Plum Tomatoes",
+    "measure": "2 x 400g"
+   },
+   {
+    "name": "Tomato Ketchup",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "Dark Brown Sugar",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "Borlotti Beans",
+    "measure": "2 x 400g tins"
+   }
+  ]
+ },
+ {
+  "id": 52770,
+  "name": "Spaghetti Bolognese",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Italian",
+  "image": "images/52770.jpg",
+  "source_url": "https://www.themealdb.com/meal/52770",
+  "ingredients": [
+   {
+    "name": "onions",
+    "measure": "2"
+   },
+   {
+    "name": "olive oil",
+    "measure": "1tbsp"
+   },
+   {
+    "name": "garlic",
+    "measure": "1 clove"
+   },
+   {
+    "name": "lean minced beef",
+    "measure": "500g"
+   },
+   {
+    "name": "mushrooms",
+    "measure": "90g"
+   },
+   {
+    "name": "dried oregano",
+    "measure": "1tsp"
+   },
+   {
+    "name": "tomatoes",
+    "measure": "400g can"
+   },
+   {
+    "name": "hot beef stock",
+    "measure": "300ml"
+   },
+   {
+    "name": "tomato puree",
+    "measure": "1tbsp"
+   },
+   {
+    "name": "worcestershire sauce",
+    "measure": "1tbsp"
+   },
+   {
+    "name": "spaghetti",
+    "measure": "350g"
+   },
+   {
+    "name": "parmesan",
+    "measure": "Topping"
+   }
+  ]
+ },
+ {
+  "id": 52844,
+  "name": "Lasagne",
+  "track": "meat",
+  "category": "Pasta",
+  "area": "Italian",
+  "image": "images/52844.jpg",
+  "source_url": "https://www.themealdb.com/meal/52844",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "1 tblsp"
+   },
+   {
+    "name": "Bacon",
+    "measure": "2"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 finely chopped"
+   },
+   {
+    "name": "Celery",
+    "measure": "1 Stick"
+   },
+   {
+    "name": "Carrots",
+    "measure": "1 medium"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves chopped"
+   },
+   {
+    "name": "Minced Beef",
+    "measure": "500g"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "1 tbls"
+   },
+   {
+    "name": "Chopped Tomatoes",
+    "measure": "800g"
+   },
+   {
+    "name": "Honey",
+    "measure": "1 tblsp"
+   },
+   {
+    "name": "Lasagne Sheets",
+    "measure": "500g"
+   },
+   {
+    "name": "Creme Fraiche",
+    "measure": "400ml"
+   },
+   {
+    "name": "Mozzarella Balls",
+    "measure": "125g"
+   },
+   {
+    "name": "Parmesan Cheese",
+    "measure": "50g"
+   },
+   {
+    "name": "Basil Leaves",
+    "measure": "Topping"
+   }
+  ]
+ },
+ {
+  "id": 53006,
+  "name": "Moussaka",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Greek",
+  "image": "images/53006.jpg",
+  "source_url": "https://www.themealdb.com/meal/53006",
+  "ingredients": [
+   {
+    "name": "Beef",
+    "measure": "500g"
+   },
+   {
+    "name": "Aubergine",
+    "measure": "1 large"
+   },
+   {
+    "name": "Greek Yogurt",
+    "measure": "150g"
+   },
+   {
+    "name": "Egg",
+    "measure": "1 beaten"
+   },
+   {
+    "name": "Parmesan",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Tomato",
+    "measure": "400g"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "4 tbs"
+   },
+   {
+    "name": "Potatoes",
+    "measure": "350g"
+   }
+  ]
+ },
+ {
+  "id": 52952,
+  "name": "Beef Lo Mein",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Chinese",
+  "image": "images/52952.jpg",
+  "source_url": "https://www.themealdb.com/meal/52952",
+  "ingredients": [
+   {
+    "name": "Beef",
+    "measure": "1/2 lb"
+   },
+   {
+    "name": "Salt",
+    "measure": "pinch"
+   },
+   {
+    "name": "Pepper",
+    "measure": "pinch"
+   },
+   {
+    "name": "Sesame Seed Oil",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Egg",
+    "measure": "1/2"
+   },
+   {
+    "name": "Starch",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Oil",
+    "measure": "5 tbs"
+   },
+   {
+    "name": "Noodles",
+    "measure": "1/4 lb"
+   },
+   {
+    "name": "Onion",
+    "measure": "1/2 cup"
+   },
+   {
+    "name": "Minced Garlic",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Ginger",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Bean Sprouts",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Mushrooms",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Water",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Oyster Sauce",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "1 tsp"
+   }
+  ]
+ },
+ {
+  "id": 53300,
+  "name": "Bigos (Polish hunter's stew)",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Polish",
+  "image": "images/53300.jpg",
+  "source_url": "https://www.themealdb.com/meal/53300",
+  "ingredients": [
+   {
+    "name": "White Cabbage",
+    "measure": "1 sliced"
+   },
+   {
+    "name": "Beef Stock",
+    "measure": "250ml"
+   },
+   {
+    "name": "Mushrooms",
+    "measure": "100g"
+   },
+   {
+    "name": "Lard",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "German Sausages",
+    "measure": "400g"
+   },
+   {
+    "name": "Bacon",
+    "measure": "250g"
+   },
+   {
+    "name": "Onion",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Beef",
+    "measure": "750g"
+   },
+   {
+    "name": "Prunes",
+    "measure": "200g"
+   },
+   {
+    "name": "Bay Leaf",
+    "measure": "1"
+   },
+   {
+    "name": "Cloves",
+    "measure": "2"
+   },
+   {
+    "name": "Peppercorns",
+    "measure": "12"
+   },
+   {
+    "name": "Juniper Berries",
+    "measure": "4"
+   },
+   {
+    "name": "Allspice Berries",
+    "measure": "4"
+   },
+   {
+    "name": "Red Wine",
+    "measure": "90 ml"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "2 tablespoons"
+   }
+  ]
+ },
+ {
+  "id": 52827,
+  "name": "Massaman Beef curry",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Thai",
+  "image": "images/52827.jpg",
+  "source_url": "https://www.themealdb.com/meal/52827",
+  "ingredients": [
+   {
+    "name": "Peanuts",
+    "measure": "85g"
+   },
+   {
+    "name": "Coconut cream",
+    "measure": "400ml can"
+   },
+   {
+    "name": "Massaman curry paste",
+    "measure": "4 tbsp"
+   },
+   {
+    "name": "Beef",
+    "measure": "600g stewing cut into strips"
+   },
+   {
+    "name": "Potatoes",
+    "measure": "450g waxy"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 cut thin wedges"
+   },
+   {
+    "name": "Lime",
+    "measure": "4 leaves"
+   },
+   {
+    "name": "Cinnamon stick",
+    "measure": "1"
+   },
+   {
+    "name": "Tamarind paste",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Brown sugar",
+    "measure": "1 tbsp palm or soft light"
+   },
+   {
+    "name": "Fish Sauce",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "chilli",
+    "measure": "1 red deseeded and finely sliced, to serve"
+   },
+   {
+    "name": "Jasmine Rice",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 53057,
+  "name": "Traditional Croatian Goulash",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Croatian",
+  "image": "images/53057.jpg",
+  "source_url": "https://www.themealdb.com/meal/53057",
+  "ingredients": [
+   {
+    "name": "Beef",
+    "measure": "500g"
+   },
+   {
+    "name": "Onions",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Carrots",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves"
+   },
+   {
+    "name": "Bay Leaf",
+    "measure": "2"
+   },
+   {
+    "name": "Red Wine",
+    "measure": "200ml"
+   },
+   {
+    "name": "Water",
+    "measure": "2 Litres"
+   },
+   {
+    "name": "Mustard",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Salt",
+    "measure": "1tbsp"
+   },
+   {
+    "name": "Pepper",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tbs"
+   }
+  ]
+ },
+ {
+  "id": 53098,
+  "name": "Cumberland Pie",
+  "track": "meat",
+  "category": "Beef",
+  "area": "British",
+  "image": "images/53098.jpg",
+  "source_url": "https://www.themealdb.com/meal/53098",
+  "ingredients": [
+   {
+    "name": "Celery",
+    "measure": "2"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Carrots",
+    "measure": "2 large"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "5"
+   },
+   {
+    "name": "Thyme",
+    "measure": "3"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Butter",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Flour",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Worcestershire Sauce",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Beef Stock Cubes",
+    "measure": "2"
+   },
+   {
+    "name": "Feather blade beef",
+    "measure": "800g"
+   },
+   {
+    "name": "Potatoes",
+    "measure": "800g"
+   },
+   {
+    "name": "Mature Cheddar",
+    "measure": "25g"
+   },
+   {
+    "name": "Parmesan Cheese",
+    "measure": "25g"
+   }
+  ]
+ },
+ {
+  "id": 52947,
+  "name": "Ma Po Tofu",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Chinese",
+  "image": "images/52947.jpg",
+  "source_url": "https://www.themealdb.com/meal/52947",
+  "ingredients": [
+   {
+    "name": "Tofu",
+    "measure": "450g"
+   },
+   {
+    "name": "Minced Beef",
+    "measure": "100g"
+   },
+   {
+    "name": "Sesame Seed Oil",
+    "measure": "1/2 tbs"
+   },
+   {
+    "name": "Doubanjiang",
+    "measure": "1 1/2 tsp"
+   },
+   {
+    "name": "Fermented Black Beans",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Pepper",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Sichuan pepper",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Water",
+    "measure": "400ml"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Scallions",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "4"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves chopped"
+   },
+   {
+    "name": "Ginger",
+    "measure": "4 sliced"
+   },
+   {
+    "name": "Water",
+    "measure": "2 1/2 tbs"
+   },
+   {
+    "name": "Cornstarch",
+    "measure": "1 tbs"
+   }
+  ]
+ },
+ {
+  "id": 53193,
+  "name": "Drunken noodles (pad kee mao)",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Thai",
+  "image": "images/53193.jpg",
+  "source_url": "https://www.themealdb.com/meal/53193",
+  "ingredients": [
+   {
+    "name": "Flat Rice Noodles",
+    "measure": "200g"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Garlic",
+    "measure": "3 cloves Chopped"
+   },
+   {
+    "name": "Birds-eye Chillies",
+    "measure": "3 chopped"
+   },
+   {
+    "name": "Sirloin steak",
+    "measure": "225g"
+   },
+   {
+    "name": "Broccoli",
+    "measure": "100g"
+   },
+   {
+    "name": "Basil Leaves",
+    "measure": "Handful"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "4 tbsp"
+   },
+   {
+    "name": "Oyster Sauce",
+    "measure": "4 tbsp"
+   },
+   {
+    "name": "Fish Sauce",
+    "measure": "1 teaspoon"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tblsp"
+   }
+  ]
+ },
+ {
+  "id": 52997,
+  "name": "Beef Banh Mi Bowls with Sriracha Mayo, Carrot & Pickled Cucumber",
+  "track": "meat",
+  "category": "Beef",
+  "area": "Vietnamese",
+  "image": "images/52997.jpg",
+  "source_url": "https://www.themealdb.com/meal/52997",
+  "ingredients": [
+   {
+    "name": "Rice",
+    "measure": "White"
+   },
+   {
+    "name": "Onion",
+    "measure": "1"
+   },
+   {
+    "name": "Lime",
+    "measure": "1"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "3"
+   },
+   {
+    "name": "Cucumber",
+    "measure": "1"
+   },
+   {
+    "name": "Carrots",
+    "measure": "3 oz"
+   },
+   {
+    "name": "Ground Beef",
+    "measure": "1 lb"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "2 oz"
+   }
+  ]
+ },
+ {
+  "id": 52850,
+  "name": "Chicken Couscous",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Moroccan",
+  "image": "images/52850.jpg",
+  "source_url": "https://www.themealdb.com/meal/52850",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Chicken Breast",
+    "measure": "200g"
+   },
+   {
+    "name": "Ginger",
+    "measure": "pinch"
+   },
+   {
+    "name": "Harissa Spice",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Dried Apricots",
+    "measure": "10"
+   },
+   {
+    "name": "Chickpeas",
+    "measure": "220g"
+   },
+   {
+    "name": "Couscous",
+    "measure": "200g"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "200ml"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Handful"
+   }
+  ]
+ },
+ {
+  "id": 52795,
+  "name": "Chicken Handi",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "India",
+  "image": "images/52795.jpg",
+  "source_url": "https://www.themealdb.com/meal/52795",
+  "ingredients": [
+   {
+    "name": "Chicken",
+    "measure": "1.2 kg"
+   },
+   {
+    "name": "Onion",
+    "measure": "5 thinly sliced"
+   },
+   {
+    "name": "Tomatoes",
+    "measure": "2 finely chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "8 cloves chopped"
+   },
+   {
+    "name": "Ginger paste",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Vegetable oil",
+    "measure": "¼ cup"
+   },
+   {
+    "name": "Cumin seeds",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Coriander seeds",
+    "measure": "3 tsp"
+   },
+   {
+    "name": "Turmeric powder",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Chilli powder",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Green chilli",
+    "measure": "2"
+   },
+   {
+    "name": "Yogurt",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Cream",
+    "measure": "¾ cup"
+   },
+   {
+    "name": "fenugreek",
+    "measure": "3 tsp Dried"
+   },
+   {
+    "name": "Garam masala",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Salt",
+    "measure": "To taste"
+   }
+  ]
+ },
+ {
+  "id": 52846,
+  "name": "Chicken & mushroom Hotpot",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "British",
+  "image": "images/52846.jpg",
+  "source_url": "https://www.themealdb.com/meal/52846",
+  "ingredients": [
+   {
+    "name": "Butter",
+    "measure": "50g"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Mushrooms",
+    "measure": "100g"
+   },
+   {
+    "name": "Plain Flour",
+    "measure": "40g"
+   },
+   {
+    "name": "Chicken Stock Cube",
+    "measure": "1"
+   },
+   {
+    "name": "Nutmeg",
+    "measure": "pinch"
+   },
+   {
+    "name": "Mustard Powder",
+    "measure": "pinch"
+   },
+   {
+    "name": "Chicken",
+    "measure": "250g"
+   },
+   {
+    "name": "Sweetcorn",
+    "measure": "2 Handfuls"
+   },
+   {
+    "name": "Potatoes",
+    "measure": "2 large"
+   },
+   {
+    "name": "Butter",
+    "measure": "1 knob"
+   }
+  ]
+ },
+ {
+  "id": 53161,
+  "name": "Chicken & chorizo rice pot",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Spanish",
+  "image": "images/53161.jpg",
+  "source_url": "https://www.themealdb.com/meal/53161",
+  "ingredients": [
+   {
+    "name": "Oil",
+    "measure": "1 tblsp"
+   },
+   {
+    "name": "Chicken",
+    "measure": "1 whole"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 Large Chopped"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "3 Cloves Crushed"
+   },
+   {
+    "name": "Chorizo",
+    "measure": "225g"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "1 tblsp"
+   },
+   {
+    "name": "Thyme",
+    "measure": "1 tablespoon chopped"
+   },
+   {
+    "name": "White Wine",
+    "measure": "150ml"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "800ml"
+   },
+   {
+    "name": "Rice",
+    "measure": "400g"
+   },
+   {
+    "name": "Parsley",
+    "measure": "2 tbs chopped"
+   }
+  ]
+ },
+ {
+  "id": 53011,
+  "name": "Chicken Quinoa Greek Salad",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Greek",
+  "image": "images/53011.jpg",
+  "source_url": "https://www.themealdb.com/meal/53011",
+  "ingredients": [
+   {
+    "name": "Quinoa",
+    "measure": "225g"
+   },
+   {
+    "name": "Butter",
+    "measure": "25g"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove finely chopped"
+   },
+   {
+    "name": "Chicken Breast",
+    "measure": "400g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Black Olives",
+    "measure": "Handful"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Feta",
+    "measure": "100g"
+   },
+   {
+    "name": "Mint",
+    "measure": "Chopped"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Juice of 1/2"
+   }
+  ]
+ },
+ {
+  "id": 53367,
+  "name": "Chicken Fried Rice",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Chinese",
+  "image": "images/53367.jpg",
+  "source_url": "https://www.themealdb.com/meal/53367",
+  "ingredients": [
+   {
+    "name": "Chicken Thighs",
+    "measure": "1 lb"
+   },
+   {
+    "name": "Salt",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Canola Oil",
+    "measure": "3 tablespoons"
+   },
+   {
+    "name": "Egg",
+    "measure": "3 Large"
+   },
+   {
+    "name": "Onion",
+    "measure": "2/3 Cup"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves minced"
+   },
+   {
+    "name": "Ground Ginger",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Carrots",
+    "measure": "1 large"
+   },
+   {
+    "name": "Peas",
+    "measure": "2/3 Cup"
+   },
+   {
+    "name": "Jasmine Rice",
+    "measure": "4 cups"
+   },
+   {
+    "name": "Scallions",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "Chinese five spice powder",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "2.5 tbsp"
+   },
+   {
+    "name": "Sesame Seed Oil",
+    "measure": "1 tsp"
+   }
+  ]
+ },
+ {
+  "id": 52820,
+  "name": "Katsu Chicken curry",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Japanese",
+  "image": "images/52820.jpg",
+  "source_url": "https://www.themealdb.com/meal/52820",
+  "ingredients": [
+   {
+    "name": "chicken breast",
+    "measure": "4 pounded to 1cm thickness"
+   },
+   {
+    "name": "plain flour",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "egg",
+    "measure": "1 beaten"
+   },
+   {
+    "name": "breadcrumbs",
+    "measure": "100g fine"
+   },
+   {
+    "name": "vegetable oil",
+    "measure": "230ml frying"
+   },
+   {
+    "name": "sunflower oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "onions",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "garlic",
+    "measure": "5 chopped cloves"
+   },
+   {
+    "name": "carrot",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "plain flour",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "curry powder",
+    "measure": "4 teaspoons"
+   },
+   {
+    "name": "chicken stock",
+    "measure": "600ml"
+   },
+   {
+    "name": "honey",
+    "measure": "2 teaspoons"
+   },
+   {
+    "name": "soy sauce",
+    "measure": "4 teaspoons"
+   },
+   {
+    "name": "bay leaf",
+    "measure": "1"
+   },
+   {
+    "name": "garam masala",
+    "measure": "1 teaspoon"
+   }
+  ]
+ },
+ {
+  "id": 52945,
+  "name": "Kung Pao Chicken",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Chinese",
+  "image": "images/52945.jpg",
+  "source_url": "https://www.themealdb.com/meal/52945",
+  "ingredients": [
+   {
+    "name": "Sake",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Sesame Seed Oil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Corn Flour",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Water",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Chicken",
+    "measure": "500g"
+   },
+   {
+    "name": "Chilli Powder",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Rice Vinegar",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Brown Sugar",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "4 Chopped"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "6 cloves"
+   },
+   {
+    "name": "Water Chestnut",
+    "measure": "220g"
+   },
+   {
+    "name": "Peanuts",
+    "measure": "100g"
+   }
+  ]
+ },
+ {
+  "id": 52814,
+  "name": "Thai Green Curry",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Thai",
+  "image": "images/52814.jpg",
+  "source_url": "https://www.themealdb.com/meal/52814",
+  "ingredients": [
+   {
+    "name": "Potatoes",
+    "measure": "225g new"
+   },
+   {
+    "name": "green beans",
+    "measure": "100g"
+   },
+   {
+    "name": "sunflower oil",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "garlic",
+    "measure": "1 clove"
+   },
+   {
+    "name": "Thai green curry paste",
+    "measure": "4 tsp"
+   },
+   {
+    "name": "coconut milk",
+    "measure": "400ml"
+   },
+   {
+    "name": "Thai fish sauce",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Chicken",
+    "measure": "450g boneless"
+   },
+   {
+    "name": "lime",
+    "measure": "2 fresh kaffir leaves"
+   },
+   {
+    "name": "basil",
+    "measure": "handfull"
+   },
+   {
+    "name": "Rice",
+    "measure": "Boiled"
+   }
+  ]
+ },
+ {
+  "id": 52993,
+  "name": "Honey Balsamic Chicken with Crispy Broccoli & Potatoes",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "United States",
+  "image": "images/52993.jpg",
+  "source_url": "https://www.themealdb.com/meal/52993",
+  "ingredients": [
+   {
+    "name": "Potatoes",
+    "measure": "5"
+   },
+   {
+    "name": "Broccoli",
+    "measure": "1"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves"
+   },
+   {
+    "name": "Chicken Breast",
+    "measure": "2"
+   },
+   {
+    "name": "Balsamic Vinegar",
+    "measure": ""
+   },
+   {
+    "name": "Honey",
+    "measure": ""
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": ""
+   },
+   {
+    "name": "Butter",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "1 tbsp"
+   }
+  ]
+ },
+ {
+  "id": 52934,
+  "name": "Chicken Basquaise",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "France",
+  "image": "images/52934.jpg",
+  "source_url": "https://www.themealdb.com/meal/52934",
+  "ingredients": [
+   {
+    "name": "Chicken",
+    "measure": "1.5kg"
+   },
+   {
+    "name": "Butter",
+    "measure": "25g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "6 tblsp"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "3 Large"
+   },
+   {
+    "name": "Chorizo",
+    "measure": "130g"
+   },
+   {
+    "name": "Sun-Dried Tomatoes",
+    "measure": "8"
+   },
+   {
+    "name": "Garlic",
+    "measure": "6 cloves sliced"
+   },
+   {
+    "name": "Basmati Rice",
+    "measure": "300g"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "drizzle"
+   },
+   {
+    "name": "Paprika",
+    "measure": "½ tsp"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "4"
+   },
+   {
+    "name": "Thyme",
+    "measure": "Handful"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "350ml"
+   },
+   {
+    "name": "Dry White Wine",
+    "measure": "180g"
+   },
+   {
+    "name": "Lemons",
+    "measure": "2"
+   },
+   {
+    "name": "Black Olives",
+    "measure": "100g"
+   },
+   {
+    "name": "Salt",
+    "measure": "to serve"
+   },
+   {
+    "name": "Pepper",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 52937,
+  "name": "Jerk chicken with rice & peas",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Jamaican",
+  "image": "images/52937.jpg",
+  "source_url": "https://www.themealdb.com/meal/52937",
+  "ingredients": [
+   {
+    "name": "Chicken Thighs",
+    "measure": "12"
+   },
+   {
+    "name": "Lime",
+    "measure": "1/2"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "1 bunch"
+   },
+   {
+    "name": "Ginger",
+    "measure": "1 tbs chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "3 cloves"
+   },
+   {
+    "name": "Onion",
+    "measure": "1/2"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "3 chopped"
+   },
+   {
+    "name": "Thyme",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Lime",
+    "measure": "Juice of 1"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Brown Sugar",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Allspice",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Basmati Rice",
+    "measure": "200g"
+   },
+   {
+    "name": "Coconut Milk",
+    "measure": "400g"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "1 bunch"
+   },
+   {
+    "name": "Thyme",
+    "measure": "2 sprigs"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves chopped"
+   },
+   {
+    "name": "Allspice",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Kidney Beans",
+    "measure": "800g"
+   }
+  ]
+ },
+ {
+  "id": 53376,
+  "name": "Sweet and Sour Chicken",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Chinese",
+  "image": "images/53376.jpg",
+  "source_url": "https://www.themealdb.com/meal/53376",
+  "ingredients": [
+   {
+    "name": "Chicken Thighs",
+    "measure": "1 lb"
+   },
+   {
+    "name": "Egg White",
+    "measure": "1 large"
+   },
+   {
+    "name": "Kosher Salt",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Cornstarch",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Pineapple Chunks",
+    "measure": "10 oz"
+   },
+   {
+    "name": "Pineapple Juice",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "White Vinegar",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "Tomato Ketchup",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "Brown Sugar",
+    "measure": "3 tablespoons"
+   },
+   {
+    "name": "Oil",
+    "measure": "4 tsp"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Yellow Pepper",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Ginger",
+    "measure": "1 tsp"
+   }
+  ]
+ },
+ {
+  "id": 52774,
+  "name": "Pad See Ew",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Thai",
+  "image": "images/52774.jpg",
+  "source_url": "https://www.themealdb.com/meal/52774",
+  "ingredients": [
+   {
+    "name": "rice stick noodles",
+    "measure": "6oz/180g"
+   },
+   {
+    "name": "dark soy sauce",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "oyster sauce",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "soy sauce",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "white vinegar",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "sugar",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "water",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "peanut oil",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "garlic",
+    "measure": "2 cloves"
+   },
+   {
+    "name": "Chicken",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Egg",
+    "measure": "1"
+   },
+   {
+    "name": "Chinese broccoli",
+    "measure": "4 cups"
+   }
+  ]
+ },
+ {
+  "id": 53287,
+  "name": "Tajine de Poulet aux Carottes et Patates Douces (Chicken and Sweet Potato Tagine)",
+  "track": "meat",
+  "category": "Chicken",
+  "area": "Algerian",
+  "image": "images/53287.jpg",
+  "source_url": "https://www.themealdb.com/meal/53287",
+  "ingredients": [
+   {
+    "name": "Onion",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "Celery",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "Cilantro",
+    "measure": "1/2 bag"
+   },
+   {
+    "name": "Parsley",
+    "measure": "1/2 bag"
+   },
+   {
+    "name": "Turmeric",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Ground Cumin",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Ground Ginger",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Cayenne Pepper",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Salt",
+    "measure": "To taste"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "To taste"
+   },
+   {
+    "name": "Chicken Thighs",
+    "measure": "4"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "Drizzle"
+   },
+   {
+    "name": "Raisins",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Sweet Potatoes",
+    "measure": "1 large"
+   },
+   {
+    "name": "Carrots",
+    "measure": "3 sliced thinly"
+   },
+   {
+    "name": "Prunes",
+    "measure": "1/4 cup"
+   }
+  ]
+ },
+ {
+  "id": 53156,
+  "name": "Arroz al horno (baked rice)",
+  "track": "meat",
+  "category": "Pork",
+  "area": "Spanish",
+  "image": "images/53156.jpg",
+  "source_url": "https://www.themealdb.com/meal/53156",
+  "ingredients": [
+   {
+    "name": "Extra Virgin Olive Oil",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "Pork belly slices",
+    "measure": "800g"
+   },
+   {
+    "name": "Black Pudding",
+    "measure": "150g"
+   },
+   {
+    "name": "Bacon lardon",
+    "measure": "100g"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "2"
+   },
+   {
+    "name": "Plum Tomatoes",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "8"
+   },
+   {
+    "name": "Paprika",
+    "measure": "4 teaspoons"
+   },
+   {
+    "name": "Chilli Flakes",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Dried white beans",
+    "measure": "200g"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "1 1/2 L"
+   },
+   {
+    "name": "Thyme",
+    "measure": "6 parts"
+   },
+   {
+    "name": "Paella Rice",
+    "measure": "375g"
+   },
+   {
+    "name": "Lemon Juice",
+    "measure": "1"
+   }
+  ]
+ },
+ {
+  "id": 52994,
+  "name": "Skillet Apple Pork Chops with Roasted Sweet Potatoes & Zucchini",
+  "track": "meat",
+  "category": "Pork",
+  "area": "United States",
+  "image": "images/52994.jpg",
+  "source_url": "https://www.themealdb.com/meal/52994",
+  "ingredients": [
+   {
+    "name": "Potatoes",
+    "measure": "2"
+   },
+   {
+    "name": "Apples",
+    "measure": "1"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves"
+   },
+   {
+    "name": "Lemon",
+    "measure": "1"
+   },
+   {
+    "name": "Pork",
+    "measure": "2"
+   },
+   {
+    "name": "Zucchini",
+    "measure": "1"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "1"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 1/2 tsp"
+   },
+   {
+    "name": "Butter",
+    "measure": "2 tbsp"
+   }
+  ]
+ },
+ {
+  "id": 52949,
+  "name": "Sweet and Sour Pork",
+  "track": "meat",
+  "category": "Pork",
+  "area": "Chinese",
+  "image": "images/52949.jpg",
+  "source_url": "https://www.themealdb.com/meal/52949",
+  "ingredients": [
+   {
+    "name": "Pork",
+    "measure": "200g"
+   },
+   {
+    "name": "Egg",
+    "measure": "1"
+   },
+   {
+    "name": "Water",
+    "measure": "Dash"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "10g"
+   },
+   {
+    "name": "Starch",
+    "measure": "10g"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "30g"
+   },
+   {
+    "name": "Vinegar",
+    "measure": "10g"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Dash"
+   }
+  ]
+ },
+ {
+  "id": 52980,
+  "name": "Stamppot",
+  "track": "meat",
+  "category": "Pork",
+  "area": "Netherlands",
+  "image": "images/52980.jpg",
+  "source_url": "https://www.themealdb.com/meal/52980",
+  "ingredients": [
+   {
+    "name": "Potatoes",
+    "measure": "1.5kg"
+   },
+   {
+    "name": "Bay Leaf",
+    "measure": "2 leaves"
+   },
+   {
+    "name": "Shallots",
+    "measure": "2"
+   },
+   {
+    "name": "Butter",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Kale",
+    "measure": "750g"
+   },
+   {
+    "name": "Sausages",
+    "measure": "2"
+   },
+   {
+    "name": "Milk",
+    "measure": "500ml"
+   },
+   {
+    "name": "Nutmeg",
+    "measure": "Grated"
+   },
+   {
+    "name": "Salt",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Pepper",
+    "measure": "Pinch"
+   }
+  ]
+ },
+ {
+  "id": 53166,
+  "name": "Chickpea, chorizo & spinach stew",
+  "track": "meat",
+  "category": "Pork",
+  "area": "Spanish",
+  "image": "images/53166.jpg",
+  "source_url": "https://www.themealdb.com/meal/53166",
+  "ingredients": [
+   {
+    "name": "Extra Virgin Olive Oil",
+    "measure": "4 tablespoons"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Carrots",
+    "measure": "1 Diced"
+   },
+   {
+    "name": "Celery",
+    "measure": "1 Diced"
+   },
+   {
+    "name": "Thyme",
+    "measure": "3"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "2"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves chopped"
+   },
+   {
+    "name": "Chorizo",
+    "measure": "200g"
+   },
+   {
+    "name": "Cinnamon",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1 teaspoon"
+   },
+   {
+    "name": "Chickpeas",
+    "measure": "800g"
+   },
+   {
+    "name": "Sherry vinegar",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Spinach",
+    "measure": "400g"
+   }
+  ]
+ },
+ {
+  "id": 53034,
+  "name": "Japanese Katsudon",
+  "track": "meat",
+  "category": "Pork",
+  "area": "Japanese",
+  "image": "images/53034.jpg",
+  "source_url": "https://www.themealdb.com/meal/53034",
+  "ingredients": [
+   {
+    "name": "Vegetable Oil",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 large"
+   },
+   {
+    "name": "Pork",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "150ml"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Mirin",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Eggs",
+    "measure": "2 Beaten"
+   },
+   {
+    "name": "Sushi Rice",
+    "measure": "200g"
+   },
+   {
+    "name": "Chives",
+    "measure": "Chopped"
+   }
+  ]
+ },
+ {
+  "id": 52847,
+  "name": "Pork Cassoulet",
+  "track": "meat",
+  "category": "Pork",
+  "area": "France",
+  "image": "images/52847.jpg",
+  "source_url": "https://www.themealdb.com/meal/52847",
+  "ingredients": [
+   {
+    "name": "Goose Fat",
+    "measure": "4 tbsp"
+   },
+   {
+    "name": "Pork",
+    "measure": "350g"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 large"
+   },
+   {
+    "name": "Garlic",
+    "measure": "10"
+   },
+   {
+    "name": "Carrots",
+    "measure": "1 thinly sliced"
+   },
+   {
+    "name": "Fennel Seeds",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Red Wine Vinegar",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "600ml"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "1 tblsp"
+   },
+   {
+    "name": "Rosemary",
+    "measure": "2 sticks"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Handful"
+   },
+   {
+    "name": "Haricot Beans",
+    "measure": "400g"
+   },
+   {
+    "name": "Breadcrumbs",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Oil",
+    "measure": "drizzle"
+   },
+   {
+    "name": "Bread",
+    "measure": "to serve"
+   },
+   {
+    "name": "Broccoli",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 52805,
+  "name": "Lamb Biryani",
+  "track": "meat",
+  "category": "Lamb",
+  "area": "India",
+  "image": "images/52805.jpg",
+  "source_url": "https://www.themealdb.com/meal/52805",
+  "ingredients": [
+   {
+    "name": "Cashew nuts",
+    "measure": "12"
+   },
+   {
+    "name": "Khus khus",
+    "measure": "½ tbsp"
+   },
+   {
+    "name": "Cumin seeds",
+    "measure": "½ tbsp"
+   },
+   {
+    "name": "Onions",
+    "measure": "3 sliced thinly"
+   },
+   {
+    "name": "Ginger garlic paste",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Garlic",
+    "measure": "4 whole"
+   },
+   {
+    "name": "Mint",
+    "measure": "Leaves"
+   },
+   {
+    "name": "Cilantro",
+    "measure": "Leaves"
+   },
+   {
+    "name": "Saffron",
+    "measure": "½ tsp dissolved in ½ cup warm milk"
+   },
+   {
+    "name": "Ghee",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "Basmati rice",
+    "measure": "2 Cups"
+   },
+   {
+    "name": "Full fat yogurt",
+    "measure": "½ cup"
+   },
+   {
+    "name": "Cumin Seeds",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Bay leaf",
+    "measure": "½"
+   },
+   {
+    "name": "Cinnamon",
+    "measure": "1 thin piece"
+   },
+   {
+    "name": "Cloves",
+    "measure": "3"
+   },
+   {
+    "name": "Cardamom",
+    "measure": "2"
+   },
+   {
+    "name": "Lamb",
+    "measure": "1 lb"
+   },
+   {
+    "name": "Red Chilli powder",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Biryani masala",
+    "measure": "1 tbsp"
+   }
+  ]
+ },
+ {
+  "id": 52843,
+  "name": "Lamb Tagine",
+  "track": "meat",
+  "category": "Lamb",
+  "area": "Moroccan",
+  "image": "images/52843.jpg",
+  "source_url": "https://www.themealdb.com/meal/52843",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 finely sliced"
+   },
+   {
+    "name": "Carrots",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Lamb Leg",
+    "measure": "500g"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves minced"
+   },
+   {
+    "name": "Cumin",
+    "measure": "½ tsp"
+   },
+   {
+    "name": "Ginger",
+    "measure": "½ tsp"
+   },
+   {
+    "name": "Saffron",
+    "measure": "¼ tsp"
+   },
+   {
+    "name": "Cinnamon",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Honey",
+    "measure": "1 tblsp"
+   },
+   {
+    "name": "Apricot",
+    "measure": "100g"
+   },
+   {
+    "name": "Vegetable Stock Cube",
+    "measure": "1"
+   },
+   {
+    "name": "Butternut Squash",
+    "measure": "1 medium chopped"
+   },
+   {
+    "name": "Couscous",
+    "measure": "Steamed"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Chopped"
+   }
+  ]
+ },
+ {
+  "id": 53083,
+  "name": "Lamb Pilaf (Plov)",
+  "track": "meat",
+  "category": "Lamb",
+  "area": "Russian",
+  "image": "images/53083.jpg",
+  "source_url": "https://www.themealdb.com/meal/53083",
+  "ingredients": [
+   {
+    "name": "Lamb",
+    "measure": "50g"
+   },
+   {
+    "name": "Prunes",
+    "measure": "120g"
+   },
+   {
+    "name": "Lemon Juice",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Butter",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Lamb",
+    "measure": "450g"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "600ml"
+   },
+   {
+    "name": "Rice",
+    "measure": "2 cups"
+   },
+   {
+    "name": "Saffron",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Garnish"
+   }
+  ]
+ },
+ {
+  "id": 52884,
+  "name": "Lancashire hotpot",
+  "track": "meat",
+  "category": "Lamb",
+  "area": "British",
+  "image": "images/52884.jpg",
+  "source_url": "https://www.themealdb.com/meal/52884",
+  "ingredients": [
+   {
+    "name": "Butter",
+    "measure": "100g"
+   },
+   {
+    "name": "Lamb",
+    "measure": "900g"
+   },
+   {
+    "name": "Lamb Kidney",
+    "measure": "3"
+   },
+   {
+    "name": "Onions",
+    "measure": "2 medium"
+   },
+   {
+    "name": "Carrots",
+    "measure": "4 sliced"
+   },
+   {
+    "name": "Plain Flour",
+    "measure": "25g"
+   },
+   {
+    "name": "Worcestershire Sauce",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Chicken Stock",
+    "measure": "500ml"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "2"
+   },
+   {
+    "name": "Potatoes",
+    "measure": "900g"
+   }
+  ]
+ },
+ {
+  "id": 52783,
+  "name": "Rigatoni with fennel sausage sauce",
+  "track": "meat",
+  "category": "Lamb",
+  "area": "Italian",
+  "image": "images/52783.jpg",
+  "source_url": "https://www.themealdb.com/meal/52783",
+  "ingredients": [
+   {
+    "name": "olive oil",
+    "measure": "2½ tbsp"
+   },
+   {
+    "name": "Italian fennel sausages",
+    "measure": "6 cut into 1.5cm-thick slices"
+   },
+   {
+    "name": "onion",
+    "measure": "1 large peeled and chopped"
+   },
+   {
+    "name": "fennel bulb",
+    "measure": "1 trimmed and roughly chopped; reserve any fronds to garnish"
+   },
+   {
+    "name": "smoky paprika",
+    "measure": "½ tsp"
+   },
+   {
+    "name": "garlic",
+    "measure": "1 clove, peeled and sliced"
+   },
+   {
+    "name": "fennel seeds",
+    "measure": "2 tsp lightly toasted and then gently crushed"
+   },
+   {
+    "name": "red wine",
+    "measure": "100ml"
+   },
+   {
+    "name": "chopped tomatoes",
+    "measure": "400g tinned"
+   },
+   {
+    "name": "caster sugar",
+    "measure": "½ tsp"
+   },
+   {
+    "name": "pitted black olives",
+    "measure": "50g cut in half lengthways"
+   },
+   {
+    "name": "rigatoni",
+    "measure": "500g"
+   },
+   {
+    "name": "pecorino",
+    "measure": "30g roughly crumbled into 0.5cm pieces"
+   },
+   {
+    "name": "anchovy fillet",
+    "measure": "1 rinsed and patted dry"
+   },
+   {
+    "name": "garlic",
+    "measure": "1 clove, peeled and crushed"
+   },
+   {
+    "name": "olive oil",
+    "measure": "60ml"
+   },
+   {
+    "name": "basil leaves",
+    "measure": "50g torn"
+   }
+  ]
+ },
+ {
+  "id": 52959,
+  "name": "Baked salmon with fennel & tomatoes",
+  "track": "meat",
+  "category": "Seafood",
+  "area": "British",
+  "image": "images/52959.jpg",
+  "source_url": "https://www.themealdb.com/meal/52959",
+  "ingredients": [
+   {
+    "name": "Fennel",
+    "measure": "2 medium"
+   },
+   {
+    "name": "Parsley",
+    "measure": "2 tbs chopped"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Juice of 1"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "175g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Salmon",
+    "measure": "350g"
+   },
+   {
+    "name": "Black Olives",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 52802,
+  "name": "Fish pie",
+  "track": "meat",
+  "category": "Seafood",
+  "area": "British",
+  "image": "images/52802.jpg",
+  "source_url": "https://www.themealdb.com/meal/52802",
+  "ingredients": [
+   {
+    "name": "Floury Potatoes",
+    "measure": "900g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "Semi-skimmed Milk",
+    "measure": "600ml"
+   },
+   {
+    "name": "White Fish Fillets",
+    "measure": "800g"
+   },
+   {
+    "name": "Plain flour",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Nutmeg",
+    "measure": "Grating"
+   },
+   {
+    "name": "Double Cream",
+    "measure": "3 tbsp"
+   },
+   {
+    "name": "Jerusalem Artichokes",
+    "measure": "200g"
+   },
+   {
+    "name": "Leek",
+    "measure": "1 finely sliced"
+   },
+   {
+    "name": "Prawns",
+    "measure": "200g peeled raw"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Large handful"
+   },
+   {
+    "name": "Dill",
+    "measure": "Handful"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Grated zest of 1"
+   },
+   {
+    "name": "Gruyère",
+    "measure": "25g grated"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Juice of 1"
+   }
+  ]
+ },
+ {
+  "id": 53191,
+  "name": "Pad Thai",
+  "track": "meat",
+  "category": "Seafood",
+  "area": "Thai",
+  "image": "images/53191.jpg",
+  "source_url": "https://www.themealdb.com/meal/53191",
+  "ingredients": [
+   {
+    "name": "Rice Noodles",
+    "measure": "125g"
+   },
+   {
+    "name": "Lime",
+    "measure": "Juice of 3"
+   },
+   {
+    "name": "Cayenne Pepper",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Muscovado Sugar",
+    "measure": "2 teaspoons"
+   },
+   {
+    "name": "Fish Sauce",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Tiger Prawns",
+    "measure": "200g"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "4 finely sliced"
+   },
+   {
+    "name": "Bean Sprouts",
+    "measure": "140g"
+   },
+   {
+    "name": "Peanuts",
+    "measure": "25g"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Handful"
+   },
+   {
+    "name": "Lime",
+    "measure": "2"
+   },
+   {
+    "name": "sweet chilli sauce",
+    "measure": "To serve"
+   }
+  ]
+ },
+ {
+  "id": 52852,
+  "name": "Tuna Nicoise",
+  "track": "meat",
+  "category": "Seafood",
+  "area": "France",
+  "image": "images/52852.jpg",
+  "source_url": "https://www.themealdb.com/meal/52852",
+  "ingredients": [
+   {
+    "name": "Potatoes",
+    "measure": "450g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Eggs",
+    "measure": "4"
+   },
+   {
+    "name": "Red Wine Vinegar",
+    "measure": "1 tbls"
+   },
+   {
+    "name": "Capers",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Sunflower Oil",
+    "measure": "50g"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "½"
+   },
+   {
+    "name": "Spinach",
+    "measure": "100g"
+   },
+   {
+    "name": "Tuna",
+    "measure": "400g"
+   }
+  ]
+ },
+ {
+  "id": 52887,
+  "name": "Kedgeree",
+  "track": "meat",
+  "category": "Seafood",
+  "area": "British",
+  "image": "images/52887.jpg",
+  "source_url": "https://www.themealdb.com/meal/52887",
+  "ingredients": [
+   {
+    "name": "Smoked Haddock",
+    "measure": "300g"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "2"
+   },
+   {
+    "name": "Milk",
+    "measure": "300ml"
+   },
+   {
+    "name": "Eggs",
+    "measure": "4"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Handful"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Handful"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Coriander",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Curry Powder",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Rice",
+    "measure": "300g"
+   }
+  ]
+ },
+ {
+  "id": 52839,
+  "name": "Chilli prawn linguine",
+  "track": "meat",
+  "category": "Pasta",
+  "area": "Italian",
+  "image": "images/52839.jpg",
+  "source_url": "https://www.themealdb.com/meal/52839",
+  "ingredients": [
+   {
+    "name": "Linguine Pasta",
+    "measure": "280g"
+   },
+   {
+    "name": "Sugar Snap Peas",
+    "measure": "200g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "2 cloves chopped"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1 large"
+   },
+   {
+    "name": "King Prawns",
+    "measure": "24 Skinned"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "12"
+   },
+   {
+    "name": "Basil Leaves",
+    "measure": "Handful"
+   },
+   {
+    "name": "Lettuce",
+    "measure": "Leaves"
+   },
+   {
+    "name": "Bread",
+    "measure": "to serve"
+   },
+   {
+    "name": "Fromage Frais",
+    "measure": "2 tbsp"
+   },
+   {
+    "name": "Lime",
+    "measure": "Grated Zest of 2"
+   },
+   {
+    "name": "Caster Sugar",
+    "measure": "2 tsp"
+   }
+  ]
+ },
+ {
+  "id": 53278,
+  "name": "Aubergine & hummus grills",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Turkish",
+  "image": "images/53278.jpg",
+  "source_url": "https://www.themealdb.com/meal/53278",
+  "ingredients": [
+   {
+    "name": "Aubergine",
+    "measure": "2"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Bread",
+    "measure": "3 sliced thinly"
+   },
+   {
+    "name": "Hummus",
+    "measure": "300g"
+   },
+   {
+    "name": "Walnuts",
+    "measure": "100g"
+   },
+   {
+    "name": "Parsley",
+    "measure": "40g"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "200g"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Juice of 1/2"
+   },
+   {
+    "name": "Extra Virgin Olive Oil",
+    "measure": "Splash"
+   }
+  ]
+ },
+ {
+  "id": 53267,
+  "name": "Aubergine couscous salad",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Turkish",
+  "image": "images/53267.jpg",
+  "source_url": "https://www.themealdb.com/meal/53267",
+  "ingredients": [
+   {
+    "name": "Aubergine",
+    "measure": "1 sliced"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "3 tablespoons"
+   },
+   {
+    "name": "Couscous",
+    "measure": "140g"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "225g"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "200g"
+   },
+   {
+    "name": "Mint",
+    "measure": "Handful"
+   },
+   {
+    "name": "Goats Cheese",
+    "measure": "100g"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Juice of 1/2"
+   }
+  ]
+ },
+ {
+  "id": 52807,
+  "name": "Baingan Bharta",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "India",
+  "image": "images/52807.jpg",
+  "source_url": "https://www.themealdb.com/meal/52807",
+  "ingredients": [
+   {
+    "name": "Aubergine",
+    "measure": "1 large"
+   },
+   {
+    "name": "Onion",
+    "measure": "½ cup"
+   },
+   {
+    "name": "Tomatoes",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Garlic",
+    "measure": "6 cloves"
+   },
+   {
+    "name": "Green Chilli",
+    "measure": "1"
+   },
+   {
+    "name": "Red Chilli Powder",
+    "measure": "¼ teaspoon"
+   },
+   {
+    "name": "Oil",
+    "measure": "1.5 tablespoon"
+   },
+   {
+    "name": "Coriander Leaves",
+    "measure": "1 tablespoon chopped"
+   },
+   {
+    "name": "salt",
+    "measure": "as required"
+   }
+  ]
+ },
+ {
+  "id": 53313,
+  "name": "Beetroot latkes",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Ukrainian",
+  "image": "images/53313.jpg",
+  "source_url": "https://www.themealdb.com/meal/53313",
+  "ingredients": [
+   {
+    "name": "Rapeseed Oil",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Greek Yogurt",
+    "measure": "4 tablespoons"
+   },
+   {
+    "name": "Mint",
+    "measure": "1/2 bag"
+   },
+   {
+    "name": "Rocket",
+    "measure": "150g"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "130g"
+   },
+   {
+    "name": "Beetroot",
+    "measure": "400g"
+   },
+   {
+    "name": "Egg",
+    "measure": "1 beaten"
+   },
+   {
+    "name": "Plain Flour",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove finely chopped"
+   },
+   {
+    "name": "Caraway Seed",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Ground Cumin",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Zest of 1"
+   }
+  ]
+ },
+ {
+  "id": 53536,
+  "name": "Black Beans Hotpot",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": null,
+  "image": "images/53536.jpg",
+  "source_url": "https://www.themealdb.com/meal/53536",
+  "ingredients": [
+   {
+    "name": "Black Beans",
+    "measure": "400g"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 large"
+   },
+   {
+    "name": "Green Pepper",
+    "measure": "1"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "1"
+   },
+   {
+    "name": "Celery",
+    "measure": "1/3 cup"
+   },
+   {
+    "name": "Garlic",
+    "measure": "4 Cloves Crushed"
+   },
+   {
+    "name": "Ground Cumin",
+    "measure": "1 1/2 tsp"
+   },
+   {
+    "name": "Oregano",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Salt",
+    "measure": "1 1/2 tsp"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Water",
+    "measure": "5 Cups"
+   }
+  ]
+ },
+ {
+  "id": 53305,
+  "name": "Braised stuffed cabbage",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Polish",
+  "image": "images/53305.jpg",
+  "source_url": "https://www.themealdb.com/meal/53305",
+  "ingredients": [
+   {
+    "name": "Cabbage Leaves",
+    "measure": "6 large"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Rosemary",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Celery",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Basmati Rice",
+    "measure": "140g"
+   },
+   {
+    "name": "Cooked Chestnut",
+    "measure": "140g"
+   },
+   {
+    "name": "Cranberry",
+    "measure": "50g"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "300ml"
+   },
+   {
+    "name": "Balsamic Vinegar",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Clear Honey",
+    "measure": "1 tsp"
+   }
+  ]
+ },
+ {
+  "id": 52870,
+  "name": "Chickpea Fajitas",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Mexican",
+  "image": "images/52870.jpg",
+  "source_url": "https://www.themealdb.com/meal/52870",
+  "ingredients": [
+   {
+    "name": "Chickpeas",
+    "measure": "400g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "1 tblsp"
+   },
+   {
+    "name": "Paprika",
+    "measure": "pinch"
+   },
+   {
+    "name": "Tomatoes",
+    "measure": "2 small cut chunks"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "1 finely sliced"
+   },
+   {
+    "name": "Red Wine Vinegar",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Avocado",
+    "measure": "1"
+   },
+   {
+    "name": "Lime",
+    "measure": "Juice of 1"
+   },
+   {
+    "name": "Lime",
+    "measure": "Chopped"
+   },
+   {
+    "name": "Sour Cream",
+    "measure": "100g"
+   },
+   {
+    "name": "Harissa Spice",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Corn Tortillas",
+    "measure": "4"
+   },
+   {
+    "name": "Coriander",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 53490,
+  "name": "Cottage Cheese And Feta Stuffed Peppers",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": null,
+  "image": "images/53490.jpg",
+  "source_url": "https://www.themealdb.com/meal/53490",
+  "ingredients": [
+   {
+    "name": "Red Pepper",
+    "measure": "4"
+   },
+   {
+    "name": "Feta",
+    "measure": "100g"
+   },
+   {
+    "name": "Cottage Cheese",
+    "measure": "200g"
+   },
+   {
+    "name": "Chives",
+    "measure": "1 tablespoon chopped"
+   },
+   {
+    "name": "Parsley",
+    "measure": "1 tablespoon chopped"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Lemon Juice",
+    "measure": "1 tablespoon"
+   }
+  ]
+ },
+ {
+  "id": 52785,
+  "name": "Dal fry",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "India",
+  "image": "images/52785.jpg",
+  "source_url": "https://www.themealdb.com/meal/52785",
+  "ingredients": [
+   {
+    "name": "Toor dal",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Water",
+    "measure": "2-1/2 cups"
+   },
+   {
+    "name": "Salt",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Turmeric",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Ghee",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Chopped tomatoes",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Cumin seeds",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Mustard Seeds",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Bay Leaf",
+    "measure": "2"
+   },
+   {
+    "name": "Green Chilli",
+    "measure": "1 tbs chopped"
+   },
+   {
+    "name": "Ginger",
+    "measure": "2 tsp shredded"
+   },
+   {
+    "name": "Cilantro",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Garam Masala",
+    "measure": "1/4 tsp"
+   }
+  ]
+ },
+ {
+  "id": 53486,
+  "name": "Easy White Bean Soup",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": null,
+  "image": "images/53486.jpg",
+  "source_url": "https://www.themealdb.com/meal/53486",
+  "ingredients": [
+   {
+    "name": "Cannellini Beans",
+    "measure": "1 lb"
+   },
+   {
+    "name": "Onions",
+    "measure": "2 medium"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "2 medium"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "1/3 cup"
+   },
+   {
+    "name": "Carrots",
+    "measure": "2 medium"
+   },
+   {
+    "name": "Water",
+    "measure": "6 cups"
+   },
+   {
+    "name": "Dried Mint",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Thyme",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Summer Savoury",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Salt",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Garnish"
+   }
+  ]
+ },
+ {
+  "id": 53266,
+  "name": "Falafel",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Turkish",
+  "image": "images/53266.jpg",
+  "source_url": "https://www.themealdb.com/meal/53266",
+  "ingredients": [
+   {
+    "name": "Sunflower Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove peeled crushed"
+   },
+   {
+    "name": "Chickpeas",
+    "measure": "400g"
+   },
+   {
+    "name": "Ground Cumin",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Ground Coriander",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Handful"
+   },
+   {
+    "name": "Egg",
+    "measure": "1 beaten"
+   }
+  ]
+ },
+ {
+  "id": 53283,
+  "name": "Chtitha Batata (Algerian Potato Stew)",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Algerian",
+  "image": "images/53283.jpg",
+  "source_url": "https://www.themealdb.com/meal/53283",
+  "ingredients": [
+   {
+    "name": "Garlic",
+    "measure": "4 cloves"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1 small"
+   },
+   {
+    "name": "Ground Cumin",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1 teaspoon"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Cayenne Pepper",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "New Potatoes",
+    "measure": "2 Lbs"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Water",
+    "measure": "Boiled"
+   },
+   {
+    "name": "Salt",
+    "measure": "To taste"
+   }
+  ]
+ },
+ {
+  "id": 53025,
+  "name": "Ful Medames",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Egyptian",
+  "image": "images/53025.jpg",
+  "source_url": "https://www.themealdb.com/meal/53025",
+  "ingredients": [
+   {
+    "name": "Broad Beans",
+    "measure": "2 cups"
+   },
+   {
+    "name": "Parsley",
+    "measure": "1/3 cup"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "Dash"
+   },
+   {
+    "name": "Lemons",
+    "measure": "3"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "4"
+   },
+   {
+    "name": "Cumin",
+    "measure": "Sprinking"
+   }
+  ]
+ },
+ {
+  "id": 53541,
+  "name": "Gallo pinto",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": null,
+  "image": "images/53541.jpg",
+  "source_url": "https://www.themealdb.com/meal/53541",
+  "ingredients": [
+   {
+    "name": "Black Beans",
+    "measure": "2/3 Cup"
+   },
+   {
+    "name": "Rice",
+    "measure": "1 1/4 cup"
+   },
+   {
+    "name": "Onion",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Pepper",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Cilantro",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Salsa Lizano",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Cumin",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Pepper",
+    "measure": "1/4 tsp"
+   }
+  ]
+ },
+ {
+  "id": 53012,
+  "name": "Gigantes Plaki",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Greek",
+  "image": "images/53012.jpg",
+  "source_url": "https://www.themealdb.com/meal/53012",
+  "ingredients": [
+   {
+    "name": "Butter Beans",
+    "measure": "400g"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Tomato Puree",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Tomatoes",
+    "measure": "800g"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Dried Oregano",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Cinnamon",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Chopped Parsley",
+    "measure": "2 tbs"
+   }
+  ]
+ },
+ {
+  "id": 53255,
+  "name": "Grilled aubergines with spicy chickpeas & walnut sauce",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Turkish",
+  "image": "images/53255.jpg",
+  "source_url": "https://www.themealdb.com/meal/53255",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "4 tablespoons"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Ginger",
+    "measure": "2cm piece"
+   },
+   {
+    "name": "Ground Cumin",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Chickpeas",
+    "measure": "400g"
+   },
+   {
+    "name": "Tomato",
+    "measure": "200g"
+   },
+   {
+    "name": "Lemon",
+    "measure": "Juice of 1/2"
+   },
+   {
+    "name": "Aubergine",
+    "measure": "2"
+   },
+   {
+    "name": "Greek Yogurt",
+    "measure": "200g"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "1"
+   },
+   {
+    "name": "Walnuts",
+    "measure": "25g"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Handful"
+   }
+  ]
+ },
+ {
+  "id": 53352,
+  "name": "Jamaican Instant Pot Rice and Beans",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Jamaican",
+  "image": "images/53352.jpg",
+  "source_url": "https://www.themealdb.com/meal/53352",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove finely chopped"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Rice",
+    "measure": "2 cups"
+   },
+   {
+    "name": "Coconut Milk",
+    "measure": "3/4 cup"
+   },
+   {
+    "name": "Water",
+    "measure": "3/4 cup"
+   },
+   {
+    "name": "Salt",
+    "measure": "1 1/2 tsp"
+   },
+   {
+    "name": "Allspice",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Kidney Beans",
+    "measure": "450g"
+   },
+   {
+    "name": "Thyme",
+    "measure": "2 sprigs"
+   }
+  ]
+ },
+ {
+  "id": 53357,
+  "name": "Jamaican Rice and Peas",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Jamaican",
+  "image": "images/53357.jpg",
+  "source_url": "https://www.themealdb.com/meal/53357",
+  "ingredients": [
+   {
+    "name": "Rice",
+    "measure": "2 cups"
+   },
+   {
+    "name": "Coconut Milk",
+    "measure": "380g"
+   },
+   {
+    "name": "Kidney Beans",
+    "measure": "450g"
+   },
+   {
+    "name": "Water",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Kosher Salt",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Ground Allspice",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "3"
+   },
+   {
+    "name": "Thyme",
+    "measure": "2 sprigs"
+   },
+   {
+    "name": "Scotch Bonnet",
+    "measure": "1"
+   }
+  ]
+ },
+ {
+  "id": 52868,
+  "name": "Kidney Bean Curry",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "India",
+  "image": "images/52868.jpg",
+  "source_url": "https://www.themealdb.com/meal/52868",
+  "ingredients": [
+   {
+    "name": "Vegetable Oil",
+    "measure": "1 tbls"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 finely chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves chopped"
+   },
+   {
+    "name": "Ginger",
+    "measure": "1 part"
+   },
+   {
+    "name": "Coriander",
+    "measure": "1 Packet"
+   },
+   {
+    "name": "Cumin",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Garam Masala",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Chopped Tomatoes",
+    "measure": "400g"
+   },
+   {
+    "name": "Kidney Beans",
+    "measure": "400g"
+   },
+   {
+    "name": "Basmati Rice",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 53027,
+  "name": "Koshari",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Egyptian",
+  "image": "images/53027.jpg",
+  "source_url": "https://www.themealdb.com/meal/53027",
+  "ingredients": [
+   {
+    "name": "Brown Lentils",
+    "measure": "1 1/2 cups"
+   },
+   {
+    "name": "Rice",
+    "measure": "1 1/2 cups"
+   },
+   {
+    "name": "Coriander",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Macaroni",
+    "measure": "2 cups"
+   },
+   {
+    "name": "Chickpeas",
+    "measure": "Can"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 large"
+   },
+   {
+    "name": "Salt",
+    "measure": "Sprinking"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "1/2 cup"
+   }
+  ]
+ },
+ {
+  "id": 52973,
+  "name": "Leblebi Soup",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Tunisian",
+  "image": "images/52973.jpg",
+  "source_url": "https://www.themealdb.com/meal/52973",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 medium finely diced"
+   },
+   {
+    "name": "Chickpeas",
+    "measure": "250g"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "1.5L"
+   },
+   {
+    "name": "Cumin",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Garlic",
+    "measure": "5 cloves"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Harissa Spice",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Pepper",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Lime",
+    "measure": "1/2"
+   }
+  ]
+ },
+ {
+  "id": 52865,
+  "name": "Matar Paneer",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "India",
+  "image": "images/52865.jpg",
+  "source_url": "https://www.themealdb.com/meal/52865",
+  "ingredients": [
+   {
+    "name": "Sunflower Oil",
+    "measure": "1 tbls"
+   },
+   {
+    "name": "Paneer",
+    "measure": "225g"
+   },
+   {
+    "name": "Ginger",
+    "measure": "2"
+   },
+   {
+    "name": "Cumin",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Turmeric",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Coriander",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Green Chilli",
+    "measure": "1"
+   },
+   {
+    "name": "Tomato",
+    "measure": "4 large"
+   },
+   {
+    "name": "Peas",
+    "measure": "150g"
+   },
+   {
+    "name": "Garam Masala",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Small bunch"
+   },
+   {
+    "name": "Naan Bread",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 52864,
+  "name": "Mushroom & Chestnut Rotolo",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "British",
+  "image": "images/52864.jpg",
+  "source_url": "https://www.themealdb.com/meal/52864",
+  "ingredients": [
+   {
+    "name": "Mushrooms",
+    "measure": "30g"
+   },
+   {
+    "name": "Chestnuts",
+    "measure": "240g"
+   },
+   {
+    "name": "Challots",
+    "measure": "3"
+   },
+   {
+    "name": "Garlic",
+    "measure": "3 cloves"
+   },
+   {
+    "name": "Rosemary",
+    "measure": "3 sprigs"
+   },
+   {
+    "name": "Wild Mushrooms",
+    "measure": "500g"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "White Wine",
+    "measure": "125ml"
+   },
+   {
+    "name": "Lasagne Sheets",
+    "measure": "350g"
+   },
+   {
+    "name": "Breadcrumbs",
+    "measure": "4 tbsp"
+   },
+   {
+    "name": "Sage",
+    "measure": "1/2 handful"
+   },
+   {
+    "name": "Truffle Oil",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 53160,
+  "name": "Pisto con huevos",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Spanish",
+  "image": "images/53160.jpg",
+  "source_url": "https://www.themealdb.com/meal/53160",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Onion",
+    "measure": "2"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "4 Chopped"
+   },
+   {
+    "name": "Mixed peppers",
+    "measure": "5"
+   },
+   {
+    "name": "Oregano",
+    "measure": "1 teaspoon"
+   },
+   {
+    "name": "Thyme",
+    "measure": "Sprigs of fresh"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "4 leaves"
+   },
+   {
+    "name": "Courgettes",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Aubergine",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Tomato",
+    "measure": "4 large"
+   },
+   {
+    "name": "Egg",
+    "measure": "4 large"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Handful"
+   }
+  ]
+ },
+ {
+  "id": 52921,
+  "name": "Provençal Omelette Cake",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "France",
+  "image": "images/52921.jpg",
+  "source_url": "https://www.themealdb.com/meal/52921",
+  "ingredients": [
+   {
+    "name": "Eggs",
+    "measure": "10"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Courgettes",
+    "measure": "2 finely chopped"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "3 finely chopped"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "4"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "1 clove peeled crushed"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1"
+   },
+   {
+    "name": "Cream Cheese",
+    "measure": "300g"
+   },
+   {
+    "name": "Milk",
+    "measure": "6 tblsp"
+   },
+   {
+    "name": "Chives",
+    "measure": "4 tbs"
+   },
+   {
+    "name": "Basil",
+    "measure": "2 tbs"
+   },
+   {
+    "name": "Rocket",
+    "measure": "to serve"
+   },
+   {
+    "name": "Parmesan",
+    "measure": "to serve"
+   }
+  ]
+ },
+ {
+  "id": 52908,
+  "name": "Ratatouille",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "France",
+  "image": "images/52908.jpg",
+  "source_url": "https://www.themealdb.com/meal/52908",
+  "ingredients": [
+   {
+    "name": "Aubergine",
+    "measure": "2 large"
+   },
+   {
+    "name": "Courgettes",
+    "measure": "4"
+   },
+   {
+    "name": "Yellow Pepper",
+    "measure": "2"
+   },
+   {
+    "name": "Tomato",
+    "measure": "4 large"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "5 tbs"
+   },
+   {
+    "name": "Basil",
+    "measure": "Bunch"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 medium"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "3 finely chopped"
+   },
+   {
+    "name": "Red Wine Vinegar",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Sugar",
+    "measure": "1 tsp"
+   }
+  ]
+ },
+ {
+  "id": 52811,
+  "name": "Ribollita",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Italian",
+  "image": "images/52811.jpg",
+  "source_url": "https://www.themealdb.com/meal/52811",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "5 tablespoons"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Carrots",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Celery",
+    "measure": "1 stalk chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 tablespoon minced"
+   },
+   {
+    "name": "Cannellini Beans",
+    "measure": "2 cups"
+   },
+   {
+    "name": "Canned tomatoes",
+    "measure": "1"
+   },
+   {
+    "name": "Water",
+    "measure": "4 cups"
+   },
+   {
+    "name": "Rosemary",
+    "measure": "1 fresh sprig"
+   },
+   {
+    "name": "Thyme",
+    "measure": "1 fresh sprig"
+   },
+   {
+    "name": "Kale",
+    "measure": "1 pound chopped"
+   },
+   {
+    "name": "Wholegrain Bread",
+    "measure": "4 thick slices"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "1 thinly sliced"
+   },
+   {
+    "name": "Parmesan",
+    "measure": "½ cup freshly grated"
+   }
+  ]
+ },
+ {
+  "id": 53506,
+  "name": "Rice and Beans",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": null,
+  "image": "images/53506.jpg",
+  "source_url": "https://www.themealdb.com/meal/53506",
+  "ingredients": [
+   {
+    "name": "Kidney Beans",
+    "measure": "1/2 bag"
+   },
+   {
+    "name": "Coconut Milk",
+    "measure": "1 Can"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 Diced"
+   },
+   {
+    "name": "Scotch Bonnet",
+    "measure": "3"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Salt",
+    "measure": "1/2 tbs"
+   }
+  ]
+ },
+ {
+  "id": 53273,
+  "name": "Roast aubergine with goat's cheese & toasted flatbread",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Turkish",
+  "image": "images/53273.jpg",
+  "source_url": "https://www.themealdb.com/meal/53273",
+  "ingredients": [
+   {
+    "name": "Aubergine",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "Extra Virgin Olive Oil",
+    "measure": "3 tablespoons"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "12"
+   },
+   {
+    "name": "Pita Bread",
+    "measure": "1"
+   },
+   {
+    "name": "Balsamic Vinegar",
+    "measure": "3 tablespoons"
+   },
+   {
+    "name": "Mint",
+    "measure": "Handful"
+   },
+   {
+    "name": "Shallots",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Shallots",
+    "measure": "1 sliced"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Goats Cheese",
+    "measure": "50g"
+   },
+   {
+    "name": "Rocket",
+    "measure": "Handful"
+   }
+  ]
+ },
+ {
+  "id": 52816,
+  "name": "Roasted Eggplant With Tahini, Pine Nuts, and Lentils",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "United States",
+  "image": "images/52816.jpg",
+  "source_url": "https://www.themealdb.com/meal/52816",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Carrots",
+    "measure": "2 small cut into chunks"
+   },
+   {
+    "name": "Celery",
+    "measure": "2 small stalks"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 medium finely diced"
+   },
+   {
+    "name": "Garlic",
+    "measure": "6 medium cloves sliced"
+   },
+   {
+    "name": "Brown Lentils",
+    "measure": "12 ounces (340g)"
+   },
+   {
+    "name": "Bay Leaves",
+    "measure": "2"
+   },
+   {
+    "name": "Water",
+    "measure": "4 cups"
+   },
+   {
+    "name": "Salt",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Apple Cider Vinegar",
+    "measure": "2 teaspoons (10ml)"
+   },
+   {
+    "name": "Pepper",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Egg Plants",
+    "measure": "2 large"
+   },
+   {
+    "name": "Rosemary",
+    "measure": "4 sprigs"
+   },
+   {
+    "name": "Pine nuts",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "Parsley",
+    "measure": "2 tablespoons"
+   }
+  ]
+ },
+ {
+  "id": 53296,
+  "name": "Sauerkraut pierogi",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Polish",
+  "image": "images/53296.jpg",
+  "source_url": "https://www.themealdb.com/meal/53296",
+  "ingredients": [
+   {
+    "name": "Sunflower Oil",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Shallots",
+    "measure": "2"
+   },
+   {
+    "name": "Sauerkraut",
+    "measure": "150g"
+   },
+   {
+    "name": "Hispi (sweetheart) Cabbage",
+    "measure": "150g"
+   },
+   {
+    "name": "Egg",
+    "measure": "1 large"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "1/2 tbs"
+   },
+   {
+    "name": "Plain Flour",
+    "measure": "350g"
+   },
+   {
+    "name": "Vegetable Oil",
+    "measure": "For frying"
+   },
+   {
+    "name": "Shallots",
+    "measure": "2"
+   },
+   {
+    "name": "Plain Flour",
+    "measure": "Dusting"
+   },
+   {
+    "name": "Butter",
+    "measure": "45g"
+   },
+   {
+    "name": "Sour Cream",
+    "measure": "60 ml"
+   }
+  ]
+ },
+ {
+  "id": 52963,
+  "name": "Shakshuka",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Egyptian",
+  "image": "images/52963.jpg",
+  "source_url": "https://www.themealdb.com/meal/52963",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1 finely chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Chopped"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "800g"
+   },
+   {
+    "name": "Caster Sugar",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Eggs",
+    "measure": "4"
+   },
+   {
+    "name": "Feta",
+    "measure": "Spinkling"
+   }
+  ]
+ },
+ {
+  "id": 52784,
+  "name": "Smoky Lentil Chili with Squash",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "British",
+  "image": "images/52784.jpg",
+  "source_url": "https://www.themealdb.com/meal/52784",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "1 tbls"
+   },
+   {
+    "name": "Onion",
+    "measure": "1"
+   },
+   {
+    "name": "Leek",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "3 cloves"
+   },
+   {
+    "name": "Cumin",
+    "measure": "4 tsp ground"
+   },
+   {
+    "name": "Coriander",
+    "measure": "2 tsp ground"
+   },
+   {
+    "name": "Smoked Paprika",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Cinnamon",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Chili Powder",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Cocoa",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Dried Oregano",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Diced Tomatoes",
+    "measure": "1 can"
+   },
+   {
+    "name": "Water",
+    "measure": "3 cups"
+   },
+   {
+    "name": "Carrots",
+    "measure": "3 chopped"
+   },
+   {
+    "name": "Brown Lentils",
+    "measure": "1 1/2 cups"
+   },
+   {
+    "name": "Sea Salt",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Squash",
+    "measure": "1 Small"
+   },
+   {
+    "name": "Cashews",
+    "measure": "1 Cup"
+   },
+   {
+    "name": "Apple Cider Vinegar",
+    "measure": "1 tsp"
+   }
+  ]
+ },
+ {
+  "id": 52872,
+  "name": "Spanish Tortilla",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Spanish",
+  "image": "images/52872.jpg",
+  "source_url": "https://www.themealdb.com/meal/52872",
+  "ingredients": [
+   {
+    "name": "Onion",
+    "measure": "1 sliced"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "4 tbsp"
+   },
+   {
+    "name": "Butter",
+    "measure": "25g"
+   },
+   {
+    "name": "Potatoes",
+    "measure": "400g"
+   },
+   {
+    "name": "Garlic",
+    "measure": "6 cloves"
+   },
+   {
+    "name": "Eggs",
+    "measure": "8"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Handful"
+   },
+   {
+    "name": "Baguette",
+    "measure": "1"
+   },
+   {
+    "name": "Vine Tomatoes",
+    "measure": "4"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "drizzle"
+   }
+  ]
+ },
+ {
+  "id": 53142,
+  "name": "Spiced tortilla",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Spanish",
+  "image": "images/53142.jpg",
+  "source_url": "https://www.themealdb.com/meal/53142",
+  "ingredients": [
+   {
+    "name": "Sunflower Oil",
+    "measure": "1 tbsp"
+   },
+   {
+    "name": "Onion",
+    "measure": "1"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1"
+   },
+   {
+    "name": "Curry Powder",
+    "measure": "2 teaspoon"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "300g"
+   },
+   {
+    "name": "Potatoes",
+    "measure": "500g"
+   },
+   {
+    "name": "Coriander",
+    "measure": "Bunch"
+   },
+   {
+    "name": "Egg",
+    "measure": "8"
+   }
+  ]
+ },
+ {
+  "id": 52771,
+  "name": "Spicy Arrabiata Penne",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Italian",
+  "image": "images/52771.jpg",
+  "source_url": "https://www.themealdb.com/meal/52771",
+  "ingredients": [
+   {
+    "name": "penne rigate",
+    "measure": "1 pound"
+   },
+   {
+    "name": "olive oil",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "garlic",
+    "measure": "3 cloves"
+   },
+   {
+    "name": "chopped tomatoes",
+    "measure": "1 tin"
+   },
+   {
+    "name": "red chilli flakes",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "italian seasoning",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "basil",
+    "measure": "6 leaves"
+   },
+   {
+    "name": "Parmigiano-Reggiano",
+    "measure": "sprinkling"
+   }
+  ]
+ },
+ {
+  "id": 52849,
+  "name": "Spinach & Ricotta Cannelloni",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Italian",
+  "image": "images/52849.jpg",
+  "source_url": "https://www.themealdb.com/meal/52849",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "3 tbsp"
+   },
+   {
+    "name": "Garlic",
+    "measure": "8 cloves chopped"
+   },
+   {
+    "name": "Caster Sugar",
+    "measure": "3 tbsp"
+   },
+   {
+    "name": "Red Wine Vinegar",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Chopped Tomatoes",
+    "measure": "3 400g Cans"
+   },
+   {
+    "name": "Basil Leaves",
+    "measure": "Bunch"
+   },
+   {
+    "name": "Mascarpone",
+    "measure": "2 tubs"
+   },
+   {
+    "name": "Milk",
+    "measure": "3 tbsp"
+   },
+   {
+    "name": "Parmesan",
+    "measure": "85g"
+   },
+   {
+    "name": "Mozzarella",
+    "measure": "2 sliced"
+   },
+   {
+    "name": "Spinach",
+    "measure": "1kg"
+   },
+   {
+    "name": "Parmesan",
+    "measure": "100g"
+   },
+   {
+    "name": "Ricotta",
+    "measure": "3 tubs"
+   },
+   {
+    "name": "Nutmeg",
+    "measure": "pinch"
+   },
+   {
+    "name": "Cannellini Beans",
+    "measure": "400g"
+   }
+  ]
+ },
+ {
+  "id": 52866,
+  "name": "Squash linguine",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Italian",
+  "image": "images/52866.jpg",
+  "source_url": "https://www.themealdb.com/meal/52866",
+  "ingredients": [
+   {
+    "name": "Butternut Squash",
+    "measure": "350g"
+   },
+   {
+    "name": "Garlic",
+    "measure": "3 parts"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "3 tbs"
+   },
+   {
+    "name": "Linguine Pasta",
+    "measure": "350g"
+   },
+   {
+    "name": "Sage",
+    "measure": "Small bunch"
+   }
+  ]
+ },
+ {
+  "id": 52817,
+  "name": "Stovetop Eggplant With Harissa, Chickpeas, and Cumin Yogurt",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "United States",
+  "image": "images/52817.jpg",
+  "source_url": "https://www.themealdb.com/meal/52817",
+  "ingredients": [
+   {
+    "name": "Olive Oil",
+    "measure": "4 tablespoons"
+   },
+   {
+    "name": "Egg Plants",
+    "measure": "6 small"
+   },
+   {
+    "name": "Harissa Spice",
+    "measure": "½ tablespoon"
+   },
+   {
+    "name": "Chickpeas",
+    "measure": "1 can"
+   },
+   {
+    "name": "Cherry Tomatoes",
+    "measure": "2 cups halved"
+   },
+   {
+    "name": "Greek yogurt",
+    "measure": "1 1/2 cups"
+   },
+   {
+    "name": "Ground cumin",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Parsley",
+    "measure": "½ cup"
+   }
+  ]
+ },
+ {
+  "id": 53067,
+  "name": "Stuffed Bell Peppers with Quinoa and Black Beans",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Mexican",
+  "image": "images/53067.jpg",
+  "source_url": "https://www.themealdb.com/meal/53067",
+  "ingredients": [
+   {
+    "name": "Green Pepper",
+    "measure": "4 whole"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 small finely diced"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves minced"
+   },
+   {
+    "name": "Quinoa",
+    "measure": "1 cups"
+   },
+   {
+    "name": "Black Beans",
+    "measure": "1 can"
+   },
+   {
+    "name": "Sweetcorn",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Diced Tomatoes",
+    "measure": "1 can"
+   },
+   {
+    "name": "Cumin",
+    "measure": "1 teaspoon"
+   },
+   {
+    "name": "Chili Powder",
+    "measure": "½ tsp"
+   },
+   {
+    "name": "Smoked Paprika",
+    "measure": "½ tsp"
+   },
+   {
+    "name": "Salt",
+    "measure": "To taste"
+   },
+   {
+    "name": "Pepper",
+    "measure": "To taste"
+   },
+   {
+    "name": "Shredded Mexican Cheese",
+    "measure": "1 1/2 cup"
+   },
+   {
+    "name": "Cilantro",
+    "measure": "Chopped"
+   }
+  ]
+ },
+ {
+  "id": 52869,
+  "name": "Tahini Lentils",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Moroccan",
+  "image": "images/52869.jpg",
+  "source_url": "https://www.themealdb.com/meal/52869",
+  "ingredients": [
+   {
+    "name": "Tahini",
+    "measure": "50g"
+   },
+   {
+    "name": "Lemon",
+    "measure": "zest and juice of 1"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "2 tblsp"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove peeled crushed"
+   },
+   {
+    "name": "Yellow Pepper",
+    "measure": "1 thinly sliced"
+   },
+   {
+    "name": "Green Beans",
+    "measure": "200g"
+   },
+   {
+    "name": "Courgettes",
+    "measure": "1 sliced"
+   },
+   {
+    "name": "Kale",
+    "measure": "100g shredded"
+   },
+   {
+    "name": "Lentils",
+    "measure": "250g pack"
+   }
+  ]
+ },
+ {
+  "id": 53405,
+  "name": "Tavë me Presh ska Mish Meatless Leek Bake",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": null,
+  "image": "images/53405.jpg",
+  "source_url": "https://www.themealdb.com/meal/53405",
+  "ingredients": [
+   {
+    "name": "Leek",
+    "measure": "500g"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "3 diced"
+   },
+   {
+    "name": "Rice",
+    "measure": "200g"
+   },
+   {
+    "name": "Garlic",
+    "measure": "1 clove finely chopped"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "1 L"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Oregano",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Parsley",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Basil",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Salt",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Pepper",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Olive Oil",
+    "measure": "Splash"
+   }
+  ]
+ },
+ {
+  "id": 53091,
+  "name": "Falafel Pita Sandwich with Tahini Sauce",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Syrian",
+  "image": "images/53091.jpg",
+  "source_url": "https://www.themealdb.com/meal/53091",
+  "ingredients": [
+   {
+    "name": "Falafel",
+    "measure": "12"
+   },
+   {
+    "name": "Tahini",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "Water",
+    "measure": "1/4 cup"
+   },
+   {
+    "name": "Lemon Juice",
+    "measure": "2 tablespoons"
+   },
+   {
+    "name": "Garlic",
+    "measure": "2 cloves"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1/4 tsp"
+   },
+   {
+    "name": "Pita Bread",
+    "measure": "6"
+   },
+   {
+    "name": "Lettuce",
+    "measure": "1"
+   },
+   {
+    "name": "Tomato",
+    "measure": "1"
+   },
+   {
+    "name": "Cucumber",
+    "measure": "1/2"
+   },
+   {
+    "name": "Dill Pickles",
+    "measure": "1"
+   },
+   {
+    "name": "Red Onions",
+    "measure": "1/4"
+   },
+   {
+    "name": "Harissa Spice",
+    "measure": "3 tsp"
+   }
+  ]
+ },
+ {
+  "id": 53240,
+  "name": "Tofu, greens & cashew stir-fry",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Vietnamese",
+  "image": "images/53240.jpg",
+  "source_url": "https://www.themealdb.com/meal/53240",
+  "ingredients": [
+   {
+    "name": "Vegetable Oil",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Broccoli",
+    "measure": "1 head"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "4 sliced"
+   },
+   {
+    "name": "Red Chilli",
+    "measure": "1 sliced"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "1 bunch"
+   },
+   {
+    "name": "Soya Bean",
+    "measure": "140g"
+   },
+   {
+    "name": "Pak Choi",
+    "measure": "2 heads"
+   },
+   {
+    "name": "Marinated Tofu",
+    "measure": "300g"
+   },
+   {
+    "name": "Hoisin Sauce",
+    "measure": "1 ½ tbsp"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Cashew Nuts",
+    "measure": "25g"
+   }
+  ]
+ },
+ {
+  "id": 52911,
+  "name": "Summer Pistou",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "France",
+  "image": "images/52911.jpg",
+  "source_url": "https://www.themealdb.com/meal/52911",
+  "ingredients": [
+   {
+    "name": "Rapeseed Oil",
+    "measure": "1 tbs"
+   },
+   {
+    "name": "Leek",
+    "measure": "2 finely chopped"
+   },
+   {
+    "name": "Courgettes",
+    "measure": "1 large"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "1L"
+   },
+   {
+    "name": "Cannellini Beans",
+    "measure": "400g"
+   },
+   {
+    "name": "Green Beans",
+    "measure": "200g"
+   },
+   {
+    "name": "Tomatoes",
+    "measure": "3 chopped"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "3 chopped"
+   },
+   {
+    "name": "Basil",
+    "measure": "Small pack"
+   },
+   {
+    "name": "Parmesan",
+    "measure": "40g"
+   }
+  ]
+ },
+ {
+  "id": 53576,
+  "name": "Carrot and Bean Fritters",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": null,
+  "image": "images/53576.jpg",
+  "source_url": "https://www.themealdb.com/meal/53576",
+  "ingredients": [
+   {
+    "name": "Carrots",
+    "measure": "400g"
+   },
+   {
+    "name": "Canned Beans",
+    "measure": "200g"
+   },
+   {
+    "name": "Garlic",
+    "measure": "4 cloves"
+   },
+   {
+    "name": "Flour",
+    "measure": "1 tablespoon"
+   },
+   {
+    "name": "Breadcrumbs",
+    "measure": "1 cup"
+   },
+   {
+    "name": "Thyme",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Salt",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Pepper",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Thyme",
+    "measure": "Pinch"
+   },
+   {
+    "name": "Oil",
+    "measure": "Splash"
+   }
+  ]
+ },
+ {
+  "id": 53222,
+  "name": "Vegetarian Shakshuka",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Saudi Arabian",
+  "image": "images/53222.jpg",
+  "source_url": "https://www.themealdb.com/meal/53222",
+  "ingredients": [
+   {
+    "name": "Red Onions",
+    "measure": "1/2"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "1/2"
+   },
+   {
+    "name": "Tomato",
+    "measure": "400g"
+   },
+   {
+    "name": "Cumin",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Garlic Granules",
+    "measure": "1/2 tsp"
+   },
+   {
+    "name": "Cayenne Pepper",
+    "measure": "1/2 teaspoon"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Egg",
+    "measure": "2"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Garnish"
+   },
+   {
+    "name": "Chilli Flakes",
+    "measure": "Garnish"
+   },
+   {
+    "name": "Toast",
+    "measure": "2 sliced"
+   }
+  ]
+ },
+ {
+  "id": 53236,
+  "name": "Vietnamese-style veggie hotpot",
+  "track": "veggie",
+  "category": "Vegetarian",
+  "area": "Vietnamese",
+  "image": "images/53236.jpg",
+  "source_url": "https://www.themealdb.com/meal/53236",
+  "ingredients": [
+   {
+    "name": "Vegetable Oil",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Ginger",
+    "measure": "4cm finely chopped"
+   },
+   {
+    "name": "Garlic Clove",
+    "measure": "2 chopped"
+   },
+   {
+    "name": "Butternut Squash",
+    "measure": "1/2"
+   },
+   {
+    "name": "Soy Sauce",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Brown Sugar",
+    "measure": "2 tsp"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "200ml"
+   },
+   {
+    "name": "Green Beans",
+    "measure": "100g shredded"
+   },
+   {
+    "name": "Spring Onions",
+    "measure": "4 sliced"
+   },
+   {
+    "name": "Coriander Leaves",
+    "measure": "To serve"
+   },
+   {
+    "name": "Jasmine Rice",
+    "measure": "To serve"
+   }
+  ]
+ },
+ {
+  "id": 52942,
+  "name": "Roast fennel and aubergine paella",
+  "track": "veggie",
+  "category": "Vegan",
+  "area": "Spanish",
+  "image": "images/52942.jpg",
+  "source_url": "https://www.themealdb.com/meal/52942",
+  "ingredients": [
+   {
+    "name": "Baby Aubergine",
+    "measure": "6 small"
+   },
+   {
+    "name": "Fennel",
+    "measure": "4 small"
+   },
+   {
+    "name": "Red Pepper",
+    "measure": "1 thinly sliced"
+   },
+   {
+    "name": "Courgettes",
+    "measure": "1 medium"
+   },
+   {
+    "name": "Onion",
+    "measure": "1 finely chopped"
+   },
+   {
+    "name": "Paella Rice",
+    "measure": "300g"
+   },
+   {
+    "name": "Paprika",
+    "measure": "1 tsp"
+   },
+   {
+    "name": "Saffron",
+    "measure": "pinch"
+   },
+   {
+    "name": "White Wine",
+    "measure": "200ml"
+   },
+   {
+    "name": "Vegetable Stock",
+    "measure": "700ml"
+   },
+   {
+    "name": "Frozen Peas",
+    "measure": "100g"
+   },
+   {
+    "name": "Lemon",
+    "measure": "1 chopped"
+   },
+   {
+    "name": "Parsley",
+    "measure": "Handful"
+   },
+   {
+    "name": "Salt",
+    "measure": "pinch"
+   },
+   {
+    "name": "Black Pepper",
+    "measure": "pinch"
+   }
+  ]
+ },
+ {
+  "id": 52775,
+  "name": "Vegan Lasagna",
+  "track": "veggie",
+  "category": "Vegan",
+  "area": "Italian",
+  "image": "images/52775.jpg",
+  "source_url": "https://www.themealdb.com/meal/52775",
+  "ingredients": [
+   {
+    "name": "green red lentils",
+    "measure": "1 cups"
+   },
+   {
+    "name": "Carrots",
+    "measure": "1"
+   },
+   {
+    "name": "onion",
+    "measure": "1"
+   },
+   {
+    "name": "zucchini",
+    "measure": "1 small"
+   },
+   {
+    "name": "coriander",
+    "measure": "sprinking"
+   },
+   {
+    "name": "spinach",
+    "measure": "150g"
+   },
+   {
+    "name": "lasagne sheets",
+    "measure": "10"
+   },
+   {
+    "name": "vegan butter",
+    "measure": "35g"
+   },
+   {
+    "name": "flour",
+    "measure": "4 tablespoons"
+   },
+   {
+    "name": "soya milk",
+    "measure": "300ml"
+   },
+   {
+    "name": "mustard",
+    "measure": "1.5 teaspoons"
+   },
+   {
+    "name": "vinegar",
+    "measure": "1 teaspoon"
+   }
+  ]
+ }
+]
