@@ -317,6 +317,9 @@ function AllergenIcons({ allergens, small = false }: { allergens: Allergen[]; sm
   )
 }
 
+/** Whole grams for normal amounts; one decimal for pinches, so 0.1 g doesn't show as 0 g. */
+const formatGrams = (g: number) => (g >= 10 ? String(Math.round(g)) : String(Math.round(g * 10) / 10))
+
 function DishCell({ dish }: { dish: Dish }) {
   const [open, setOpen] = useState(false)
   const origin = [dish.category, dish.area].filter(Boolean).join(' · ')
@@ -376,7 +379,7 @@ function DishCell({ dish }: { dish: Dish }) {
           <ul className="divide-y">
             {dish.ingredients.map((i, n) => (
               <li key={`${i.product_id}-${n}`} className="flex items-center gap-2 px-3 py-1.5">
-                <span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{Math.round(i.grams)} g</span>
+                <span className="w-12 shrink-0 text-right tabular-nums text-muted-foreground">{formatGrams(i.grams)} g</span>
                 <span className="min-w-0 flex-1">
                   {i.product_name}
                   {i.match === 'substitute' && i.recipe_ingredient && (
