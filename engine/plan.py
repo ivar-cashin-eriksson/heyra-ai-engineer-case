@@ -124,6 +124,7 @@ def make_dish(recipe: dict, products: dict[int, dict]) -> Dish:
     ingredients = []
     for item in recipe["ingredients"]:
         product = products[item["product_id"]]
+        item = {**item, "grams": kitchen_grams(item["grams"])}
         item_cost = item["grams"] * float(product["cost_per_100g_eur"]) / 100
         item_kcal = item["grams"] * float(product["energy_kcal_per_100g"]) / 100
         cost += item_cost
@@ -155,6 +156,11 @@ def make_dish(recipe: dict, products: dict[int, dict]) -> Dish:
         allergens=[a for a in ALLERGENS if any(a in i.allergens for i in ingredients)],
         not_in_catalogue=recipe["not_in_catalogue"],
     )
+
+
+def kitchen_grams(grams: float) -> float:
+    """Whole grams, except for spice-sized amounts, where a decimal matters."""
+    return round(grams) if grams >= 10 else round(grams, 1)
 
 
 def describe(ingredients: list[Ingredient]) -> str:

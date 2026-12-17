@@ -48,6 +48,12 @@ def test_dish_figures_come_from_the_catalogue(plan, products):
             assert (allergen in dish.allergens) == flagged
 
 
+def test_amounts_are_whole_grams_unless_tiny(plan):
+    grams = [i.grams for dish in dishes(plan) for i in dish.ingredients]
+    assert all(g == round(g) for g in grams if g >= 10)
+    assert all(g > 0 for g in grams)
+
+
 def test_same_seed_gives_same_week(products):
     weeks = [
         [r["id"] for r in pick_random(load_library(), products, random.Random(7))["meat"]]
