@@ -1,0 +1,45 @@
+# Project log
+
+What was done and why, in order. Newest entries at the bottom.
+
+## 2026-12-17: Project set up
+
+- Moved the case folder from `Downloads\heyra-ai-engineer-case` to `Personal Projects\heyra-ai-engineer-case` and removed the empty Downloads folder. All four files were relevant and kept:
+  - `case/CASE.md`, `case/CASE.pdf`: the case brief.
+  - `data/products.duckdb`, `data/products.csv`: the product catalogue.
+- Added a placeholder `README.md` and a Python `.gitignore`.
+- Created a git repo on `main` and a **private** GitHub repo: <https://github.com/ivar-cashin-eriksson/heyra-ai-engineer-case>.
+- Git's line-ending conversion treated the PDF as text, which could corrupt it on checkout. Added `.gitattributes` so `.pdf` and `.duckdb` are treated as binary and text uses LF line endings. Checked that the committed PDF and CSV are byte-for-byte the same as the originals.
+
+## 2026-12-17: Checked the brief against the data
+
+Read the PDF and Markdown brief (same text) and checked every claim against the data with DuckDB and pandas.
+
+**The brief's numbers are accurate:**
+
+- 3,137 rows and 29 ingredient groups.
+- Diet split 58.75 / 21.80 / 19.45 % (brief: 59 / 22 / 19).
+- Allergens: 5.71 % gluten, 3.57 % nuts, 19.13 % dairy (brief: 5.7 / 3.6 / 19.1).
+- The DuckDB file and the CSV contain identical rows.
+- Structure is clean: unique IDs 1–3137 with no gaps, no duplicate names, no stray whitespace, no unexpected nulls. 178 products (5.7 %) are unavailable.
+
+**Gaps in the brief:**
+
+- The cost column says "see caveats", but there is no caveats section.
+- `volume_ml_per_100g` is set by whole ingredient group, not by product, so butter, ghee and yogurts have a volume. Every value is 95–110 ml per 100 g, so it's not a usable density.
+- Calories carry random noise of about ±40 kcal per variant. Full-fat is lower than low-fat in 21 of 37 pairs, and 17 oils or ghees exceed 900 kcal, which is physically impossible.
+- Cost looks random within each group: organic products are cheaper than the plain version in 193 of 391 pairs.
+
+**Allergen and diet flags are wrong in places.** The pattern suggests keyword matching on product names. Variants ("Organic X", "Sliced X") always copy the base product's flags, so each mistake is repeated across the variants.
+
+- Dairy marked present when it isn't: Butternut Squash, Butter Beans, seed butters, and 24 plant milks (Pistachio, Walnut, Quinoa, Flax, Sesame, Tigernut, Spelt, Banana).
+- Dairy missing, and wrongly classed vegan: every goat product (milk, cheese, brie, yogurt, butter), Peach Yogurt, European-style Butter.
+- Other dairy errors: Spinach Ricotta Ravioli, Carbonara Sauce and Caesar Dressing are missing dairy. Vegan Mozzarella is classed vegetarian with dairy.
+- Gluten missing: Freekeh, Kamut, Triticale, Atta flour. Gluten wrongly flagged: buckwheat, Shirataki Noodles. Contradictory names: "Gluten-free Rye Bread", "Gluten-free Whole Wheat Sandwich Bread".
+- Nuts: Water Chestnuts are flagged (wrong). Pesto is not flagged (debatable).
+- No meat product is classed vegan or vegetarian, so the meat/veggie track check is safe. Fish and seafood are classed `meat`. Thai curry pastes, Worcestershire sauce and dashi are `meat` (fish- or shellfish-based).
+- There's no egg, soy, fish or shellfish allergen column.
+
+**Conclusion:** track rules can rely on `dietary_class`. Allergen flags need a correction layer before the summary can claim they're correct. Cost and calories are fine as rough totals only.
+
+The check used keyword matching and spot checks, not a read of every row, so there are likely more errors. The audit scripts aren't in the repo yet (see `TODO.md`).
