@@ -112,3 +112,13 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 
 `webapp/README.md` spells this out. The API now runs as `uv run uvicorn webapp.api:app --port 8010`.
 
+
+## 2026-12-17: Back end, first version: a random week
+
+`POST /plan` now returns a week from the engine instead of a sample week: 5 random recipes per track from the library, no repeats.
+
+- **Picking and building are separate** (`engine/plan.py`). `pick_random` returns recipes and `make_plan` turns them into JSON. The LLM will replace only the first part, so it never touches products, amounts or sums.
+- Cost, calories and allergens are worked out from the catalogue on each request. Allergens are still the catalogue's own flags, errors included.
+- The JSON keeps the shape the web app already reads, and adds the recipe id, photo, cuisine, source link, the recipe's own name for each ingredient, whether the product is a match, a substitute or an added side, and ingredients the catalogue lacks (wine).
+- Stock is checked on each request. If a track can't be filled, the API answers 422 with a message saying which one and how many dishes are possible.
+- Veggie recipes without a protein are skipped for now (41 of 50 left).

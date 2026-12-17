@@ -27,4 +27,4 @@ To rebuild the recipe library: `uv run python -m engine.build_library`. Tests: `
 - `case/`: the case brief. `data/`: the product catalogue.
 - `engine/`: the planner. `data/recipes/`: 100 recipes from [TheMealDB](https://www.themealdb.com), mapped to the catalogue.
 - `webapp/`: the demo web app and its API. The frontend is vibed and unreviewed; see `webapp/README.md` for what was steered and what wasn't.
-- `fixtures/weeks/`: sample weeks built from real catalogue products. Each click on "Generate" shows the next one.
+- `fixtures/weeks/`: hand-picked sample weeks, from before the engine existed.
