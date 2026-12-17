@@ -3,7 +3,7 @@
 It sees a short line per recipe and returns ten recipe ids. Code checks the ids and
 builds everything else, so the model can't invent a dish, a product or a number.
 
-Calls cost money, so they are off unless LLM_ENABLED=true (see .env.example).
+Calls cost money. The API only gets here when a request asks for it with `use_llm`.
 """
 
 from __future__ import annotations
@@ -50,10 +50,6 @@ class WeekPick(BaseModel):
     reason: str
 
 
-def llm_enabled() -> bool:
-    return os.getenv("LLM_ENABLED", "false").strip().lower() == "true"
-
-
 def pick_with_llm(
     options: dict[str, list[dict]],
     products: dict[int, dict],
@@ -62,8 +58,8 @@ def pick_with_llm(
 ) -> tuple[dict[str, list[dict]], str]:
     """The picked recipes per track, and the model's reason for them."""
     if client is None:
-        if not llm_enabled():
-            raise PlanError("The LLM is switched off. Set LLM_ENABLED=true in .env to use it.")
+        if not os.getenv("ANTHROPIC_API_KEY"):
+            raise PlanError("There is no Anthropic API key. Add ANTHROPIC_API_KEY to .env and restart the API.")
         client = anthropic.Anthropic(max_retries=1, timeout=90)
 
     messages = [{"role": "user", "content": write_prompt(options, products, wishes)}]

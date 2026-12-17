@@ -15,7 +15,6 @@
 
 ## Later
 
-- [ ] **Try the LLM pick for real.** It's built and tested with a stand-in client only. Needs `LLM_ENABLED=true`; check with Ivar first, credits are limited.
+- [ ] **Try the LLM pick for real.** It's built and tested with a stand-in client only. Switch on "Use Claude" on the page; check with Ivar first, credits are limited.
 - [ ] **Measure how alike two dishes are** (embeddings weighted by role) and reject near-duplicates in code. For now only the prompt asks for variety.
-- [ ] **Add a wishes box to the web app.** `POST /plan` takes `{"wishes": "..."}`, up to 500 characters.
 - [ ] Give Heyra repo access (the repo is private) by end of day before the interview.

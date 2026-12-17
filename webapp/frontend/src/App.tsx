@@ -15,6 +15,7 @@ import {
   Nut,
   RotateCw,
   ShieldCheck,
+  Shuffle,
   Sparkles,
   TriangleAlert,
   Wheat,
@@ -25,11 +26,14 @@ import { toast } from 'sonner'
 import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
 import { Toaster } from '@/components/ui/sonner'
+import { Switch } from '@/components/ui/switch'
+import { Textarea } from '@/components/ui/textarea'
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip'
 import {
   ALLERGENS,
   generatePlan,
   imageUrl,
+  MAX_WISHES,
   PlanFailure,
   type Allergen,
   type Dish,
@@ -52,27 +56,28 @@ const ALLERGEN_ICONS: Record<Allergen, { icon: LucideIcon; label: string }> = {
 
 type State =
   | { kind: 'idle' }
-  | { kind: 'loading'; previous?: WeekPlan }
+  | { kind: 'loading'; useLlm: boolean }
   | { kind: 'ready'; plan: WeekPlan }
-  | { kind: 'error'; message: string; failure: PlanFailure['kind'] }
+  | { kind: 'error'; message: string; failure: PlanFailure['kind']; useLlm: boolean }
 
 export function App() {
   const [state, setState] = useState<State>({ kind: 'idle' })
+  const [wishes, setWishes] = useState('')
+  // Claude costs money, so it's off again on every page load.
+  const [llmOn, setLlmOn] = useState(false)
 
-  async function generate() {
-    setState((s) => ({ kind: 'loading', previous: s.kind === 'ready' ? s.plan : undefined }))
+  async function generate(useLlm: boolean) {
+    setState({ kind: 'loading', useLlm })
     try {
-      const plan = await generatePlan()
+      const plan = await generatePlan(useLlm, wishes)
       setState({ kind: 'ready', plan })
       toast.success('Week planned', { description: '10 mains across both tracks.' })
     } catch (e) {
       const failure = e instanceof PlanFailure ? e.kind : 'server'
       const message = e instanceof Error ? e.message : String(e)
-      setState({ kind: 'error', message, failure })
+      setState({ kind: 'error', message, failure, useLlm })
     }
   }
-
-  const loading = state.kind === 'loading'
 
   return (
     <TooltipProvider>
@@ -93,28 +98,32 @@ export function App() {
         </header>
 
         <main className="mx-auto max-w-6xl px-6 py-10">
-          <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
-            <div>
-              <h1 className="text-2xl font-semibold tracking-tight">This week's mains</h1>
-              <p className="mt-1 text-muted-foreground">
-                Five days, two tracks. Every dish is built from products in the catalogue.
-              </p>
-            </div>
-            <Button size="lg" onClick={generate} disabled={loading}>
-              {loading ? (
-                <Loader2 className="animate-spin" aria-hidden />
-              ) : state.kind === 'ready' ? (
-                <RotateCw aria-hidden />
-              ) : (
-                <Sparkles aria-hidden />
-              )}
-              {loading ? 'Planning…' : state.kind === 'ready' ? 'Generate again' : 'Generate meals'}
-            </Button>
+          <div className="mb-6">
+            <h1 className="text-2xl font-semibold tracking-tight">This week's mains</h1>
+            <p className="mt-1 text-muted-foreground">
+              Five days, two tracks. Every dish is built from products in the catalogue.
+            </p>
           </div>
 
-          {state.kind === 'idle' && <EmptyState onGenerate={generate} />}
+          <PlanControls
+            wishes={wishes}
+            onWishesChange={setWishes}
+            llmOn={llmOn}
+            onLlmChange={setLlmOn}
+            loading={state.kind === 'loading' ? (state.useLlm ? 'llm' : 'random') : null}
+            onGenerate={generate}
+          />
+
+          {state.kind === 'idle' && <EmptyState />}
           {state.kind === 'loading' && <PlanSkeleton />}
-          {state.kind === 'error' && <ErrorState message={state.message} failure={state.failure} onRetry={generate} />}
+          {state.kind === 'error' && (
+            <ErrorState
+              message={state.message}
+              failure={state.failure}
+              // Never retry with Claude once it has been switched off.
+              onRetry={!state.useLlm || llmOn ? () => generate(state.useLlm) : undefined}
+            />
+          )}
           {state.kind === 'ready' && (
             <>
               <PlanMeta plan={state.plan} />
@@ -128,7 +137,60 @@ export function App() {
   )
 }
 
-function EmptyState({ onGenerate }: { onGenerate: () => void }) {
+function PlanControls({
+  wishes,
+  onWishesChange,
+  llmOn,
+  onLlmChange,
+  loading,
+  onGenerate,
+}: {
+  wishes: string
+  onWishesChange: (wishes: string) => void
+  llmOn: boolean
+  onLlmChange: (on: boolean) => void
+  loading: 'llm' | 'random' | null
+  onGenerate: (useLlm: boolean) => void
+}) {
+  return (
+    <section aria-label="Plan a week" className="mb-8 rounded-xl border bg-card p-4">
+      <label htmlFor="wishes" className="text-sm font-medium">
+        Wishes for the week
+      </label>
+      <Textarea
+        id="wishes"
+        className="mt-2"
+        value={wishes}
+        maxLength={MAX_WISHES}
+        onChange={(e) => onWishesChange(e.target.value)}
+        placeholder="For example: no pork, fish on Friday, something warming on Monday"
+      />
+      <div className="mt-3 flex flex-wrap items-center justify-between gap-3">
+        <div className="flex items-center gap-2 text-sm">
+          <Switch id="use-llm" checked={llmOn} onCheckedChange={onLlmChange} disabled={loading !== null} />
+          <label htmlFor="use-llm" className="cursor-pointer font-medium">
+            Use Claude
+          </label>
+          <span className="text-muted-foreground">
+            {llmOn ? 'Each click costs a little' : 'Off, so wishes are not used'}
+          </span>
+        </div>
+        <div className="flex flex-wrap gap-2">
+          <Button size="lg" variant="outline" onClick={() => onGenerate(false)} disabled={loading !== null}>
+            {loading === 'random' ? <Loader2 className="animate-spin" aria-hidden /> : <Shuffle aria-hidden />}
+            Random recipes
+          </Button>
+          <Button size="lg" onClick={() => onGenerate(true)} disabled={!llmOn || loading !== null}>
+            {loading === 'llm' ? <Loader2 className="animate-spin" aria-hidden /> : <Sparkles aria-hidden />}
+            {loading === 'llm' ? 'Planning…' : 'Generate'}
+          </Button>
+        </div>
+      </div>
+    </section>
+  )
+}
+
+function EmptyState() {
   return (
     <div className="flex flex-col items-center rounded-xl border border-dashed bg-card px-6 py-16 text-center">
       <span className="flex size-12 items-center justify-center rounded-full bg-accent text-accent-foreground">
@@ -136,13 +198,9 @@ function EmptyState({ onGenerate }: { onGenerate: () => void }) {
       </span>
       <h2 className="mt-4 font-medium">No week planned yet</h2>
       <p className="mt-1 max-w-sm text-sm text-muted-foreground">
-        Generate a week to get a meat and a vegetarian main for each weekday, with cost, calories
+        Pick random recipes, or switch on Claude and generate, to get a meat and a vegetarian main for each weekday, with cost, calories
         and allergens per portion.
       </p>
-      <Button className="mt-6" variant="outline" onClick={onGenerate}>
-        <Sparkles aria-hidden />
-        Generate meals
-      </Button>
     </div>
   )
 }
@@ -154,7 +212,7 @@ function ErrorState({
 }: {
   message: string
   failure: PlanFailure['kind']
-  onRetry: () => void
+  onRetry?: () => void
 }) {
   return (
     <div role="alert" className="flex items-start gap-3 rounded-xl border border-destructive/30 bg-destructive/5 p-5">
@@ -171,10 +229,12 @@ function ErrorState({
           </p>
         )}
       </div>
-      <Button variant="outline" onClick={onRetry}>
-        <RotateCw aria-hidden />
-        Try again
-      </Button>
+      {onRetry && (
+        <Button variant="outline" onClick={onRetry}>
+          <RotateCw aria-hidden />
+          Try again
+        </Button>
+      )}
     </div>
   )
 }
@@ -195,6 +255,12 @@ function PlanMeta({ plan }: { plan: WeekPlan }) {
       {plan.source === 'random' && (
         <span className="rounded-full bg-sky-50 px-2 py-0.5 text-xs font-medium text-sky-800 ring-1 ring-sky-200">
           Random picks from the recipe library
+        </span>
+      )}
+      {plan.source === 'llm' && (
+        <span className="flex items-center gap-1 rounded-full bg-violet-50 px-2 py-0.5 text-xs font-medium text-violet-800 ring-1 ring-violet-200">
+          <Sparkles className="size-3" aria-hidden />
+          Picked by Claude from the recipe library
         </span>
       )}
       {plan.note && (

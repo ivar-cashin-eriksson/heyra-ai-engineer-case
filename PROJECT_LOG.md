@@ -140,3 +140,9 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
   - Recipe ingredients the catalogue can't supply.
 - Errors are clearer. When the planner can't fill a week (422), the page shows its message. If the API is down, the page says how to start it.
 
+
+## 2026-12-17: Wishes and a Claude switch on the page
+
+- The page has a box for the canteen's wishes, a "Use Claude" switch, a "Generate" button for Claude's week and a "Random recipes" button.
+- **The switch replaces `LLM_ENABLED`.** It's off on every page load, and "Generate" can't be clicked until it's on. The API also picks at random unless a request sets `use_llm`.
+- Checked in a browser against a stand-in for Claude. Still not tried against the real API.

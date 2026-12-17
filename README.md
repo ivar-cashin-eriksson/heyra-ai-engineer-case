@@ -9,9 +9,9 @@ uv sync                                   # Python dependencies
 cd webapp/frontend && npm install && cd - # web app dependencies
 ```
 
-## Switch on the LLM (optional)
+## Let Claude pick the week (optional)
 
-Calls cost money, so they're off by default and the week is picked at random. To let Claude pick, copy `.env.example` to `.env`, add an Anthropic API key, set `LLM_ENABLED=true` and restart the API. The tests never call it.
+Copy `.env.example` to `.env`, add an Anthropic API key and restart the API. Then switch on "Use Claude" on the page. It's off on every page load because calls cost money; "Random recipes" needs no key. The tests never call it.
 
 ## Run the web app
 

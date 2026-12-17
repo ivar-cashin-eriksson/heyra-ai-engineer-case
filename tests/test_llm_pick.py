@@ -7,7 +7,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from engine.build_library import load_products
-from engine.llm_pick import MAX_CALLS, llm_enabled, pick_with_llm, write_prompt
+from engine.llm_pick import MAX_CALLS, pick_with_llm, write_prompt
 from engine.plan import PlanError, find_options, load_library
 from webapp.api import app
 
@@ -107,23 +107,27 @@ def test_the_prompt_has_every_option_and_the_wishes(options, products):
     assert "No pork, please" in prompt
 
 
-def test_calls_are_off_unless_switched_on(monkeypatch, options, products):
-    monkeypatch.delenv("LLM_ENABLED")
-    assert not llm_enabled()
-    with pytest.raises(PlanError, match="switched off"):
+def test_a_missing_key_is_explained(monkeypatch, options, products):
+    monkeypatch.delenv("ANTHROPIC_API_KEY")
+    with pytest.raises(PlanError, match="no Anthropic API key"):
         pick_with_llm(options, products)
 
 
-def test_the_api_says_when_wishes_are_ignored():
-    plan = TestClient(app).post("/plan", json={"wishes": "No pork"}).json()
+@pytest.mark.parametrize("body", [None, {}, {"use_llm": False}, {"wishes": "No pork"}])
+def test_the_api_calls_the_llm_only_when_asked(monkeypatch, body):
+    def no_client(**_):
+        raise AssertionError("tried to call the LLM")
+
+    monkeypatch.setattr("engine.llm_pick.anthropic.Anthropic", no_client)
+    plan = TestClient(app).post("/plan", json=body).json()
     assert plan["source"] == "random"
-    assert "wishes were not used" in plan["note"]
+    assert bool(plan["note"]) == bool(body and body.get("wishes"))
 
 
-def test_the_api_uses_the_llm_when_switched_on(monkeypatch, options, products, good):
-    monkeypatch.setenv("LLM_ENABLED", "true")
+def test_the_api_passes_the_wishes_to_the_llm(monkeypatch, good):
     client = FakeClient(json.dumps(good))
     monkeypatch.setattr("engine.llm_pick.anthropic.Anthropic", lambda **_: client)
-    plan = TestClient(app).post("/plan", json={"wishes": "No pork"}).json()
+    plan = TestClient(app).post("/plan", json={"use_llm": True, "wishes": "No pork"}).json()
     assert (plan["source"], plan["note"]) == ("llm", "Varied.")
     assert [d["meat"]["recipe_id"] for d in plan["days"]] == good["meat"]
+    assert "No pork" in client.calls[0]["messages"][0]["content"]

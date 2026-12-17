@@ -73,10 +73,17 @@ export class PlanFailure extends Error {
   }
 }
 
-export async function generatePlan(): Promise<WeekPlan> {
+export const MAX_WISHES = 500
+
+/** With `useLlm`, Claude picks the recipes, which costs money. Otherwise they are random. */
+export async function generatePlan(useLlm: boolean, wishes: string): Promise<WeekPlan> {
   let res: Response
   try {
-    res = await fetch('/api/plan', { method: 'POST' })
+    res = await fetch('/api/plan', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(useLlm ? { use_llm: true, wishes } : { use_llm: false }),
+    })
   } catch {
     throw new PlanFailure('server', "Couldn't reach the planner.")
   }
