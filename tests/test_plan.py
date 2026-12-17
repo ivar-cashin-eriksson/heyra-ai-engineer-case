@@ -7,7 +7,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from engine.build_library import load_products
-from engine.plan import DAYS, PlanError, load_library, make_plan, pick_random
+from engine.plan import DAYS, PlanError, find_options, load_library, make_plan, pick_random
 from webapp.api import app
 
 
@@ -18,7 +18,7 @@ def products():
 
 @pytest.fixture(scope="module")
 def plan(products):
-    return make_plan(pick_random(load_library(), products, random.Random(1)), products)
+    return make_plan(pick_random(find_options(load_library(), products), random.Random(1)), products)
 
 
 def dishes(plan):
@@ -56,14 +56,14 @@ def test_amounts_are_whole_grams_unless_tiny(plan):
 
 def test_same_seed_gives_same_week(products):
     weeks = [
-        [r["id"] for r in pick_random(load_library(), products, random.Random(7))["meat"]]
+        [r["id"] for r in pick_random(find_options(load_library(), products), random.Random(7))["meat"]]
         for _ in range(2)
     ]
     assert weeks[0] == weeks[1]
 
 
 def test_week_starts_next_monday(products):
-    picks = pick_random(load_library(), products, random.Random(1))
+    picks = pick_random(find_options(load_library(), products), random.Random(1))
     assert make_plan(picks, products, today=date(2026, 12, 17)).week_of == date(2026, 12, 21)
     assert make_plan(picks, products, today=date(2026, 12, 21)).week_of == date(2026, 12, 28)
 
@@ -75,7 +75,7 @@ def test_unavailable_products_rule_a_recipe_out(products):
         for i, p in products.items()
     }
     with pytest.raises(PlanError, match="meat track needs 5 dishes, but only 0"):
-        pick_random(load_library(), sold_out, random.Random(1))
+        find_options(load_library(), sold_out)
 
 
 def test_api_returns_the_plan_and_its_photos():
@@ -92,7 +92,7 @@ def test_api_explains_a_failure(monkeypatch):
     def fail(*_):
         raise PlanError("The meat track needs 5 dishes, but only 2 can be made.")
 
-    monkeypatch.setattr("webapp.api.pick_random", fail)
+    monkeypatch.setattr("webapp.api.find_options", fail)
     response = TestClient(app).post("/plan")
     assert response.status_code == 422
     assert "only 2 can be made" in response.json()["detail"]

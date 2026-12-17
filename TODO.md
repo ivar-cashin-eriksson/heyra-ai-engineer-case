@@ -12,10 +12,11 @@
 - [ ] **Send Heyra repo access and the deck.** The brief asks for both by end of day before the interview (Thu 17 Dec). The interview is Fri 18 Dec, 10:00, at Heyra's office, with Hendrik and Jonas.
 - [ ] **Consider keeping each day's meat and veggie dish similar, so the chefs don't have loads of extra work.** Two unrelated dishes a day means two sets of prep. If both tracks share the carb, vegetables and sauce and only swap the protein, it's one base plus two proteins. Options: a hard rule, or a soft preference (score how many components the pair shares). The third sample week (`fixtures/weeks/2027-01-04.json`) shows what it looks like. Trade-off: less variety for veggie eaters, and it couples the tracks, so "swap this dish" may have to swap both.
 - [ ] **Look over the ingredient map.** Claude wrote `data/recipes/ingredient_map.csv`. Start with the 35 rows marked `substitute` (tomato puree is Tomato Sauce, all vinegars are Rice Vinegar).
-- [ ] **Decide what to do with veggie recipes without a protein.** 9 of the 50 have none (ratatouille, squash linguine). They're marked in `missing_roles`. For now the planner skips them (`usable` in `engine/plan.py`), which leaves 41. Confirm or change.
 - [ ] **Show recipe photos in the web app.** Each dish from `POST /plan` has an `image` path such as `/images/53053.jpg`, served by the API (so `/api/images/53053.jpg` from the page).
 
 ## Later
 
-- [ ] Let the LLM pick the recipes instead of `pick_random` in `engine/plan.py`. It only has to return recipe ids.
+- [ ] **Try the LLM pick for real.** It's built and tested with a stand-in client only. Needs `LLM_ENABLED=true`; check with Ivar first, credits are limited.
+- [ ] **Measure how alike two dishes are** (embeddings weighted by role) and reject near-duplicates in code. For now only the prompt asks for variety.
+- [ ] **Add a wishes box to the web app.** `POST /plan` takes `{"wishes": "..."}`, up to 500 characters.
 - [ ] Give Heyra repo access (the repo is private) by end of day before the interview.

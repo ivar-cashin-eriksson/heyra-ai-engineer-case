@@ -1,7 +1,7 @@
 """Pick a week of recipes and turn them into the week plan the web app shows.
 
-Picking and building are separate on purpose: `pick_random` can be swapped for an
-LLM that returns recipe ids, while `make_plan` keeps working out every product,
+Picking and building are separate on purpose: `pick_random` here and `pick_with_llm`
+in `llm_pick.py` only choose recipes, while `make_plan` works out every product,
 amount, cost, calorie and allergen from the library and the catalogue.
 
 Try it from the repo root:  uv run python -m engine.plan
@@ -85,26 +85,29 @@ def usable(recipe: dict, products: dict[int, dict]) -> bool:
     return "protein" not in recipe["missing_roles"] and not problems(recipe, products)
 
 
-def pick_random(
-    library: list[dict], products: dict[int, dict], rng: random.Random
-) -> dict[str, list[dict]]:
-    """Five different recipes for each track."""
-    picks = {}
+def find_options(library: list[dict], products: dict[int, dict]) -> dict[str, list[dict]]:
+    """The recipes each track can choose from."""
+    options = {}
     for track in TRACKS:
-        options = [r for r in library if r["track"] == track and usable(r, products)]
-        if len(options) < len(DAYS):
+        options[track] = [r for r in library if r["track"] == track and usable(r, products)]
+        if len(options[track]) < len(DAYS):
             raise PlanError(
-                f"The {track} track needs {len(DAYS)} dishes, but only {len(options)} "
+                f"The {track} track needs {len(DAYS)} dishes, but only {len(options[track])} "
                 "can be made from the products in stock."
             )
-        picks[track] = rng.sample(options, len(DAYS))
-    return picks
+    return options
+
+
+def pick_random(options: dict[str, list[dict]], rng: random.Random) -> dict[str, list[dict]]:
+    """Five different recipes for each track."""
+    return {track: rng.sample(options[track], len(DAYS)) for track in TRACKS}
 
 
 def make_plan(
     picks: dict[str, list[dict]],
     products: dict[int, dict],
     source: str = "random",
+    note: str | None = None,
     today: date | None = None,
 ) -> WeekPlan:
     today = today or date.today()
@@ -112,6 +115,7 @@ def make_plan(
         week_of=today + timedelta(days=7 - today.weekday()),
         generated_at=datetime.now().astimezone(),
         source=source,
+        note=note,
         days=[
             Day(day=day, meat=make_dish(meat, products), veggie=make_dish(veggie, products))
             for day, meat, veggie in zip(DAYS, picks["meat"], picks["veggie"], strict=True)
@@ -173,5 +177,5 @@ def describe(ingredients: list[Ingredient]) -> str:
 
 if __name__ == "__main__":
     catalogue = load_products()
-    week = make_plan(pick_random(load_library(), catalogue, random.Random()), catalogue)
+    week = make_plan(pick_random(find_options(load_library(), catalogue), random.Random()), catalogue)
     print(week.model_dump_json(indent=2))

@@ -4,8 +4,10 @@ version = "0.1.0"
 description = "Proof of concept: plan a week of canteen mains from a product catalogue."
 requires-python = ">=3.12"
 dependencies = [
+    "anthropic>=2.22.0",
     "duckdb>=1.1",
     "fastapi>=0.115",
+    "python-dotenv>=1.2.4",
     "uvicorn>=0.30",
 ]
 

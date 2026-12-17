@@ -9,6 +9,10 @@ uv sync                                   # Python dependencies
 cd webapp/frontend && npm install && cd - # web app dependencies
 ```
 
+## Switch on the LLM (optional)
+
+Calls cost money, so they're off by default and the week is picked at random. To let Claude pick, copy `.env.example` to `.env`, add an Anthropic API key, set `LLM_ENABLED=true` and restart the API. The tests never call it.
+
 ## Run the web app
 
 In two terminals, from the repo root:

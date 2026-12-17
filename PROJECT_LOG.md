@@ -122,3 +122,11 @@ More flag errors turned up while building the fixture: Tikka Masala Sauce and Ho
 - The JSON keeps the shape the web app already reads, and adds the recipe id, photo, cuisine, source link, the recipe's own name for each ingredient, whether the product is a match, a substitute or an added side, and ingredients the catalogue lacks (wine).
 - Stock is checked on each request. If a track can't be filled, the API answers 422 with a message saying which one and how many dishes are possible.
 - Veggie recipes without a protein are skipped for now (41 of 50 left).
+
+## 2026-12-17: The LLM can pick the week, switched off by default
+
+- `engine/llm_pick.py`: Claude sees one line per recipe (name, cuisine, main products, calories, cost, allergens) plus the canteen's wishes. It returns ten recipe ids and a short reason. Code does the rest.
+- **Code checks the ids:** five per track, on the right track, no repeats, nothing invented. A bad answer goes back once with what was wrong. If the second try fails too, the user gets an explanation.
+- **Off by default** (`LLM_ENABLED=false`) because credits are limited. The week is then picked at random. One click makes at most two calls, each with at most 4,000 tokens of output. Tests use a stand-in client.
+- Not tried against the real API yet.
+- Decided: veggie recipes without a protein are left out for good (41 of 50 left).
