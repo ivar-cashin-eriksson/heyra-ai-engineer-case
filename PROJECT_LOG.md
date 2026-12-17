@@ -43,3 +43,14 @@ Read the PDF and Markdown brief (same text) and checked every claim against the 
 **Conclusion:** track rules can rely on `dietary_class`. Allergen flags need a correction layer before the summary can claim they're correct. Cost and calories are fine as rough totals only.
 
 The check used keyword matching and spot checks, not a read of every row, so there are likely more errors. The audit scripts aren't in the repo yet (see `TODO.md`).
+
+## 2026-12-17: How to read the track rules
+
+The brief says the meat track "uses `dietary_class = 'meat'`" and the veggie track "uses `vegan` or `vegetarian`". Read literally, a meat dish couldn't contain rice or vegetables, which contradicts the brief's own definition of a main (carb, protein, vegetables, sauce). The requirements section is more precise: "meat track = meat, veggie track = no meat".
+
+**Our reading:**
+
+- Veggie track: a hard rule. No product in the dish may be `meat`.
+- Meat track: at least one product must be `meat`. Every other product may be any class.
+
+**Open question:** should the meat dish's *protein* have to be `meat`? Otherwise a meat-sauced vegetable dish (fish sauce, Worcestershire) would pass. Added to `TODO.md`.
