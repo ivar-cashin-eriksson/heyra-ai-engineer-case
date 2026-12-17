@@ -179,3 +179,11 @@ Ivar asked for "a completely muslim friendly plan with fish on friday and pork o
 - One click is now 4 calls, at most 6. With contradicting wishes it's 1.
 - **Real run with Haiku 5.5**, same request: the contradiction was caught in 3 seconds, for about $0.0001. With "Plan anyway", Muslim friendly became "can't confirm" (halal slaughter, stocks, rennet, alcohol) and the whole run cost about $0.004.
 - **Still wrong:** the picker left out fish on Friday again, with Beef stroganoff instead. The check flagged it.
+
+## 2026-12-17: A second try when a wish is broken
+
+- `engine/llm_plan.py` now runs the steps: pick, check, and if a wish is broken, pick once more and check again. Only the tracks with a problem are picked again, and Claude sees its first week and what was wrong with it.
+- **Code decides which week to keep.** The second week is only used if it breaks fewer wishes. If it doesn't, or if the second try fails, the first week stays, with its flags. The page says which of these happened.
+- If wishes contradict each other and the canteen plans anyway, religion, allergies and diet come first.
+- One click is 4 calls when all wishes are met, usually 6 or 7 when one is broken, and never more than 11.
+- Not tried against the real API yet.

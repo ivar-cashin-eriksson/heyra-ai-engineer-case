@@ -150,6 +150,20 @@ REVIEW = {
 }
 
 
+
+def reviewed(*broken):
+    """A review where 'No pork' and 'Fish on Friday' are met, except the broken ones."""
+    problem = {"day": "Friday", "track": "meat", "explanation": "Wrong dish."}
+    return json.dumps(
+        {
+            "wishes": [
+                {"wish": w, "problems": [problem] * (w in broken), "cannot_confirm": ""}
+                for w in ("No pork", "Fish on Friday")
+            ]
+        }
+    )
+
+
 def test_the_review_sees_every_ingredient_and_returns_the_problems(plan):
     client = FakeClient(review=[json.dumps(REVIEW)])
     checks = review_week(plan, "No pork, fish on Friday", client)
@@ -188,11 +202,13 @@ def post_plan(monkeypatch, client, wishes):
 
 
 def test_the_api_returns_the_week_with_its_wishes_checked(monkeypatch, good):
-    client = FakeClient(**answers(good, review=[json.dumps(REVIEW)]))
+    client = FakeClient(**answers(good, review=[reviewed()]))
     plan = post_plan(monkeypatch, client, "No pork")
     assert plan["source"] == "llm"
     assert [d["meat"]["recipe_id"] for d in plan["days"]] == list(good["meat"].values())
-    assert plan["wish_checks"] == REVIEW["wishes"]
+    assert plan["wish_checks"] == json.loads(reviewed())["wishes"]
+    assert plan["note"] is None
+    assert all(len(calls) == 1 for calls in client.calls.values())
     assert all("No pork" in calls[0]["messages"][0]["content"] for calls in client.calls.values())
 
 
@@ -224,14 +240,68 @@ def test_contradicting_wishes_stop_before_the_expensive_calls(monkeypatch, good)
 
 
 def test_the_canteen_can_plan_anyway(monkeypatch, good):
-    client = FakeClient(**answers(good, review=[json.dumps(REVIEW)]))
+    client = FakeClient(**answers(good, review=[reviewed()]))
     monkeypatch.setattr("engine.llm.anthropic.Anthropic", lambda **_: client)
     body = {"use_llm": True, "wishes": "Muslim friendly, pork on Monday", "plan_anyway": True}
     response = TestClient(app).post("/plan", json=body)
     assert response.status_code == 200
-    assert response.json()["wish_checks"] == REVIEW["wishes"]
+    assert response.json()["source"] == "llm"
     assert client.calls["wishes"] == []
 
 
 def test_an_unreadable_answer_about_contradictions_does_not_stop_the_week():
     assert find_conflicts("No pork", FakeClient(wishes=["nonsense"])) == []
+
+
+@pytest.fixture
+def better(good, options):
+    """The good meat week with another dish on Friday."""
+    return {**good["meat"], "Friday": options["meat"][5]["id"]}
+
+
+def test_a_broken_wish_gets_a_second_try_on_that_track_only(monkeypatch, good, better):
+    client = FakeClient(
+        **answers(
+            good,
+            meat=[json.dumps(good["meat"]), json.dumps(better)],
+            review=[reviewed("Fish on Friday"), reviewed()],
+        )
+    )
+    plan = post_plan(monkeypatch, client, "No pork, fish on Friday")
+    assert [d["meat"]["recipe_id"] for d in plan["days"]] == list(better.values())
+    assert [d["veggie"]["recipe_id"] for d in plan["days"]] == list(good["veggie"].values())
+    assert "first week broke: Fish on Friday" in plan["note"]
+    assert not any(check["problems"] for check in plan["wish_checks"])
+    assert len(client.calls["veggie"]) == 1
+    second_prompt = client.calls["meat"][1]["messages"][0]["content"]
+    assert "Friday: Wrong dish." in second_prompt
+    assert f"Friday: id {good['meat']['Friday']}" in second_prompt
+
+
+@pytest.mark.parametrize("second", [("Fish on Friday",), ("No pork",), ("No pork", "Fish on Friday")])
+def test_a_second_week_that_is_no_better_is_not_used(monkeypatch, good, better, second):
+    client = FakeClient(
+        **answers(
+            good,
+            meat=[json.dumps(good["meat"]), json.dumps(better)],
+            review=[reviewed("Fish on Friday"), reviewed(*second)],
+        )
+    )
+    plan = post_plan(monkeypatch, client, "No pork, fish on Friday")
+    assert [d["meat"]["recipe_id"] for d in plan["days"]] == list(good["meat"].values())
+    assert plan["wish_checks"] == json.loads(reviewed("Fish on Friday"))["wishes"]
+    assert "no better" in plan["note"]
+    assert len(client.calls["review"]) == 2  # and never a third try
+
+
+@pytest.mark.parametrize("failing", ["meat", "review"])
+def test_a_failed_second_try_keeps_the_first_week(monkeypatch, good, better, failing):
+    replies = {
+        "meat": [json.dumps(good["meat"]), json.dumps(better)],
+        "review": [reviewed("Fish on Friday"), reviewed()],
+    }
+    replies[failing][1:] = ["nonsense"] * MAX_TRIES
+    plan = post_plan(monkeypatch, FakeClient(**answers(good, **replies)), "Fish on Friday")
+    assert [d["meat"]["recipe_id"] for d in plan["days"]] == list(good["meat"].values())
+    assert plan["wish_checks"] == json.loads(reviewed("Fish on Friday"))["wishes"]
+    assert "second try failed" in plan["note"]

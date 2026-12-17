@@ -29,6 +29,9 @@ Pick one dish for each weekday from the recipes you are given, and return its id
 every ingredient of a dish against the wishes, not just its name.
 - The other track is planned separately. Skip a wish that these recipes can't meet, such as a \
 fish dish on the veggie track.
+- If wishes contradict each other, what people can't eat comes first: religion, allergies and diet.
+- If you are shown your first week and what was wrong with it, fix those days. Keep the dishes \
+nobody complained about, unless you need to swap days.
 - Make the week varied: avoid the same main ingredient, carb or cuisine, above all on \
 consecutive days."""
 
@@ -41,19 +44,25 @@ def pick_with_llm(
     products: dict[int, dict],
     wishes: str = "",
     client: anthropic.Anthropic | None = None,
+    complaints: dict[str, str] | None = None,
 ) -> dict[str, list[dict]]:
-    """Five recipes for each track, Monday to Friday."""
+    """Five recipes for each track, Monday to Friday. With complaints, only for those tracks."""
     client = client or make_client()
+    complaints = complaints or {}
+    prompts = {
+        track: write_prompt(track, options[track], products, wishes, complaints.get(track, ""))
+        for track in complaints or TRACKS
+    }
     with ThreadPoolExecutor() as pool:
-        jobs = {t: pool.submit(pick_track, client, t, options[t], products, wishes) for t in TRACKS}
+        jobs = {t: pool.submit(pick_track, client, t, options[t], prompts[t]) for t in prompts}
     return {track: job.result() for track, job in jobs.items()}
 
 
 def pick_track(
-    client: anthropic.Anthropic, track: str, recipes: list[dict], products: dict[int, dict], wishes: str
+    client: anthropic.Anthropic, track: str, recipes: list[dict], prompt: str
 ) -> list[dict]:
     by_id = {r["id"]: r for r in recipes}
-    messages = [{"role": "user", "content": write_prompt(track, recipes, products, wishes)}]
+    messages = [{"role": "user", "content": prompt}]
     found: list[str] = []
     for _ in range(MAX_TRIES):
         response = ask(client, SYSTEM, messages, SCHEMA)
@@ -85,7 +94,9 @@ def check_week(week: dict[str, int], allowed: set[int]) -> list[str]:
     return found
 
 
-def write_prompt(track: str, recipes: list[dict], products: dict[int, dict], wishes: str) -> str:
+def write_prompt(
+    track: str, recipes: list[dict], products: dict[int, dict], wishes: str, complaint: str = ""
+) -> str:
     lines = [f"You are planning the {track} track.", "", "<recipes>"]
     for recipe in recipes:
         dish = make_dish(recipe, products)
@@ -97,4 +108,6 @@ def write_prompt(track: str, recipes: list[dict], products: dict[int, dict], wis
             f"Allergens: {', '.join(dish.allergens) or 'none flagged'}",
         ]
     lines += ["</recipes>", "", "<wishes>", wishes.strip() or "None this week.", "</wishes>"]
+    if complaint:
+        lines += ["", "<first_try>", complaint, "</first_try>"]
     return "\n".join(lines)
